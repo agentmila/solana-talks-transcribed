@@ -1,0 +1,53 @@
+---
+title: "30,000 Options on Solana - Frank, Temporal"
+source: "https://www.youtube.com/watch?v=nMy9C-d_EAw"
+playlist: "https://www.youtube.com/playlist?list=PLYpCygmIVkfI"
+date: "2026-11-20"
+transcribed: "2026-12-19"
+model: "whisper.cpp large-v3"
+language: "en"
+words: 1640
+duration_seconds: 747
+tags: [transcript, scale-or-die-london-2026, solana, conference]
+series: "Scale or Die - London 2026"
+series_index: 2
+---
+
+# 30,000 Options on Solana - Frank, Temporal
+
+**Evento:** Scale or Die - London 2026
+**Data:** 2026-11-20
+**Duracao:** 12 min
+**Transcricao:** 1640 palavras
+**Modelo:** whisper.cpp large-v3
+**Playlist position:** 2/24
+
+---
+
+## Transcricao
+
+The future of Solana is simple. We will be the home for all global finance. But in order to do that, we need to start with being the home for all derivatives. We have done a great job at bringing global finance on chain. You can trade almost any spot asset in the world permissionlessly through Prop AMMs with more efficiency than
+ any other venue. We've seen perps work on chain in many different forms, and they've all been very good implementations. Dated futures are the same machinery as perps, just with an expiry. But the option is fundamentally a very different instrument. Options allow the largest traders and institutions in the world to buy protection, sell insurance, trade volatility, and most importantly, options allow them to hedge.
+ Options allow traders to shape their risk profiles. That is why they are essential to the operation of the most sophisticated traders and market makers in the world. And the volume numbers reflect that. Over $1 trillion of zero-day options change hands every day. And over 85% of that volume is S&P 500 options. The full set of derivatives on the S&P 500 trade over $2 trillion in volume.
+ And market makers are sending hundreds of thousands of quote updates every second. So what is it going to take to build this on Solana? There's two obvious challenges. Number one is throughput. To send this many quote updates requires either a massive amount of bandwidth or a fundamental market structure innovation. And we have something very special to introduce later. Number two is computational efficiency.
+ Specifically, how do you facilitate margin checks on an account that's trading 10,000, 20,000, 30,000 options at a single time? Well, let's start by looking at the most fundamental question that every exchange offering leverage has to ask. How much margin does a trader have to post? Most exchanges, whether on-chain or off, compute this in a very similar way.
+ Hyperliquid, Bybit, essentially every perp venue. All do the simplest thing possible. Every position has its own margin requirement. And all of your collateral has value. You add up all of your margin requirements. And you add up the value of your collateral. And if your collateral value exceeds your margin requirement, then you're good to go. This is cross-collateral margin. And it's the standard implementation. The crucial point here is that cross-collateral margin
+ is independent. So hedges in your portfolio are not properly recognized. For perps and spot, this is completely fine. There's only one contract per underlying, the perp, and maybe a corresponding spot asset. The only ignored correlations are between the spot and the corresponding perp, or between Bitcoin perp and ETH perp and the various perp positions in your portfolio. Netting out this exposure helps some portfolios.
+ For example, the basis trade sees highly preferential margin treatment from this. But it's not existential. And we know that these small inefficiencies are not existential. Because the venues that use this margin engine, such as Hyperliquid, Binance, Bybit, they all have market makers. They all have liquidity. And they all have a tremendous amount of volume built on exactly this margin engine. Ignoring these correlations stops working as effectively as soon as you introduce
+ a hedging instrument like options. If I'm long Sol, but I also own Sol puts, and Sol drops 30% tomorrow, my long has lost a lot of money. But my puts may have actually started to pay out. By hedging my exposure with the puts, I've reduced the loss my portfolio can incur. And I've therefore reduced the solvency risk that my portfolio poses to the exchange.
+ And I've therefore reduced the loss my portfolio can incur. And I've therefore reduced the loss my portfolio can incur. Under cross collateral, it may actually go up. If I bought the puts on margin, I now have to support the perps requirement and the puts requirement. And if I bought the puts in cash, I now have less free margin available to support the perp requirement. Under cross collateral margin, the exchange has charged me for making my portfolio safer. And that's a really trivial example.
+ Under cross collateral margin, the exchange has charged me for making my portfolio safer. And that's a really trivial example. One position and one hedge. SPX, which is the ticker for the S&P 500 index, has over 30,000 distinct options contracts listed. And professional market makers quote all of them. All of these contracts have the same underlying, so the correlation between them can't be ignored. Just summing everything up is extremely capital inefficient at this scale.
+ Just summing everything up is extremely capital inefficient at this scale. We need a better methodology if we want to bring the S&P 500 on chain. Portfolio margin is that system. A portfolio margin engine revalues your entire account under a variety of stress scenarios. The price of the underlying moves, volatility moves, the forward basis is shocked, the perp basis is blown out. And then it determines your margin requirement as a function of the maximum loss that your whole portfolio incurs across those
+ scenarios. This intrinsically incorporates the hedges that you've taken in your portfolio into your margin requirement. And it's still an approximation. Tomorrow, everything might go to zero. But it's a better approximation than cross collateral. Because it's cognizant of the correlations and anti-correlations represented in your exposure. Unsurprisingly, building something like this on chain
+ is really, really hard. And it's very expensive. With 20 scenarios in your portfolio margin engine, a market maker quoting and potentially holding 30,000 options requires 600,000 option valuations per margin check. And we've done a lot of work and a lot of research into trying to find a way to build something at this scale on Solana today. And the fact of the matter is, we can.
+ We can't even do the margin checks for this many options. So now our two problems are a bit more clear. How are we going to facilitate margin checks on 30,000 positions? And given that existing options market makers send hundreds of thousands of quote updates per second, how are we going to allow them to do this on Solana? On a traditional options exchange, quoting 30,000 options means
+ quoting on 30,000 distinct order books. The transaction volume needed to support even one maker on 30,000 books for the full SPX options chain would far surpass the transaction sent on chain by every other party today combined. It's an order of magnitude more traffic than current main net sees as a whole. So to do margin checks, to do quoting, and to bring
+ options to Solana at scale, we need alien technology. The first alien technology that I'd like to talk about today addresses Solana's inability to do complex margin checks by introducing vectorized math. Modern hardware has incredibly fast vectorized instructions that no blockchain has made available to smart contract developers. That forces protocols to make a choice, efficiency or sophistication.
+ And this stifles innovation from happening on chain. Despite the great work done by BlueShift on SIMD 645 and the Sol Multi 3 libcall, 128-bit multiplication is but a small subset of the operations that we must accelerate to bring increasingly sophisticated protocols to Solana. We must allow developers to build complex mathematical operations on chain by unlocking SIMD at the virtual machine level.
+ We must enable a wholly new set of protocols and products to be built here on Solana on main net. We've experimented with several designs for this. Our most performant implementation, measured in wall clock latency, accelerates a SHA-3 permutation by a factor of 35, a Falcon 512 signature verification by a factor of 30, and a simple neural network by a factor of 400.
+ Not only do vectorized operations allow incredibly sophisticated financial products to be built on chain, they also accelerate on-chain AI and operations that are critical to post-quantum security. The second alien technology addressing throughput is the OPAMM, the Omniscient Portfolio AMM. If a market maker quoting 30,000 options has to quote on 30,000 distinct order books,
+ they can't do that on-chain. Fundamentally, this is not an environment that's amenable to that type of network traffic. There's no amount of optimizations, there's no amount of elbow grease that we can put in that will allow market makers to do this on Solana. To address that, we've developed the OPAMM. Smart order routing through a handful of prop AMMs is single-handedly responsible for Solana's victory in the spot markets.
+ We are generalizing this technology in a powerful new way. What if we could apply prop AMM technologies not just to spot, not just to perps, not just to options, but for the portfolio as a whole? The OPAMM allows a market maker to quote the full surface of instruments they're interested in
+ and quote "update." As the maker receives order flow on the perp, on the spot asset, or on any of the 15 options they're quoting here, their entire bid-ask surface adjusts dynamically to the new exposure. Instead of quoting 30,000 order books for 30,000 contracts, they send one quote update to one smart contract, which reprices and facilitates trading on the entire complex.
+ So, we've identified two key limitations to becoming the home for all finance. Traditional quoting requires too much throughput, and complex margining systems require too much compute. We can address these issues and take the next step to bringing all of finance on-chain with some good old-fashioned IBRL, giving Solana developers access to modern hardware acceleration, and applying our learnings from spot prop AMMs to the whole market.
+ To bring institutional finance on-chain, to bring Wall Street on-chain, and to become the home for all global finance, we need alien technology. That's what we're building at Temporal. Thank you.
