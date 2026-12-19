@@ -14,16 +14,16 @@ series_index: 175
 
 # Breakpoint 2025: Product Keynote: Blueshift (Dean Little)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 5 min
-**Transcription:** 722 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 5 min
+**Transcricao:** 722 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 175/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hi, Breakpoint. I'm Dean from BlueShift. Quick show of hands, anyone here ever heard of us before? Whoa, wow, that's like almost everyone. That's crazy. For anyone who's not familiar with what we do here at BlueShift, we are a mission-driven community of Solana core developers, strengthening Solana through open source development, tooling, and free world-class education.
  We've been building in the Solana ecosystem since 2022, and in January of this year, we decided to found this company with five key pillars in mind by which we could strengthen Solana. The first pillar is education. We noticed with Solana's meteoric rise that it's been harder than ever to source quality developers, and with the existing developer resources outdated or hard to find, we decided to do something about it.

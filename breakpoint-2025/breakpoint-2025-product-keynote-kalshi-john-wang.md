@@ -14,16 +14,16 @@ series_index: 180
 
 # Breakpoint 2025: Product Keynote: Kalshi (John Wang)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 5 min
-**Transcription:** 785 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 5 min
+**Transcricao:** 785 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 180/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hi, everyone. Great to be here. I'm the head of crypto at Kaoshi and here to present on the next chapter from app to platform. So Kaoshi already has a differentiated product. You know, we have the deepest liquidity on the platform. We've had several industry firsts with regulating prediction markets, parlays, broker infrastructure. But I'm here to talk about what's coming next. Since I joined Kaoshi just a few months ago, we've increased our volume by eightfold.
  We're now around $6 billion a month. Open interest has been growing largely and politics is now the largest in terms of open interest out of all our categories. And we hit the number one place in the app store almost every week. So most people think of Kaoshi as a US only off-chain app. But I think the future of us is to become a global on-chain and off-chain platform. We've seen this platform play in crypto many times and it drives a wide range

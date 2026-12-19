@@ -14,16 +14,16 @@ series_index: 027
 
 # Accelerate USA 2026: Joe Lonsdale and Raj Gokal
 
-**Event:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
-**Date:** 2026-05-11  
-**Duration:** 17 min  
-**Transcription:** 2516 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
+**Data:** 2026-05-11  
+**Duracao:** 17 min  
+**Transcricao:** 2516 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 027/27
 
 ---
 
-## Transcription
+## Transcricao
 
  Hey, everyone. Hey, Joe. Hey, Raj. Welcome. Thanks so much for coming. Glad to be here. Miami's the hot city these days. Yeah. I guess we both came in from Austin. Just checking if anyone wants to shoot me out there. That's good. No, we're both living in Austin, and we work out together. He's crushing it. Yeah, we do our Monday workouts together. So, yeah.
  I'm super excited to have you here. I wanted to talk about a few things. I think, first of all, just want to introduce you for anybody that doesn't know you. You co-founded Palantir. You founded 8VC. You've founded and incubated probably more multi-billion dollar companies than anybody I'm aware of. Just keeping busy. Yeah. And I'm curious. I think a through line that I see is you jump into these highly regulated industries with really entrenched incumbents.

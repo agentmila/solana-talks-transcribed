@@ -14,16 +14,16 @@ series_index: 080
 
 # Breakpoint 2025: Making Global Business Run on Solana: Squads (Stepan Simkin)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 5 min
-**Transcription:** 816 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 5 min
+**Transcricao:** 816 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 080/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello, everyone. My name is Stepan. I'm the co-founder and CEO at Squads. And today I'm going to talk to you about how we're going to make global business run on Solana. But first, quick context. We have been developing Squads since 2021. We are the leading smart account and multi-sig infrastructure for Solana and SVM. And today we secure over $15 billion in value. Our infrastructure also powers Squads Multisig, the canonical multisig for
  the Solana ecosystem, securing treasuries, programs, tokens, and validators for all the teams that you can see here. When we were building Squads Multisig, one thing that we noticed in terms of how our customers use the product is that for a lot of them, the multisig became the de facto business bank account. They would run payroll, do all kinds of financial operations, essentially entirely on stablecoin rails using our infrastructure and Solana. And so that prompted us to build Altitude.

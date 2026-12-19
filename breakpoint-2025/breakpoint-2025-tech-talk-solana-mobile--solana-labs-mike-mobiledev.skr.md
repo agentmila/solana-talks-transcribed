@@ -14,16 +14,16 @@ series_index: 078
 
 # Breakpoint 2025: Tech Talk: Solana Mobile / Solana Labs (Mike Mobiledev.skr)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 9 min
-**Transcription:** 1519 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 9 min
+**Transcricao:** 1519 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 078/199
 
 ---
 
-## Transcription
+## Transcricao
 
  MIKE YANG: All right. Hey, everyone. My name is Mike, and I'm the dev rel for Solana Mobile. Today, I wanted to talk about our growing developer ecosystem and why the Solana Dapp Store is the best place to launch an app. But first, for those who don't know, I'll explain what Solana Mobile is and what we're doing. Our mission is to bring crypto onto mobile
  and enable mass adoption. Mobile accounts for 63% of all web traffic and 73% of all e-commerce transactions. I think at this point, most people understand that mobile is really important, and it should be part of a product strategy. But most crypto experiences today are still only built for desktop. Why is that? Well, there are still major roadblocks in crypto's mobile landscape. Apple and Google are gatekeepers to distribution,

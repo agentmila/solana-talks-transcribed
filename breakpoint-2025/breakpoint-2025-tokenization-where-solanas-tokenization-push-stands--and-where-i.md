@@ -14,16 +14,16 @@ series_index: 040
 
 # Breakpoint 2025: Tokenization: Where Solana’s Tokenization Push Stands — and Where It’s Going Next
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 9 min
-**Transcription:** 1589 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 9 min
+**Transcricao:** 1589 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 040/199
 
 ---
 
-## Transcription
+## Transcricao
 
  All right. Hey, everybody. Thanks for being here. I was thinking back to my first breakpoint back in 2022. It's so exciting to see how much this conference has grown and really appreciate the folks at Bitwise and, of course, Solana for having me. So two of my favorite topics, tokenization and Solana. By way of introduction, my name is Graham Ferguson. I am the head of ecosystem at Securitize. I work daily with
  protocols, centralized exchanges, decentralized exchanges, and other distribution venues to figure out the best way of ascribing utility and value to tokenized securities. That's what we focus on at Securitize. It's in our name. It's in our DNA. And I really believe at Securitize that we have the opportunity to really help institutions come on chain. I sit firsthand in a role that sees this happening on a daily basis and very excited to share some of the latest that we've been working on.

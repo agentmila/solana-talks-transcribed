@@ -14,16 +14,16 @@ series_index: 104
 
 # Breakpoint 2025: Product Keynote: HumidiFi (Kevin Pang)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 4 min
-**Transcription:** 704 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 4 min
+**Transcricao:** 704 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 104/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hey everyone, I'm Kevin, co-founder of Humidify, the number one DEX on Solana. And today I want to tell you a little bit about what we've accomplished in the six months since we've gotten started and also share some updates about what's ahead. So DeFi 1.0 gave us AMMs, which helped bring trading on-chain and allowed anyone to add liquidity for any asset.
  This remains essential for long-tail assets like meme coins, but unfortunately unsophisticated passive strategies have led to wide spreads and high slippage for every other use case. Additionally, a huge amount of capital goes unused due to a lack of agility and also a lack of sophistication in the current design space. So while DeFi 1.0 got us started with a really strong foundation,

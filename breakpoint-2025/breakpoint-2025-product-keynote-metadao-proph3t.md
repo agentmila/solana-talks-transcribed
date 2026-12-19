@@ -14,16 +14,16 @@ series_index: 085
 
 # Breakpoint 2025: Product Keynote: MetaDAO (Proph3t)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 5 min
-**Transcription:** 807 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 5 min
+**Transcricao:** 807 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 085/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hi. I go by Profit. And, yeah, I guess when most people here have talked about internet capital markets, they talk about, like, on-chain stocks or, like, yeah, some fancy infrastructure that's going to shave your bips down, your spreads down from, like, five bips to two bips. We have a different way of seeing things. I think historically, like, what's brought people on-chain
  if you look historically is, like, yeah, ICOs, NFTs, meme coins. These are all, like, crypto-native assets that you can't already trade in a brokerage account. And I think it's, like, fairly reasonable to assume that actually crypto-native assets are, like, assets that we create as, like, teams in crypto will be the way that the internet capital markets work. And I'm going to talk about why that's the case and why if you're a founder,

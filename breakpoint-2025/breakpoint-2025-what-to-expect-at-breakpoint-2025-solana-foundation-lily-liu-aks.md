@@ -14,16 +14,16 @@ series_index: 002
 
 # Breakpoint 2025: What to Expect at Breakpoint 2025: Solana Foundation (Lily Liu, Akshay BD)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 23 min
-**Transcription:** 4063 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 23 min
+**Transcricao:** 4063 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 002/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Welcome everyone. This is our first breakpoint here in the Middle East. It is our fifth breakpoint. We did our first three in Europe. Last year we were in Asia, and this is our first, certainly not our last, here in the UAE. First, why are we here in the UAE? Well, here in the UAE, the UAE tends to
  see technological trends early and commit at national scale. One example of this was in 2017 when most countries were not paying attention. The UAE had its first appointment of a ministry of AI, and those early commitments are paying off dividends today. What we see here in the UAE is a one gigawatt supercomputing facility, 200 megawatts of data center capacity being built out. And these are not just press releases.

@@ -14,16 +14,16 @@ series_index: 103
 
 # BP25:This House believes that over the next decade value will accrue to applications rather than L1s
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 20 min
-**Transcription:** 3341 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 20 min
+**Transcricao:** 3341 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 103/199
 
 ---
 
-## Transcription
+## Transcricao
 
  I like these red buttons. Yeah. Testing. Well done, sir. Hey, everybody. Thanks so much for being here. I am Brian Rudick. I am the Chief Strategy Officer at UPEXI.
  We did one of the very first stats, and we could have done it on any token. We chose to be underpinned by Solana because we believe very strongly that Solana is the endgame-winning high-performance blockchain. All of us on stage believe very strongly that Solana is undervalued. So we actually tweaked this debate a bit, and we'll be talking about where value will accrue over the long run, whether that's to the application layer or whether that's to the L1.

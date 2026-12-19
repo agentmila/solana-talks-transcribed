@@ -14,16 +14,16 @@ series_index: 111
 
 # Breakpoint 2025: Security Block: Neodyme (Sebastian Fritsch)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 9 min
-**Transcription:** 1828 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 9 min
+**Transcricao:** 1828 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 111/199
 
 ---
 
-## Transcription
+## Transcricao
 
  So, welcome guys, welcome to this talk. I'm Sebastian, I'm the co-founder of Neodym, a leading security firm here in the Solana ecosystem. And today we will talk about control, especially about who controls Solana's funds. There's a saying in more conspiracy-minded communities, follow the money. Today we are going to follow the seeds to find the money.
  So this was our starting question. As security researchers, we want to work efficiently. So if the top protocols by TVL are secure, most funds are secure. And indeed, we again got a Pareto coefficient here. I don't know how you call it, this 80-20 stuff. Indeed, 80% of the funds in Solana are locked up in the top seven programs. But how do we actually find out what are the richest protocols on Solana?

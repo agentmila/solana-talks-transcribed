@@ -14,16 +14,16 @@ series_index: 008
 
 # Breakpoint 2025: Fireside: Galaxy's Mike Novogratz: Galaxy  (Mike Novogratz), Helius (Mert Mumtaz)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 16 min
-**Transcription:** 2582 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 16 min
+**Transcricao:** 2582 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 008/199
 
 ---
 
-## Transcription
+## Transcricao
 
  That's a good crowd. Yes, it is. All right. Hello, everybody. Hello. I am Mert, the CEO of Helium, and I'm here with Mike, my fellow haircut brother. It's true. And today we're going to talk about a few things, Solana, Galaxy, markets, and everything else. So, Mike, let's start with your big news of the day. It came out a few hours ago.
  So it seems Galaxy is launching this thing called Sweep, a tokenized liquidity fund, and it's on Solana. So tell me about exactly what Sweep is, how it works, why it's important. Yeah, so Sweep is State Streets, you know, $5 trillion asset manager version of BlackRock's Biddle. It's a tokenized money market fund with some key differences. The biggest difference is,

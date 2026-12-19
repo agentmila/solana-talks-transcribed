@@ -14,16 +14,16 @@ series_index: 052
 
 # Breakpoint 2025: Build in Abu Dhabi: ADGM Registration Authority (Dmitry Fedotov), R3 (David Rutter)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 13 min
-**Transcription:** 2033 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 13 min
+**Transcricao:** 2033 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 052/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Shall we start with personal personalities? Yeah, I'll start with you if you don't mind. So we want to make this a little bit fun. I just met Dimitri. As you can tell, he's a buttoned up regulator. And by the way, this is the first time I've worn a t-shirt to an event like this. But he's like, oh, I'm just a boring regulator. I'm like, oh, really? What do you do for fun? He goes, well, I fly helicopters. I fly planes. I'm a professional skydiver.
  I was a Formula 3 racer and whatever the motorcycle thing is called. And I thought to myself, what a great way to start a conversation about why should you be considering Abu Dhabi when a regulator is not only forward thinking, but takes on that kind of personal risk and has that much fun and is that cool. So he's immediately became one of the coolest regulators I've ever met. Oh, thank you so much. So there is a twist to this.

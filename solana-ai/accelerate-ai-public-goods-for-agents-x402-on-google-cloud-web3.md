@@ -14,16 +14,16 @@ series_index: 005
 
 # Accelerate AI: Public Goods for Agents - x402 on Google Cloud Web3
 
-**Event:** [SolanaAI](https://www.youtube.com/playlist?list=PLilwLeBwGuK7DT9ofWtiSe9qbXieLgX-T)  
-**Date:** 2026-05-14  
-**Duration:** 8 min  
-**Transcription:** 1361 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [SolanaAI](https://www.youtube.com/playlist?list=PLilwLeBwGuK7DT9ofWtiSe9qbXieLgX-T)  
+**Data:** 2026-05-14  
+**Duracao:** 8 min  
+**Transcricao:** 1361 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 005/18
 
 ---
 
-## Transcription
+## Transcricao
 
  GM. Hey, everybody. Bear with me one second. Okay, so hey, thanks for coming to the session here. My name is Devin Mitchum. I'm part of a Google Cloud Web 3 team. We have Nicole over here in the front. Shout out also from Google. Here to talk about Explorer 2. Who here, just show of hands, who here is running an open cloud or Hermes agent? Okay, 20%. Who here has done an Explorer 2 transaction?
  Giving your agents some stables. Okay, I see a couple hands. Cool. So what I'm going to do today is do a quick run through of, okay, what is X402? What are agents? What is agenda commerce? Got a couple slides with some photos here, some images. If you have any questions, you can hit me here on Twitter. So X402. So there's a great talk after me going deeper than X402, but at least on a Google Cloud for Web 3 side, what we're doing here is we're helping developers

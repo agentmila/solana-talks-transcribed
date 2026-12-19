@@ -14,16 +14,16 @@ series_index: 012
 
 # Breakpoint 2025: Keynote: EXPAAM's Raoul Pal
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 19 min
-**Transcription:** 3356 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 19 min
+**Transcricao:** 3356 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 012/199
 
 ---
 
-## Transcription
+## Transcricao
 
  So My job is the hopium dealer and I've come to inject some hopium in your veins because you lose track of time Horizons you all panic when something goes not according to that your one hourly chart And what I'm trying to do is zoom out as ever take you through the journey I've just given a talk a longer version of this on the other side
  Stage, but really the idea here is to help you through Understanding where we are what's going on and I've got a lot to get through in a very short period of time So let's go What we're all about when it comes to investing in this space is Yes, we're about the technology. Yes, we're about the incredible things we can build we're also about trying to unfuck our future and the idea of the debasement of currency and how it drives asset prices and how We need to get ahead and crypto is

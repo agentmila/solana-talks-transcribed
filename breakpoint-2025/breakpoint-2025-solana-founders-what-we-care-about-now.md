@@ -14,16 +14,16 @@ series_index: 075
 
 # Breakpoint 2025: Solana Founders: What We Care About Now
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 16 min
-**Transcription:** 2863 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 16 min
+**Transcricao:** 2863 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 075/199
 
 ---
 
-## Transcription
+## Transcricao
 
  - All right, hi everyone. It is awesome to be here. That was an exciting intro. I feel like it encapsulates the energy of this week. And this, for me personally, is my fifth Breakpoint, so it's an honor to be on stage here with you guys. And kind of thinking back to that first Breakpoint, the space has changed dramatically. And kind of my first question for you guys was just as a personal reflection, what you guys are most proud of in terms of accomplishing
  accomplishments over the past five years, thinking back to that Breakpoint. Yeah, I'll go first. I think, you know, just the constant reinvention of the network, the ecosystem, and the community. You know, a lot of people just don't even remember, but Solana started as, like, a ghost chain, and then a DeFi chain, and then an FTX chain, and then a NFT chain. That was a whole cycle.

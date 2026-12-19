@@ -14,16 +14,16 @@ series_index: 016
 
 # Accelerate USA: Tether's Bo Hines
 
-**Event:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
-**Date:** 2026-05-11  
-**Duration:** 13 min  
-**Transcription:** 2669 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
+**Data:** 2026-05-11  
+**Duracao:** 13 min  
+**Transcricao:** 2669 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 016/27
 
 ---
 
-## Transcription
+## Transcricao
 
  Good afternoon, everyone. Super excited to be here this afternoon and honored to have Bo Hines, who is the CEO of TetherUS, here with us today. Bo obviously has a critical job working with Tether, and prior to that served as the lead crypto person in the White House who helped get the Genius Act
  so swiftly enacted last year. So there's a lot to talk about today. Bo, just to kind of open up, you've seen this industry from both sides, from working within government and now being on the outside. What has changed going from your role in government to your role as an operator? Oh, man. Well, one, I genuinely am super appreciative of the time I got to spend in the Trump administration. I'm super thankful for the president.

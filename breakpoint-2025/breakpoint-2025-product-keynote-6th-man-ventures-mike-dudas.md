@@ -14,16 +14,16 @@ series_index: 157
 
 # Breakpoint 2025: Product Keynote: 6th Man Ventures (Mike Dudas)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 5 min
-**Transcription:** 945 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 5 min
+**Transcricao:** 945 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 157/199
 
 ---
 
-## Transcription
+## Transcricao
 
  - All right, so I have been tasked with giving a product keynote. I'm a venture capitalist. My product, it's giving people money. Once they have the money, helping them, raising some more money to give people more money. So the product is gonna be a little different than some of the keynotes that you've heard here over the past couple of days. I run Six Man Ventures. We're an early stage crypto VC firm.
  It means many things to many different people. To us, it means we invest typically pre-launch, so at the pre-seed stage. At the seed stage, a product that, hey, maybe has just been launched, it's on test net, or series A, so something that's been launched, it's on main net, and it's starting to grow. And we invest at the crypto application layer. So Solana is a natural home to us. It's the place where the highest concentration

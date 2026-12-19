@@ -14,16 +14,16 @@ series_index: 046
 
 # Breakpoint 2025: Product Keynote: OSL (Eugene Cheung)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 6 min
-**Transcription:** 792 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 6 min
+**Transcricao:** 792 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 046/199
 
 ---
 
-## Transcription
+## Transcricao
 
  So I want to start with a simple idea first. So we all know money moves the world. But the world is actually still struggling to move the money. Remember last time when you tried to send some money to your cousin overseas, right? You tried to open a bank account in a new country. When you tried to make a cross-border payment that needed to be cleared on time. It's not easy.
  It takes time, right? You have to pay a lot more than you have to pay domestically. So it's quite frustrating. So that's why we come up with the three steps, the investable tax on the money movement. So all the waiting, all the spread, all the intermediary,

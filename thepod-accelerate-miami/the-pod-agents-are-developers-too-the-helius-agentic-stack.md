@@ -14,16 +14,16 @@ series_index: 008
 
 # The Pod: Agents Are Developers Too: The Helius Agentic Stack
 
-**Event:** [ThePod at Accelerate Miami](https://www.youtube.com/playlist?list=PLilwLeBwGuK5N62XjqHAnWE3S72SZYc4o)  
-**Date:** 2026-05-15  
-**Duration:** 20 min  
-**Transcription:** 3273 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [ThePod at Accelerate Miami](https://www.youtube.com/playlist?list=PLilwLeBwGuK5N62XjqHAnWE3S72SZYc4o)  
+**Data:** 2026-05-15  
+**Duracao:** 20 min  
+**Transcricao:** 3273 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 008/9
 
 ---
 
-## Transcription
+## Transcricao
 
  All right, well, thank you everybody for coming out. So Nathan and I today are going to talk about why agents are developers too. So when I first joined Helios, I inherited and started to maintain the Helios SDK. It wasn't really a huge priority. I've made updates here and there. I gave it a facelift so it was compatible with Kit, but it kind of just sat around 7,000 to 9,000 weekly downloads, and there were other bigger fish to fry on. And so that all started to change when there was an emergence
  of really good AI models coming out. All the new Opus, you know, and so forth. And then there was also this really big push for autonomous agents on Solana. And so no announcements, no campaigns, no merc tweets, just a couple of PRs to make the SDK a lot more friendly. And we 3x traffic to almost over 30,000 weekly downloads. And so this is where this talk comes from today. It's how did we go from that, you know, it was an afterthought to, oh,

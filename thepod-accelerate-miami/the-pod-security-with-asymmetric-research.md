@@ -14,16 +14,16 @@ series_index: 007
 
 # The Pod: Security with Asymmetric Research
 
-**Event:** [ThePod at Accelerate Miami](https://www.youtube.com/playlist?list=PLilwLeBwGuK5N62XjqHAnWE3S72SZYc4o)  
-**Date:** 2026-05-15  
-**Duration:** 11 min  
-**Transcription:** 1950 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [ThePod at Accelerate Miami](https://www.youtube.com/playlist?list=PLilwLeBwGuK5N62XjqHAnWE3S72SZYc4o)  
+**Data:** 2026-05-15  
+**Duracao:** 11 min  
+**Transcricao:** 1950 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 007/9
 
 ---
 
-## Transcription
+## Transcricao
 
  - All right. Let's see where we want to start. So my name is Jonathan Claudius, and my screen's not working. There you go. Yeah, so my name is Jonathan Claudius. I'm CEO and co-founder of AceMitch Research. Been doing security stuff for 20 years now. I was the chief security officer at Jump Crypto for a number of years, as well as director of security at Mozilla. I think my claim to fame is that my second day at Jump
  was a wormhole hack. So basically, dove straight into crypto, right into a train wreck. But spent a lot of time with that team over the recent years and put them in, I think, a pretty good state, probably one of the better states for security programs in Web3. I gave a talk at the Solana Foundation off-site a couple weeks back, and they had a lot of questions. And there's going to be some time afterwards for questions as well.

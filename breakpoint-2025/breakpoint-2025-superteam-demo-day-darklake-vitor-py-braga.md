@@ -14,16 +14,16 @@ series_index: 153
 
 # Breakpoint 2025: Superteam Demo Day: Darklake (Vitor Py Braga)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 2 min
-**Transcription:** 344 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 2 min
+**Transcricao:** 344 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 153/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello, my name is Vitor. I'm the founder of Dark Lake. It's really hard to get here and try to sell you very fancy ZKPs, but that's what I'm going to try in the next few minutes. Essentially, the idea behind Dark Lake is to see markets as, well, information exchanges. That's what they are. Someone knows a price, someone sees a price, and they trade.
  In Solano, I believe the information flow tends to be, well, not fair. If you have access to a validator, you have access to user intents before they are actually published on-chain, before they are propagated. We decided to take that by building new ZK primitives that allows us to, well, take these same information exchanges and build. However, if you look at how ZK works, if you go talk to a cryptographer, which I'm not,

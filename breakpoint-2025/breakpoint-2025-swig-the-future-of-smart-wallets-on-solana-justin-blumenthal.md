@@ -14,16 +14,16 @@ series_index: 173
 
 # Breakpoint 2025: Swig: The Future of Smart Wallets on Solana (Justin Blumenthal)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 4 min
-**Transcription:** 733 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 4 min
+**Transcricao:** 733 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 173/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Wallets are brittle. They're clunky. If you lose your seed phrase, your assets are literally gone. For those of us who have been building in this space for years, this experience is downright infuriating. It's frustrating. And so we set out to build a better way. That better way is Swig Smart Accounts. I'm Justin Blumenthal, CEO of Swig, and we are building hyper-programmed
  programmable open-source wallets on Solana. Swig is deeply composable with flexible signing methods, chain abstraction across the SVM, and a robust on-chain policy engine for advanced security and complex DeFi strategies. Oops, going backwards. Sorry about that. With Swig, users can bring the simplicity of Web2 logins to the power of on-chain wallets.

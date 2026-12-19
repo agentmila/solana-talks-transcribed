@@ -14,16 +14,16 @@ series_index: 009
 
 # Breakpoint 2025: Product Keynote: Baillie Gifford (Theo Golden)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 4 min
-**Transcription:** 552 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 4 min
+**Transcricao:** 552 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 009/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello, Breakpoint. Wow, folks, thanks so much for having me. It's an honor to be here. I'm Theo Golden. I'm a portfolio manager and tokenization lead at Bailey Gifford. We're a 120-year-old partner-owned asset manager running about $300 billion of assets under management. We're probably most famous for backing the most transformative companies around the world, like SpaceX, Tesla, Stripe, Amazon, Barber, you name it. And we're just passionate
  about harnessing the power of creative innovation. And for years, we have seen that same power, creative disruption, and sheer velocity of innovation on chain. And over the next couple of years, you're going to hear a lot of TradFi folks coming into your world and partaking in the value creation that is sitting right at the edge of your fingertips. But it's important that they understand personally the value that sits in the Solana ecosystem, and that's something we really do.

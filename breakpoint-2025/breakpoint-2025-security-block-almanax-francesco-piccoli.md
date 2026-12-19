@@ -14,16 +14,16 @@ series_index: 116
 
 # Breakpoint 2025: Security Block: Almanax (Francesco Piccoli)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 9 min
-**Transcription:** 1391 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 9 min
+**Transcricao:** 1391 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 116/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hi, everyone. I'm Francesco, co-founder and CEO of Almanacs. At Almanacs, we're building an AI security engineer that can help teams building on Solana ship code without bugs and catch any bugs before bad actors do. We're soon going to have trillions of dollars moving on chain, from life savings, real-world assets, and institutional
  solutions building products on Solana. Blockchains are becoming critical infrastructure. Solana is becoming critical infrastructure. And projects on Solana and protocols on Solana are critical infrastructure. And so we need the best defensive tools we can build to prevent bad actors from exploiting this critical infrastructure. So we're soon going to have superhuman capabilities in many different fields.

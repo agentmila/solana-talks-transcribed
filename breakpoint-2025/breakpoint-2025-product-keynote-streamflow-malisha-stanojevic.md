@@ -14,16 +14,16 @@ series_index: 178
 
 # Breakpoint 2025: Product Keynote: Streamflow (Malisha Stanojevic)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 5 min
-**Transcription:** 640 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 5 min
+**Transcricao:** 640 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 178/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello everyone, Miloš from Streamflow. That was close enough. I'm here to talk about idle cash reserves and how to not lose money. First, briefly about Streamflow. I'm sure most of you here have already heard about Streamflow as we have been helping Solana token projects since 2021. So for over four years now,
  we've been helping with their token operations with vesting, airdrops, token staking, token locks, and different types of programmable large-scale token distributions. We have helped Bonk, Camino, Zeus, Ionet, Wormhole Radio, Metaplex, MetaDAO, and 30,000 different token projects with their operations. And we have distributed tokens to $1.5 million.

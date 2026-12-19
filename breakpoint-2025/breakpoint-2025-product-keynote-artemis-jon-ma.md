@@ -14,16 +14,16 @@ series_index: 047
 
 # Breakpoint 2025: Product Keynote: Artemis (Jon Ma)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 3 min
-**Transcription:** 498 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 3 min
+**Transcricao:** 498 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 047/199
 
 ---
 
-## Transcription
+## Transcricao
 
  - Who's ready for some alpha? We're gonna be talking about payments on Solana. Cool, yeah. My name's John, co-founder and CEO of Artemis. We are a very much fintech stablecoin nerd data team. We serve Tether, Circle, Visa, PayPal, and I'm about to unveil some really cool alpha for this room that I think you guys will appreciate. So, question. How do we actually know that Solana's winning in payments?
  We see that Solana is partnering up with Cash App, which does $280 billion of volume every single year, and Western Union that does $150 billion, but how do we track that payments are actually moving on-chain? So, in the fintech world, we have this metric called total payment volume, and Stripe reports every year that they do, more recently, $1.4 trillion a year in total payment volume. So, how do we actually get that in crypto? And the secret is, you cannot get it on-chain.

@@ -14,16 +14,16 @@ series_index: 008
 
 # Accelerate AI: Solana Incubator Cohort 5
 
-**Event:** [SolanaAI](https://www.youtube.com/playlist?list=PLilwLeBwGuK7DT9ofWtiSe9qbXieLgX-T)  
-**Date:** 2026-05-14  
-**Duration:** 5 min  
-**Transcription:** 1027 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [SolanaAI](https://www.youtube.com/playlist?list=PLilwLeBwGuK7DT9ofWtiSe9qbXieLgX-T)  
+**Data:** 2026-05-14  
+**Duracao:** 5 min  
+**Transcricao:** 1027 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 008/18
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello. Hey, everyone. I'm Imam Notamadi. I head up the Solana Incubator within Solana Labs. You might be asking yourselves, what is the Solana Incubator program? What is Solana Labs? A lot of you might be familiar, but Solana Labs built a lot of the original products and protocols on the Solana network. But as the network has grown, as all of these amazing developers have come in, we've asked ourselves, how do we really scale the knowledge, the expertise, the resources we've built up
  to the next unicorn to be built on Solana? And the Solana Incubator program is the answer to that question, where we bring four to six teams into our New York offices for three months, and we have them build and grow alongside Solana Labs and do everything we can to really propel them forward. We're opening up applications for our fifth cohort now. Cohort one, we had Sanctum. Sanctum 10x their metrics over the course of the program. Cohort two, we were lucky enough to have Marinade in there.

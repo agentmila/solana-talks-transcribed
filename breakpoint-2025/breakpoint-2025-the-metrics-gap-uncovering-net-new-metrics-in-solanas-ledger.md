@@ -14,16 +14,16 @@ series_index: 109
 
 # Breakpoint 2025: The Metrics Gap: Uncovering Net-New Metrics in Solana’s Ledger
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 9 min
-**Transcription:** 1548 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 9 min
+**Transcricao:** 1548 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 109/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hi everyone, my name is Alejandra Martinez and I'm an investor at Foundation Capital, an early stage VC fund in Silicon Valley. We've been proud investors in the Solana ecosystem since 2018 and are excited to join you on stage today. Today we'll be talking about how blockchain data needs to evolve with its context and what we can learn from metrics and their evolution in the early days of the internet. So current consensus is that the most important metric in crypto
  is the one currently going up. It's only natural. We're still in the early stage of crypto and we're so largely momentum driven. And these big growing numbers help us share the massive opportunity that we see in front of us. We've all been through hoops to find these numbers, whether it is the more than 75 developers still building on Solana or the growing number of transactions. The challenge is that a large number isn't necessarily the one that is going to take us to scale.

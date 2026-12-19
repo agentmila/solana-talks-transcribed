@@ -14,16 +14,16 @@ series_index: 158
 
 # Breakpoint 2025: Superteam Demo Day: Latinum.ai (Brendan Regan)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 2 min
-**Transcription:** 394 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 2 min
+**Transcricao:** 394 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 158/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Unless you've been hiding under a rock this year, I think you can all agree that 2025 has been the year of the agent. We firmly believe that 2026 will be the year of agentic commerce. During Black Friday and Cyber Monday sales two weeks ago, over 60 billion of commerce was AI assisted, and that's only going to grow rapidly next year. But merchants, they face a difficult choice. Option one, do I go all in on chat
  with GPT, upload my catalogue to Sam Oatman's platform, give him my customer, give him my data, give him all the leverage. You're now inside his garden and he's got all the power. Option two, you do it yourself. Hire some cracked engineers and figure out how to weave the best AI tools together. It's expensive and it's time consuming. But there's a third option, and that's Latinum. Merchant first infrastructure for agentic commerce.

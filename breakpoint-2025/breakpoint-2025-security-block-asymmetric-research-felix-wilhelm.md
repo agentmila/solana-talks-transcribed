@@ -14,16 +14,16 @@ series_index: 115
 
 # Breakpoint 2025: Security Block: Asymmetric Research (Felix Wilhelm)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 14 min
-**Transcription:** 2316 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 14 min
+**Transcricao:** 2316 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 115/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hi everyone, thanks for having me. So my name is Felix. I'm the co-founder and CTO of Asymmetric Research. We are a Web3 security company and we spend a lot of time securing Solana infrastructure, like validators and bridges, as well as on-chain programs. And in this talk, I want to highlight a couple of key takeaways about the state of Solana program security in 2025. So I think overall, we are seeing
  the space maturing, so the security of on-chain programs is improving, but we are also seeing some movement in the other direction. So I have a couple of high-level things I want to call out and then wrap it up with kind of a forward-looking statement, like how do we make sure we get the space into an even better shape? So the first thing I want to talk about is a bit like the onboarding story for new developers, right? So over the last two years, especially 2024, we have seen a lot of new teams

@@ -14,16 +14,16 @@ series_index: 065
 
 # Breakpoint 2025: Tech Talk: Neon (Ivan Bjelajac)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 9 min
-**Transcription:** 1702 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 9 min
+**Transcricao:** 1702 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 065/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Pleasure to be here and a little bit of a surprise, you know, this is actually my first breakpoint and I'm coming to it as a speaker. I'm actually one of the people that Solana through Neon Labs and Neon EVM was able to convert from Ethereum space to Solana and I'll try to explain why in a couple of sentences. I was one of the, I was a part of Ethereum
  from basically early 2016. I was one of the people in charge of Polygon Edge, which used to be Polygon's EVM client, so I brought over 300 different blockchain use cases to Polygon Edge as a client, you know, back then and after that, for the last two years up until recently when I became the CEO of Neon, I was in charge of strategy at Tenderly and brought, you know, Tenderly infrastructure and tooling

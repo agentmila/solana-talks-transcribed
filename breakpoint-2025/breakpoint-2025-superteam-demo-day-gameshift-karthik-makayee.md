@@ -14,16 +14,16 @@ series_index: 135
 
 # Breakpoint 2025: Superteam Demo Day: GameShift (Karthik Makayee)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 2 min
-**Transcription:** 381 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 2 min
+**Transcricao:** 381 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 135/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Thank you for making out here today. So I'm going to talk a little bit about what we're building at GameShift. So just a little bit of background. Our team's been building here since 2021 on Solana. And this year, we had the opportunity to acquire GameShift from Solana Labs. With GameShift, the first product that we're going to be launching here soon is our AI game engine called Omakase.
  We're really excited about this, and it's going to be able to create experiences like you've never been able to do before in gaming. You can think of it as an engine that lets you take a small quantity of assets, then expand it out using state-of-the-art models. And then we curate those assets, and we actually assemble it on runtime. So some of the benefits you get now is before in generative AI games, you have a lot of latency with like two to five seconds.

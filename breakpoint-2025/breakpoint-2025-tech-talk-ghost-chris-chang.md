@@ -14,16 +14,16 @@ series_index: 086
 
 # Breakpoint 2025: Tech Talk: Ghost (Chris Chang)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 10 min
-**Transcription:** 1394 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 10 min
+**Transcricao:** 1394 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 086/199
 
 ---
 
-## Transcription
+## Transcricao
 
  - Hello, my name is Chris Chang, co-founder of Ghost, also the team by Sandwich.me, the Solana Mev Data Hub. Today, we'll be demystifying the inner works of prop AMs. Prop AM now represent 90% of aggregated swap volume. They're a hot topic on Solana. And today, we will pop the hood and discover how they work
  and then show you how to reverse engineer them. And then we'll zoom in and look at the cat and mouse game between Toxic Flow and prop AMs. So what is prop AMs? Let's read it quickly. Prop AM looks like just another AM from a user's perspective, but they behave more like an on-chain market makers with active coding logic. They're closed source with private strategies and curves.

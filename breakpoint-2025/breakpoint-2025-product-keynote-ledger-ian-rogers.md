@@ -14,16 +14,16 @@ series_index: 093
 
 # Breakpoint 2025: Product Keynote: Ledger (Ian Rogers)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 7 min
-**Transcription:** 1131 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 7 min
+**Transcricao:** 1131 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 093/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hey, everybody. How's your day been? Everybody had a good time? All right. Well, I am happy to be here with you today to talk about the most secure and the easiest to use way to be secure in the entire Solana ecosystem, Ledger. See if I can get my notes on the slide. And the answer is no, but I have them here, so don't worry.
  So I want to be on this slide. So as you guys already know, you could say this year will be the worst year for cybercrime every year for the rest of your life, and you would be right without needing to do any fact-checking. It's because we get more and more value in our ecosystem every day, and it becomes a bigger and bigger target. And also, as you probably know, just a few days ago, Upbit suffered a $37 million hack on Solana assets,

@@ -14,16 +14,16 @@ series_index: 168
 
 # Breakpoint 2025: Product Keynote: Seedplex (Treggs)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 4 min
-**Transcription:** 836 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 4 min
+**Transcricao:** 836 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 168/199
 
 ---
 
-## Transcription
+## Transcricao
 
  I'm Tregs, founder of Seedflex, and I'm here to talk to you about something that I feel strongly about, and that's the fact that tokens need to become more. As I look around this room and this conference, one thing is clear. The talent in crypto is at an all-time high. Smarter, more determined founders are here, and they are here looking to build projects they are quite passionate about. In the same space, we have crypto tokens, which oftentimes are short-term instruments. They're about hype, they're about launching, and ultimately moving on all too quickly. If we want to see this
  crypto companies become truly dominant, they need the ability to compound across decade-long cycles, and that's exactly what we're looking to change at Seedflex. The current tokens have incredible distribution and community evangelizing effects. However, there's no fundamental anchor. These tokens often lack a clear, tangible asset or business model as to why they have value. They have a predictable sell pressure post-TGE, where early-stage investors are understandably

@@ -14,16 +14,16 @@ series_index: 012
 
 # Accelerate AI: How we built Eternal Agents & Institutional x402
 
-**Event:** [SolanaAI](https://www.youtube.com/playlist?list=PLilwLeBwGuK7DT9ofWtiSe9qbXieLgX-T)  
-**Date:** 2026-05-14  
-**Duration:** 8 min  
-**Transcription:** 1371 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [SolanaAI](https://www.youtube.com/playlist?list=PLilwLeBwGuK7DT9ofWtiSe9qbXieLgX-T)  
+**Data:** 2026-05-14  
+**Duracao:** 8 min  
+**Transcricao:** 1371 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 012/18
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello, everyone. Oh, my God. So my name is Mauricio Trujillo Ramirez, also known as Bunny, also known as Conejo Capital. I wear many hats because I've been in tech for quite a few years now, such as everyone in the room, I think. It's a pleasure to be here. I've been a big fan of Solana for the past two years, been building in crypto for about six. I think we built some pretty cool infrastructure, pretty cool tooling for trading, financial, agentic commerce,
  you know, all the good buzzwords for 2026. But we are actually bringing good institutions in-house. I think, well, we're going to have fun. So as I said already, my name is Mauricio Trujillo, also known as Bunny. This all started with, as with many things you do in life, with a great idea and with a tweet. So Jacob Creech at the start of the year was like, oh, like the hardest part of getting on chain for all these,

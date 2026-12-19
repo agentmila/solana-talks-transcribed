@@ -14,16 +14,16 @@ series_index: 001
 
 # The Pod: Land or Lose in Transaction Landing
 
-**Event:** [ThePod at Accelerate Miami](https://www.youtube.com/playlist?list=PLilwLeBwGuK5N62XjqHAnWE3S72SZYc4o)  
-**Date:** 2026-05-15  
-**Duration:** 21 min  
-**Transcription:** 3169 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [ThePod at Accelerate Miami](https://www.youtube.com/playlist?list=PLilwLeBwGuK5N62XjqHAnWE3S72SZYc4o)  
+**Data:** 2026-05-15  
+**Duracao:** 21 min  
+**Transcricao:** 3169 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 001/9
 
 ---
 
-## Transcription
+## Transcricao
 
  Thank you for the foundation for putting this together. Let me connect to everything first, yeah? Who here has already landed transactions on Solana? Which RPC do you use? Tibor? Helios? Which RPC do you guys use? Who? Solana Vibe Station, okay. Triton? What else? Someone was here also raising hand. Huh?
  Triton also. Only one Helios, yeah? Plus my ex-team member, so. Helios? Quicknode, okay. So, you know, I'm doing this kind of like, I'm meeting traders right now and I'm asking around, and what they say right now is, like, Viktor, we never know how we are going to land transactions, so we just use, like, many of them, including Bloxroute and Helios and Quicknode and Triton,

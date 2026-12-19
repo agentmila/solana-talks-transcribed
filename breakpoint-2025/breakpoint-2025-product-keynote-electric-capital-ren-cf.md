@@ -14,16 +14,16 @@ series_index: 160
 
 # Breakpoint 2025: Product Keynote: Electric Capital (Ren CF)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 5 min
-**Transcription:** 703 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 5 min
+**Transcricao:** 703 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 160/199
 
 ---
 
-## Transcription
+## Transcricao
 
  - Cool. Thank you all for coming out. Last day of Breakpoint, it's been an honor to have the chance to speak here today. Today I'll be talking about something that we spend a lot of time thinking about, which is how do we get to the first trillion dollar dApp and billions of users on chain? One of the patterns that we see in technology is that when unit costs decrease,
  and capabilities increase, entirely new applications become possible. This pattern is most apparent with the internet, with costs coming down 99.9% and usage increasing 7,000x since the 1990s. This phenomenon is commonly referred to as Jevons Paradox. Jevons Paradox occurs when efficiency improvements lower the cost of a resource, product, or good,

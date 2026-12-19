@@ -14,16 +14,16 @@ series_index: 147
 
 # Breakpoint 2025: Update From Solana Mobile: The Seeker Economy: Solana Mobile (Emmett Hollyer)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 10 min
-**Transcription:** 1677 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 10 min
+**Transcricao:** 1677 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 147/199
 
 ---
 
-## Transcription
+## Transcricao
 
  - Hey, everyone. I'm Emmett, General Manager of Solana Mobile. And based on what I heard backstage, it sounds like most of you either already own a Seeker or at least know what Seeker is. But for those of you that don't, Seeker is our definitive Web3 mobile device. You know, we set out to build something that for people who really care about crypto but don't have access to the security that they need or the usability that they need or the access to apps
  that they need, we wanted to solve those problems for users. And so last time I was on stage, Seeker had been announced, but we hadn't yet started shipping. And so I think at that time, there were understandably some open questions from the community. You know, could we deliver on this idea of a super seamless UX? Could we build hardware that people actually liked that wasn't just a novelty? And would developers show up? Would there be apps that people actually wanted to use? It was a leap of faith.

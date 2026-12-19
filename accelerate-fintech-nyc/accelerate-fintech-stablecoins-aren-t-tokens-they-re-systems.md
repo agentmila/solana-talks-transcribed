@@ -14,16 +14,16 @@ series_index: 006
 
 # Accelerate Fintech: Stablecoins Aren't Tokens — They're Systems
 
-**Event:** [Accelerate Fintech NYC](https://www.youtube.com/playlist?list=PLilwLeBwGuK6-wBP_gzpYOc9gTRqu-2YT)  
-**Date:** 2026-05-13  
-**Duration:** 10 min  
-**Transcription:** 1555 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate Fintech NYC](https://www.youtube.com/playlist?list=PLilwLeBwGuK6-wBP_gzpYOc9gTRqu-2YT)  
+**Data:** 2026-05-13  
+**Duracao:** 10 min  
+**Transcricao:** 1555 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 006/8
 
 ---
 
-## Transcription
+## Transcricao
 
  Coming up next, we have another builder, the head of engineering at Paxos, Derek Gottfried, who's going to talk about how stablecoins aren't just an asset in a wallet, but a system in it of themselves. All right, thank you. Boy, these clickers are hard. First of all, thanks to everyone for making it out and to Solana for hosting this. By the way, I saw a video version of that demo before, and somehow,
  I was in double time. And so it felt accelerated. It was amazing, because it was a very compressed version. And congrats to them for putting that together. It's an awesome resource. I wanted to maybe take a different tact here. And I think tokens and the way that we think about tokens are kind of the underpinning here. But it's not just about tokens. And so I'm going to walk through a little bit of a story.

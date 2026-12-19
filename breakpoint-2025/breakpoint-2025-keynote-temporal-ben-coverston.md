@@ -14,16 +14,16 @@ series_index: 058
 
 # Breakpoint 2025: Keynote: Temporal (Ben Coverston)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 10 min
-**Transcription:** 1274 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 10 min
+**Transcricao:** 1274 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 058/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Centralized markets don't fail loudly. They fail quietly. Centralized markets, they fail with small skews, invisible advantages, and decisions no one can see. That's exactly the problem
  in Solana's block building infrastructure today. Less competition doesn't just reduce efficiency. It erodes trust. So instead of rebuilding a better monopoly, we rebuilt the market. I'm Ben. I'm the co-founder and CEO of Temporal and Harmonic.

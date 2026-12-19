@@ -14,16 +14,16 @@ series_index: 014
 
 # Accelerate AI: Teaching your AI to manage your wealth onchain
 
-**Event:** [SolanaAI](https://www.youtube.com/playlist?list=PLilwLeBwGuK7DT9ofWtiSe9qbXieLgX-T)  
-**Date:** 2026-05-14  
-**Duration:** 10 min  
-**Transcription:** 1867 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [SolanaAI](https://www.youtube.com/playlist?list=PLilwLeBwGuK7DT9ofWtiSe9qbXieLgX-T)  
+**Data:** 2026-05-14  
+**Duracao:** 10 min  
+**Transcricao:** 1867 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 014/18
 
 ---
 
-## Transcription
+## Transcricao
 
  Perfect. GM, GM. A couple quick questions. You guys can raise your hand. Who here is genuinely excited about the suits invading our space? OK, we have a few in the back. Who here is terrified of their clod or chat GPT history being leaked? Everyone, OK. Finally, who here has heard about Zerion or knows what we do?
  OK, yeah, I'm like a recovering EVM maxi myself, so I'm kind of new to the Solana space, but we've appreciated how the space has embraced us with open arms in the last year. So I'll kind of share a little bit more context of what Zerion is before diving into like sharing a little bit on what we're releasing. But I'm super excited to be here. My name is Abby. I lead product at Zerion. Zerion is a wallet infrastructure company, and I'll unpack more on what that means in a second.

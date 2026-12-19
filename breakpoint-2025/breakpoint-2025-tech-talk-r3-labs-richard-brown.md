@@ -14,16 +14,16 @@ series_index: 101
 
 # Breakpoint 2025: Tech Talk: R3 Labs (Richard Brown)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 9 min
-**Transcription:** 1607 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 9 min
+**Transcricao:** 1607 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 101/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hi everybody, yep, so I'm Richard Brown, I'm CEO at R3 Labs. Don't lynch me, but we're the firm who invented the private permissioned blockchain. So over 10 years, we've built dozens of live networks, we've got tens of billions of dollars of assets issued across them. But there really is only so far you can take that model. So yes, we've got these dozens of live networks, billions of assets, most of the world's largest financial institutions are using it.
  They're using our technology, they're transacting across these quarter networks. These banks, these financial institutions are also our shareholders. So in the TradFi world, the quarter ecosystem, the R3 ecosystem, it really is a big deal. But there's only so far you can take this. There's only so far you can take these private networks. So as soon as the regulatory affordances, as soon as the regulation allowed, we were looking as fast as we could to figure out which of the permissionless networks could we wholeheartedly align to.

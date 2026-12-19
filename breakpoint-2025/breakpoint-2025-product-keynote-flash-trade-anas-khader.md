@@ -14,16 +14,16 @@ series_index: 105
 
 # Breakpoint 2025: Product Keynote: Flash Trade (Anas Khader)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 4 min
-**Transcription:** 752 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 4 min
+**Transcricao:** 752 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 105/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Good afternoon, Solana. Hopefully you had the biggest break point ever. And I'm Anas Abdul Khader. I'm the co-founder and CEO at FlashTrade. FlashTrade is Solana's leading perpetuals exchange where you can trade leverage with up to 500x leverage. And moving ahead, since the theme is all about fees, revenues, and numbers, let's get started. So, Solana has been, FlashTrade has been launched since 2013.
  It has done more than $18 billion in volume while earning more than $11 million in fees for our LPs and generating more than $4 million in revenues. That's something that we have been done while fully being bootstrapped. Call it the power of internet capital markets, fully powered by Solana. And yeah, apart from that, we are the only exchange on Solana that offers equities, forex, commodities, and

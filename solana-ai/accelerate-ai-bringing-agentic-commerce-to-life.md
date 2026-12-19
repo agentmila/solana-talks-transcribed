@@ -14,16 +14,16 @@ series_index: 015
 
 # Accelerate AI: Bringing Agentic Commerce to Life
 
-**Event:** [SolanaAI](https://www.youtube.com/playlist?list=PLilwLeBwGuK7DT9ofWtiSe9qbXieLgX-T)  
-**Date:** 2026-05-14  
-**Duration:** 6 min  
-**Transcription:** 1000 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [SolanaAI](https://www.youtube.com/playlist?list=PLilwLeBwGuK7DT9ofWtiSe9qbXieLgX-T)  
+**Data:** 2026-05-14  
+**Duracao:** 6 min  
+**Transcricao:** 1000 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 015/18
 
 ---
 
-## Transcription
+## Transcricao
 
  Well, thank you, everybody. My name is Louis. I co-founded ATXP. That stands for the Agent Transaction Protocol, something we started building before X402 MPP and a lot of this stuff even existed. But thank you to Solana, Coinbase, Tempo, Stripe, everybody that has done great work, a bunch of you in this room. We've been able to take ATXP up a step from a protocol, and now it's more of a platform.
  So what can you do? What does it look like? Like most of the speakers in this room, I built this demo very similar to how they built theirs. I had an agent do it. So what is this? This is ATXP.chat. It is a version of ChatGPT meets Claude meets Grok meets every model. With just a couple of clicks,

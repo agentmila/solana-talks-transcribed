@@ -14,16 +14,16 @@ series_index: 006
 
 # The Pod: p-token: The Road to Mainnet
 
-**Event:** [ThePod at Accelerate Miami](https://www.youtube.com/playlist?list=PLilwLeBwGuK5N62XjqHAnWE3S72SZYc4o)  
-**Date:** 2026-05-15  
-**Duration:** 18 min  
-**Transcription:** 2672 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [ThePod at Accelerate Miami](https://www.youtube.com/playlist?list=PLilwLeBwGuK5N62XjqHAnWE3S72SZYc4o)  
+**Data:** 2026-05-15  
+**Duracao:** 18 min  
+**Transcricao:** 2672 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 006/9
 
 ---
 
-## Transcription
+## Transcricao
 
  All right, I think we can start. So I'm Fibo. I'm on the Dev Platform team at Anza. So today, yeah, we're going to talk a little bit about Ptoken, everything that we have done to bring it to mainnet. And I'm going to try to answer the question that maybe everybody's asking, like, when is it going to be on mainnet? Cool. Just to start, if you haven't heard about Ptoken,
  the token program is described on CMD 266. You might ask why we need a more efficient token program. You probably know that the token program is one of the most used programs on Solana. So if we make the token instructions cheaper, meaning using less compute units, we can actually free up block space for other transactions.

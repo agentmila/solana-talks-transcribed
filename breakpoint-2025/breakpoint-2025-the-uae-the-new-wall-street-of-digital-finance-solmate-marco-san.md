@@ -14,16 +14,16 @@ series_index: 186
 
 # Breakpoint 2025: The UAE: The New Wall Street of Digital Finance: Solmate (Marco Santori)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 10 min
-**Transcription:** 1538 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 10 min
+**Transcricao:** 1538 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 186/199
 
 ---
 
-## Transcription
+## Transcricao
 
  We were just talking with Marko backstage. It's our sixth day of conference because it was Abu Dhabi Finance Week and we were shilling Solana to Treadfy investors from Monday until Thursday. So we thought it would be good that we would explain you what we are actually working on. And so, you know, I founded Roku AX in 2018 and then
  in September, Solmate was a Solana DAT being put together. They were raising $300 million and from Roku AX we invested $50 million. So we're an anchor investor of the DAT and that's how our joint work started. Now, this was just the beginning because then we started to, you know, discuss and talk and we actually realized it's much better that we shift the DAT business into a revenue and earnings business.

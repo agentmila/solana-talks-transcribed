@@ -14,16 +14,16 @@ series_index: 081
 
 # Breakpoint 2025: Sorare x Solana: Transforming Sports, Crypto and Collecting: Sorare (Nicolas Julia)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 4 min
-**Transcription:** 608 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 4 min
+**Transcricao:** 608 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 081/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hi, everyone. At Sorrel, we are bringing the best IP in the world of sports on chain. And to do that, we are producing officially licensed cards that you can play in a fantasy sports game where you can win thousands of souls every single week. So for those of you who don't know about-- for those of you who don't
  know about Sorrel, basically the product is quite simple. You would scout the athletes that you love. You collect these cards. And you can play with them in a fantasy sports game. And based on the performance of the player on the pitch, you can win experiences like meeting Zidane or Mbappe or athletes or prizes like soul and so on.

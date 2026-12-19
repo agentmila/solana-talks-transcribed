@@ -14,16 +14,16 @@ series_index: 146
 
 # Breakpoint 2025: Superteam Demo Day: Encifher (Rishabh Gupta)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 2 min
-**Transcription:** 380 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 2 min
+**Transcricao:** 380 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 146/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello everyone, GM GM. So my name is Rishabh and I'm the founder of Encrypt.Trade. So we're building a privacy engine for Solana DeFi. So we know that 85 million tokens have been launched on Solana last year, which makes it the hub for internet capital markets. It's going towards the decentralized NASDAQ, but that cannot be truly achieved unless we have on-chain privacy. There are some solutions trying to do it, but they are either not live, they are slow in performance, or they fold
  down. We are trying to solve that. Introducing Encrypt.Trade. We allow users to interact with deep liquidity applications like Jupiter, Drift, with compliant privacy. We have gone through two layers of audits and provide private execution in under five seconds. We scale along with Solana and not just in theory, I mean in practice as well. Our core innovation is a cryptographic coprocessor. We are

@@ -14,16 +14,16 @@ series_index: 184
 
 # Breakpoint 2025: Perle Labs Creator: The Frontline of Human-Led AI (Ahmed Rashad)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 5 min
-**Transcription:** 856 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 5 min
+**Transcricao:** 856 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 184/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello everyone I'm Ahmed Rashad the founder of Pearl AI and Pearl Labs and we are We build data sets and we curate them and we label them from frontier labs for for frontier labs for startups all over the world in the US and Europe and in the Middle East and today We are doing a release of a new product that I wanted to share with you, which is Pearl
  Labs creator So Let's see. Yep. So it's Pearl Labs creator and I I've actually had a very untraditional Approach to to tech and how I started I started in tech about a little over two decades ago I actually was an offshore oil driller taught myself how to code built a product and sold it and became a tech guy 20 years ago since then I've I've done a whole bunch of things went to MIT McKinsey Amazon and later I was building all their data operations at scale AI and from there across all of these

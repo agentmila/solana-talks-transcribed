@@ -14,16 +14,16 @@ series_index: 030
 
 # Breakpoint 2025: One Chain to Rule Them All: Can Solana Alone Support Wall Street's Demands?
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 15 min
-**Transcription:** 2666 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 15 min
+**Transcricao:** 2666 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 030/199
 
 ---
 
-## Transcription
+## Transcricao
 
  All right, welcome everybody this is gonna be really exciting we have 14 minutes and 48 seconds to decide if Solana alone can support all of Wall Street and demands Max can you give like a 10-second introduction to yourself? We'll get to your opening statement in a second. Just introduce yourself. Hi everyone. I'm max I work at Anza we work on the agave client building Solana making it IBRL make it ready for internet capital markets Amazing Ren perfect. You look just like your photo
  Why don't you introduce yourself? Hi, I'm Ren. I'm a general partner at electro capital We've been longtime investors in Solana supporting the ecosystem bitwise as well and excited here to Play devil's advocate to max. That's right. All right, we're gonna run this as a traditional debate We're gonna give two minute opening statements and then I'm gonna moderate a discussion Max we'll start with you two minutes started at 14 you get to 12

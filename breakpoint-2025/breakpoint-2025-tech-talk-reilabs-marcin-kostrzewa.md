@@ -14,16 +14,16 @@ series_index: 119
 
 # Breakpoint 2025: Tech Talk: Reilabs (Marcin Kostrzewa)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 7 min
-**Transcription:** 1192 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 7 min
+**Transcricao:** 1192 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 119/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hey everyone, thanks for coming. This talk is to unveil Sunspot, which is a toolchain that lets you run ZK on Solana without pain, or at least with the minimal amount of pain possible with the current state of ZK tooling. So first of all, let's talk about why should you care? Why is it even important to be talking about zero leverage cryptography? How can it help you in your own applications, in your projects?
  So we have a bunch of different things that ZK enables that are very difficult to achieve otherwise. First of all, private transactions. Obviously, we have things like mixers, which are really controversial. Maybe don't do them. But at the same time, we are talking about onboarding institutions on-chain, for example. And the institutions are not going to be super happy about everyone, every chain analysis company being able to see what they're doing, what they're buying, what they're selling, and so on and so forth.

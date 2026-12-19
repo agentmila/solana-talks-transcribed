@@ -14,16 +14,16 @@ series_index: 004
 
 # The Pod: Launch on the Solana dApp Store
 
-**Event:** [ThePod at Accelerate Miami](https://www.youtube.com/playlist?list=PLilwLeBwGuK5N62XjqHAnWE3S72SZYc4o)  
-**Date:** 2026-05-15  
-**Duration:** 9 min  
-**Transcription:** 1671 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [ThePod at Accelerate Miami](https://www.youtube.com/playlist?list=PLilwLeBwGuK5N62XjqHAnWE3S72SZYc4o)  
+**Data:** 2026-05-15  
+**Duracao:** 9 min  
+**Transcricao:** 1671 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 004/9
 
 ---
 
-## Transcription
+## Transcricao
 
  Yeah. Hey, everyone. Thanks for coming today. Quick intro by myself. My name is Mike, and I'm leading DevRel for Solana Mobile. And today's talk is just a quick overview of what Solana DevStore looks like as a developer and distribution platform if you're building an app. So first quick thing to cover, what is Solana Mobile, and what do we do? So our mission is we believe mobile is important, and we need to bring crypto onto mobile.
  If we want to bring mass adoption to crypto, there needs to be a path forward in the mobile space. But kind of the current problem is that Apple and Google right now are the gatekeepers, and they're the incumbents, and they're hostile to crypto. I've talked to so many apps that have had basically spent months, even years, building a mobile app just to get blocked at the app review stage, trying to publish to the app store. And this has really been hurting innovation,

@@ -14,16 +14,16 @@ series_index: 134
 
 # Breakpoint 2025: Product Keynote: Nansen (Charlie Kavanagh)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 5 min
-**Transcription:** 764 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 5 min
+**Transcricao:** 764 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 134/199
 
 ---
 
-## Transcription
+## Transcricao
 
  GMGM everyone, I am Charlie from Nansen. Today, I will be introducing a new way to trade. Nansen's mission has always been to surface the signal and to create winners. What this means is that we help investors in crypto to grow their portfolios. We've been doing this for the last six months.
  We've been doing this for the last six years. And we've enabled more than one million users to win on-chain. We do this by labeling wallets. We have more than 450 million wallets labeled, including funds, entities, KOLs, angel investors, and more. We have lightning-fast analytics. We provide data in real time across every chain that matters.

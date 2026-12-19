@@ -14,16 +14,16 @@ series_index: 171
 
 # Breakpoint 2025: This House believes that Solana culture is cooked.
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 24 min
-**Transcription:** 4246 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 24 min
+**Transcricao:** 4246 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 171/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hey guys, thanks for joining us after lunch. Appreciate you taking the time to learn why Solana culture is firmly cooked. So I've been in Solana since early 2021, full time for over four years now. And I've seen the culture dynamics a lot over that time period. And it's pretty clear things are in a different place today. And so early days, 2021, Solana was nothing.
  It was just a dream, right? It was like, is there any chance that we can possibly overcome Ethereum? Ethereum was everything in crypto smart contract world then. This was firmly the era of chewing glass. Tools on Solana sucked. Chain was breaking all the time. Open source project came around called Anchor. All the devs in the community pushing to that, try and create tooling to like get some product out the door. And so there was the world, the Ethereum community,

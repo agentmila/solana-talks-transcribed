@@ -14,16 +14,16 @@ series_index: 034
 
 # Breakpoint 2025: Simplified ETF Access for Solana: Bitwise Asset Management (Matthew Hougan)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 10 min
-**Transcription:** 1696 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 10 min
+**Transcricao:** 1696 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 034/199
 
 ---
 
-## Transcription
+## Transcricao
 
  So I want to give you a little talk, not about BSOL, not about our ETF, although I'd love to do that, but just about why ETFs matter. You all know about Bitwise, so I'll skip that over. This is what I'm going to talk about, why ETFs matter, how they work, what to expect, and how we talk to institutions about Solana in 8 minutes and 52 seconds. I wanted to start here. Everyone in crypto feels really good about the size of this industry.
  It's a $1 trillion industry from a market cap perspective. The first reason ETFs matter is that actually we're like a tiny planet in a broader solar system. That's the size of the equity and fixed income markets, massively larger. That's why this question of when the institutions are coming matters so much, because even a little bit of capital from this $260 trillion investment market going into our little $3.1 trillion market would have a big effect.

@@ -14,16 +14,16 @@ series_index: 029
 
 # Breakpoint 2025: Bullish on Solana: Bullish (Michael Lau)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 4 min
-**Transcription:** 638 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 4 min
+**Transcricao:** 638 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 029/199
 
 ---
 
-## Transcription
+## Transcricao
 
  It's an absolute pleasure to be here at Solana Breakpoint. It's been an incredible day, the energy outside, people building the future of capital markets here. So my name is Michael Lau. I'm the Senior Vice President, Group Head of Business Development at Bullish. I'm also the Chairman of Consensus, which is the flagship conference franchise of Coindesk. After spending about a decade working in traditional capital markets, I made the switch over six years ago to join Bullish. At that time, it was just a prototype.
  20-something people. And they said to me, hey, Michael, one day we're going to have customers. We need a customer guy. And I was like, great. I love customers. I'll be the customer guy. And in those early days, when we were thinking about who our target market was, I put together this chart that basically had three bars representing the difference between institutional versus retail-driven volumes. The first bar was U.S. equity markets, 200-plus-year-old exchanges with about 80% of that volume driven by institutions. The second bar was the Chinese equity markets.

@@ -14,16 +14,16 @@ series_index: 108
 
 # Breakpoint 2025: Gold Capital Markets: Oro Labs (Usman Saleem)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 3 min
-**Transcription:** 430 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 3 min
+**Transcricao:** 430 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 108/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hi everyone, my name is Osman and I'm the founder of Oro Labs. Today I'll be talking to you about gold capital markets. Gold is one of the oldest and largest financial assets ever, right? It trades globally, it settles globally. But capital markets surrounding gold have always been fragmented, opaque and slow. This is not a product problem. It is a market structure problem.
  Oro is building that market structure for tokenized gold, enabling yield, settlement and composability. An important asset like gold needs a unified market that can enable new market primitives and shared primitives to be built on it. Tokenized gold today represents the same problems that physical gold faces. There is no yield, no unified settlement and no shared market primitives.

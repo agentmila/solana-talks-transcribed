@@ -14,16 +14,16 @@ series_index: 069
 
 # Breakpoint 2025: Going Public on Internet Capital Markets: Metaplex Foundation (Stephen Hess)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 8 min
-**Transcription:** 1354 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 8 min
+**Transcricao:** 1354 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 069/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Good afternoon, everyone. My name is Steven. I'm the founder of Metaplex, director of the Metaplex Foundation. Today, I'm excited to talk about going public on the internet capital markets, or in short, how to launch a token on Solana in the right way. To start, it's important to note that internet capital markets isn't just a tagline. We're in the middle of a fundamental change in global capital and market structure, with
  over $3 trillion in crypto assets today and growing. And importantly, people are actually using blockchains to trade at scale for the first time, not just to hold tokens. This is important because if you can only access crypto assets through centralized exchanges, we've failed in providing open and borderless finance. Here you can see it's not just on-chain trading that's increasing, but a major trend from

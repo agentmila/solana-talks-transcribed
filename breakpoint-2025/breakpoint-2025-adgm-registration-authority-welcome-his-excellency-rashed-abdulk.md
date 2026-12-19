@@ -14,16 +14,16 @@ series_index: 001
 
 # Breakpoint 2025: ADGM Registration Authority Welcome (His Excellency Rashed Abdulkarim Al Blooshi)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 7 min
-**Transcription:** 661 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 7 min
+**Transcricao:** 661 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 001/199
 
 ---
 
-## Transcription
+## Transcricao
 
  ♪ ♪
  ♪

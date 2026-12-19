@@ -14,16 +14,16 @@ series_index: 161
 
 # Breakpoint 2025: Superteam Demo Day: Pye (Erik Ashdown)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 2 min
-**Transcription:** 407 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 2 min
+**Transcricao:** 407 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 161/199
 
 ---
 
-## Transcription
+## Transcricao
 
  All right, guys. Who stakes? Who stakes their Solana? Show of hands. All right. I like it. Thank you. All right. We're Pi. We're building something called stake trading, where we're turning idle stake into productive capital. So what you probably don't know is the validator space is evolving, and validators are starting to look more like asset managers than ever before. Stakers, institutional stakers, are asking for custom lockups. They're asking for the ability to hedge.
  They're looking for access to DeFi and ways to generate outsized yield that they didn't ask for before. So we've seen this, and we've addressed it, and we're building this brand-new primitive that enables asset managers to access these types of features without ever leaving the validator. Our mission, help validators attract, retain, stake, and generate more revenue, give stakers better visibility over their staking awards, stronger controls, and more utility over what they can do with it.

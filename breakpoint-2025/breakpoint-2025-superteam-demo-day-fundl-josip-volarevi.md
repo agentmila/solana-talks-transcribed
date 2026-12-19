@@ -14,16 +14,16 @@ series_index: 128
 
 # Breakpoint 2025: Superteam Demo Day: Fundl (Josip Volarević)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 2 min
-**Transcription:** 446 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 2 min
+**Transcricao:** 446 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 128/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hi, everyone. I'm Josip. I'm a developer and founder on Solana since 2021. And over the last couple of years, I've helped over 200 founders raise over $6 million in capital through VCs, hackathons, and grants, and so forth. And as I was helping these teams raise millions, I figured that there is one thing that I love doing the most. Essentially, I became good at fundraising as I love people asking money. And I want to build a platform where other founders can also raise capital.
  Now, we have a platform like that in Web 2.0. It's called Kickstarter. In the last 15 years, Kickstarter launched successfully 300,000 projects with over $9 billion pledged. Now, this number is actually cracked. But when you think about it in respect of Web 3.0, 15 years of Kickstarter effort equal to nine CrowdCoin launches. Furthermore, 90% of users quit from using Kickstarter after backing just two projects.

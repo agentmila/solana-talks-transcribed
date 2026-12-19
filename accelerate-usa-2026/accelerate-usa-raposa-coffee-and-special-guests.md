@@ -14,16 +14,16 @@ series_index: 010
 
 # Accelerate USA: Raposa Coffee and Special Guests
 
-**Event:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
-**Date:** 2026-05-11  
-**Duration:** 7 min  
-**Transcription:** 789 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
+**Data:** 2026-05-11  
+**Duracao:** 7 min  
+**Transcricao:** 789 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 010/27
 
 ---
 
-## Transcription
+## Transcricao
 
  How we doing today? Come on, we need better than that. Let me see some Reposa energy. Yeah, that's more like it. All right, this is going to be fun, so keep that energy in mind. Three years ago, Reposa didn't exist like this. It wasn't in stores, it wasn't in cafes, it barely existed at all. But it started right here on Solana. We built it
  as an experiment, a coffee brand born on the internet through NFTs, powered by our incredible ecosystem and our die-hard community. And thanks to them, we wouldn't be where we are today. And we turned that into a real-world business with our very own roastery, a line of eight industry-leading specialty nitro cold brews made with a globally patented process,

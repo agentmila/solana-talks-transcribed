@@ -14,16 +14,16 @@ series_index: 059
 
 # Breakpoint 2025: Welcome to Dev Day: Solana Foundation (Solomon Ponomarev)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 4 min
-**Transcription:** 705 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 4 min
+**Transcricao:** 705 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 059/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hey, everyone. I'm Solomon. I'm a product engineer at the Solana Foundation. And I'm super excited to bring to you day two at the Dev Stage. This is my third break point. It's been really great to walk around and see so many new faces, so many familiar ones, and to see all of these ecosystem activations around the venue. There's some really solid ones that are very fun, unique, and quirky. So please make sure to go through the entire venue and see everything that's happening.
  For today, I wanted to do a quick intro on why we're here in the first place and then go through some logistics for the rest of the day. So a year prior, we used to have a lot of developer-focused events called Hacker Houses. Hacker Houses were these event venues maintained by the Solana Foundation to allow developers from across the world to congregate in certain areas to dive deep into certain technical topics and applications.

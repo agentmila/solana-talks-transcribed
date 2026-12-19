@@ -14,16 +14,16 @@ series_index: 004
 
 # Accelerate USA 2026: Arjun Sethi
 
-**Event:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
-**Date:** 2026-05-11  
-**Duration:** 14 min  
-**Transcription:** 2876 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
+**Data:** 2026-05-11  
+**Duracao:** 14 min  
+**Transcricao:** 2876 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 004/27
 
 ---
 
-## Transcription
+## Transcricao
 
  Good afternoon, everyone. My name is Gareth Jenkinson. For those of you that don't know me, I've been in the industry for quite a long time, since 2017. I was with Cointelegraph for five or six years, and I've recently joined the block. It's a great pleasure to be in conversation with Arjun from Kraken today. It's been an interesting couple of weeks, news-wise, for you guys. Backstage, you kind of said to me, ask me anything and everything. I think the MoneyGram news that came out today is the most sort of top of mind, but you also
  said the acquisition of Bitnomial. For everyone out there, can you give us a kind of TLDR behind these deals? Yeah, so thanks for having me. Look, if you take a look at the overall ecosystem, over the last 10 years, we went from BTC to ETH to other Layer 1, Layer 2s, including Solana. And a lot of the fight has been, or the innovation has been around, what's the type of collateral that we're going to have moving forward that we can get access to, or trade, or speculate, or save?

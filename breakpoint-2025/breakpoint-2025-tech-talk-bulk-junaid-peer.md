@@ -14,16 +14,16 @@ series_index: 068
 
 # Breakpoint 2025: Tech Talk: BULK (Junaid Peer)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 15 min
-**Transcription:** 2447 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 15 min
+**Transcricao:** 2447 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 068/199
 
 ---
 
-## Transcription
+## Transcricao
 
  GMJM, I'm Jun from Valk. We're building a next-gen perfs exchange on Solana. A little cool backstory about us. We started out as market makers on Solana and we market made various venues, sport and perfs. Through that, we quickly realized that Solana is the best chain out there to build on, the best chain that also has the highest amount of net inflow of assets, various communities
  and various products, but it lacks a serious trading experience. It all boils down to a couple of things. Latency, robust risk engines and user experience. We are here to solve that. Our aim is to provide execution worth quoting into. It all boils down to blending in performance with decentralization. We provide out three different things.

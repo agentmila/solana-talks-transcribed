@@ -14,16 +14,16 @@ series_index: 033
 
 # Breakpoint 2025: This House rejects political alignment as a growth strategy for crypto.
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 24 min
-**Transcription:** 3479 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 24 min
+**Transcricao:** 3479 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 033/199
 
 ---
 
-## Transcription
+## Transcricao
 
  My name is Miller Whitehouse Levine with the Solana Policy Institute, and this house rejects political alignment as a growth strategy for crypto for four core reasons. I'd like to introduce myself before getting to them, though. Again, my name is Miller Whitehouse Levine. The Solana Policy Institute advocates on behalf of anyone working in the Solana ecosystem in Washington, D.C., and soon to be around the world. If you have policy
  regulatory problems or opportunities, we're here to help you address them. Which brings me to my first point. Policy, politics is relevant to crypto because crypto has been successful and has grown so much. Innovation drives growth. Policy and politics does not. Crypto is relevant in these debates. This debate is happening here on this stage because of the products and the protocols that the folks in this room have built.

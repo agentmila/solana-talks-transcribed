@@ -14,16 +14,16 @@ series_index: 017
 
 # Accelerate USA 2026: Securitize's Carlos Domingo
 
-**Event:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
-**Date:** 2026-05-11  
-**Duration:** 4 min  
-**Transcription:** 743 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
+**Data:** 2026-05-11  
+**Duracao:** 4 min  
+**Transcricao:** 743 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 017/27
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello, everybody. Thanks for having me here. It's my second Solana conference announcing some partnership with companies in the Solana ecosystem, so it's very exciting for us. My name is Carlos Domingo. I'm the co-founder and CEO of Securitize. We're the leading tokenization company, and we're going to announce something today related to how we expand the tokenization ecosystem on Solana. So today, there is around
  $30 billion on RWAs across all the public chains, but really, this is just scratching the surface, and as the chair of the SEC was saying the other day, this feels kind of like the end of the beginning, but we're really, really at the very early days of tokenization. If you think about what's the biggest opportunity that we have in front of us, from an asset class perspective, that's going to be equities and ETFs. Just in the U.S. alone, there is around $110 trillion of equities and ETFs.

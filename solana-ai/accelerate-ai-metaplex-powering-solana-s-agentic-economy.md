@@ -14,16 +14,16 @@ series_index: 002
 
 # Accelerate AI: Metaplex - Powering Solana's Agentic Economy
 
-**Event:** [SolanaAI](https://www.youtube.com/playlist?list=PLilwLeBwGuK7DT9ofWtiSe9qbXieLgX-T)  
-**Date:** 2026-05-14  
-**Duration:** 7 min  
-**Transcription:** 1459 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [SolanaAI](https://www.youtube.com/playlist?list=PLilwLeBwGuK7DT9ofWtiSe9qbXieLgX-T)  
+**Data:** 2026-05-14  
+**Duracao:** 7 min  
+**Transcricao:** 1459 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 002/18
 
 ---
 
-## Transcription
+## Transcricao
 
  Show us your biceps. That's a good idea. How's the volume? A little too loud? Sometimes I speak a little loud. All right, well, thanks so much for having me, everyone. My name is Clay Helms. I'm with the Metaplex Foundation. A lot of you probably know a bit about Metaplex, but I'm excited to share the next leg of our journey that we are building out the agent exchange for Solana. I lead the BDM partnership team at Metaplex. A bunch of my colleagues are here. We'd love to chat with any and everybody
  who's active forefront on Solana or generally building with digital assets. So a little bit of ground context here, right? Some of you probably know Metaplex, but the context needed is we've powered virtually every digital asset narrative and meta on Solana from the beginning. So we have a developer platform. We create token standards, smart contracts, and protocol tools that enable users to create and manage digital assets on chain. So that started with NFTs. The PFP collections that you know,

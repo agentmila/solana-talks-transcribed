@@ -14,16 +14,16 @@ series_index: 021
 
 # Accelerate USA 2026: SOL ETFs on the Rise
 
-**Event:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
-**Date:** 2026-05-11  
-**Duration:** 19 min  
-**Transcription:** 3065 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
+**Data:** 2026-05-11  
+**Duracao:** 19 min  
+**Transcricao:** 3065 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 021/27
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello, everyone. All right, so she introduced me, James. I work at Bloomberg Intelligence. I'll let these guys do a quick intro in themselves. Why don't we start with you, Duncan? Sure. I'm Duncan Moyer. I'm president at 21Shares. We are now Europe's largest crypto asset management firm, ETFs, CTPs, structured products, etc. Hunter? Hello.
  I'm Hunter Horsley, CEO of Bitwise. We're one of the largest crypto asset managers. We do ETFs in the U.S., ETPs in Europe, vaults, staking, alpha solutions, and try to be useful to people investing in the space. All right. Obviously, you both have Solana ETFs in the U.S. and in Europe. What most people want to know is, like, who's buying these things? So let's talk about it from a wealth manager perspective. I guess we'll start with you, Hunter.

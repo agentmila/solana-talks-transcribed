@@ -14,16 +14,16 @@ series_index: 185
 
 # Breakpoint 2025: Solana in the Multi-Chain World by NEAR Intents: NEAR Protocol (Illia Polosukhin)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 8 min
-**Transcription:** 1363 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 8 min
+**Transcricao:** 1363 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 185/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Okay. Well, thanks everyone who made it to the almost end of the day. Really excited to be here. For those who are not familiar with me, I actually, before jumping into blockchain rabbit hole, was AI researcher. I work at Google Research on, effectively, deep learning, machine understanding. And I'm one of the co-authors of Attention is All You Need, which is a paper that introduced Transformers, T and GPT.
  Now, in 2017, I left Google to start AI company. And we quickly realized that we actually need a blockchain so that we can coordinate and pay people around the world. Now, that's how we got to Neo Protocol in 2018. We actually were neighbors with Solana in San Francisco when we were starting. And today I want to talk about kind of cross-chain and what we've been building on the side and how we've been working with Solana.

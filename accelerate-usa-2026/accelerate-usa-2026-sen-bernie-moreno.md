@@ -14,16 +14,16 @@ series_index: 003
 
 # Accelerate USA 2026: Sen. Bernie Moreno
 
-**Event:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
-**Date:** 2026-05-11  
-**Duration:** 13 min  
-**Transcription:** 2548 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
+**Data:** 2026-05-11  
+**Duracao:** 13 min  
+**Transcricao:** 2548 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 003/27
 
 ---
 
-## Transcription
+## Transcricao
 
  Good morning all. It's still morning. So it's a good first day here at Accelerate. We have the crypto king of Congress, I think it is, here with us today, Senator Bernie Moreno. Senator Moreno, you found crypto before crypto found you. When was the first consensus you went to? How do you know crypto so well? So I went to the first conference in 2012, so a long time ago. There was a lot less people and there was a lot more
  questions about whether this is a real industry or not. And I've only been a senator for 15 months, so this has been quite a transition for me. And how has it been on the policymaking side of the industry versus actually working in the industry? Well, you know, it's very similar, honestly. People don't take you seriously. People don't know what they're talking about. You have to convince people of a lot of things that seem like they're common sense. But ultimately, because of President Trump, we're making a lot of progress. We passed the Genius Act.

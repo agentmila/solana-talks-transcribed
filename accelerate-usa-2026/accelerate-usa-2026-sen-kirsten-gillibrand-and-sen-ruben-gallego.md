@@ -14,16 +14,16 @@ series_index: 026
 
 # Accelerate USA 2026: Sen. Kirsten Gillibrand and Sen. Ruben Gallego
 
-**Event:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
-**Date:** 2026-05-11  
-**Duration:** 21 min  
-**Transcription:** 3031 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
+**Data:** 2026-05-11  
+**Duracao:** 21 min  
+**Transcricao:** 3031 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 026/27
 
 ---
 
-## Transcription
+## Transcricao
 
  Senators, thank you so much for joining us here at Solana Accelerate. Here in the room and watching online are the builders, innovators, investors, and founders that are building what we think is the future of finance and the future of technology on Solana. To start off, I think you both have such an incredible body of work in crypto specifically, but I want to start off by talking
  about what folks in this room might not know a lot about, which is the work that you're excited about in the Senate beyond crypto. So I'll start with you, Senator Gillibrand. What are you working on in the Senate beyond crypto that gets you excited to get up in the morning? So, so many things. I am the senior Democrat on the special committee on aging. And so my job is to make sure your grandparents and your parents can age in place with dignity, to make sure they have food on their table,

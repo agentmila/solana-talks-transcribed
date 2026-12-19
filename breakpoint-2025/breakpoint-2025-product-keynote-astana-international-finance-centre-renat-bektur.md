@@ -14,16 +14,16 @@ series_index: 051
 
 # Breakpoint 2025: Product Keynote: Astana International Finance Centre (Renat Bekturov)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 5 min
-**Transcription:** 833 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 5 min
+**Transcricao:** 833 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 051/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Well, good afternoon, everyone. Before I start, some of you may know that on the other side of the city, on the Almeria Island, Abu Dhabi Global Markets is hosting what's called Abu Dhabi Finance Week. And last year, one year ago, there on the balcony of Rosewood Hotel, first time I've met Akshay BD. Some of you may know he is a non-CMO of Solana Foundation Institute. And pretty much,
  it was the first time I've heard about Solana. I learned about Solana. Babak has introduced me to him. But since then, in a year, we've created a Solana super team. We've created a Solana special economic zone. Lily was, I believe, twice in Kazakhstan and once she even moderated discussion with the president of our country. And this year, in September, one of the fund managers in our jurisdiction have launched arguably the first

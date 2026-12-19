@@ -14,16 +14,16 @@ series_index: 042
 
 # Breakpoint 2025: An Institutional Perspective: Solana Goes Mainstream: DBS (Evy Theunis)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 13 min
-**Transcription:** 2359 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 13 min
+**Transcricao:** 2359 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 042/199
 
 ---
 
-## Transcription
+## Transcricao
 
  So, yes, the institutions are here. Is that anything else? Are we all set? We're just done. Appreciate everybody coming out. Very excited to be chatting with you all today. I'm Brian Ramondi, as Juliana said. I head up institutional partnerships at Bitwise. We work very closely with the Solana team. Very excited to be chatting here with my friend, Avi, today. Avi, please take a moment to introduce yourself. Hi, I'm Avi. I'm here from Singapore.
  DBS is Southeast Asia's largest bank. We're the third largest private bank in Asia and we're the second most profitable bank in the world. The 21st largest bank globally. And we've been doing this since 2020. So very excited to talk a bit more about what we've been doing and how it's been going for us. Absolutely. So I guess we would start with what's it been like

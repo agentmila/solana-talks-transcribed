@@ -14,16 +14,16 @@ series_index: 004
 
 # Accelerate AI: Faremeter Superpowers Machine Payments on Solana
 
-**Event:** [SolanaAI](https://www.youtube.com/playlist?list=PLilwLeBwGuK7DT9ofWtiSe9qbXieLgX-T)  
-**Date:** 2026-05-14  
-**Duration:** 15 min  
-**Transcription:** 2345 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [SolanaAI](https://www.youtube.com/playlist?list=PLilwLeBwGuK7DT9ofWtiSe9qbXieLgX-T)  
+**Data:** 2026-05-14  
+**Duracao:** 15 min  
+**Transcricao:** 2345 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 004/18
 
 ---
 
-## Transcription
+## Transcricao
 
  all right well we get set up uh on the technical side here quick show of hands who here is building with ai as a pie all the way in the back all right next question how many people have had an ai agent make a payment on solana all right mixed bag of coins here um cool uh so as dev alluded to my name is pontus um i
  lead agent operations at a company called avk labs um i apparently use really weird display setups um i always fix that

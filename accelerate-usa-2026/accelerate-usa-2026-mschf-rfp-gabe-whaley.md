@@ -14,16 +14,16 @@ series_index: 007
 
 # Accelerate USA 2026: MSCHF RFP - Gabe Whaley
 
-**Event:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
-**Date:** 2026-05-11  
-**Duration:** 9 min  
-**Transcription:** 1626 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
+**Data:** 2026-05-11  
+**Duracao:** 9 min  
+**Transcricao:** 1626 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 007/27
 
 ---
 
-## Transcription
+## Transcricao
 
  What's up, everyone? All right. My name is Gabe. I'm the founder of Mischief. Maybe 10 days ago, I was asked to come here and give a talk, and I was like, gosh, what will I talk about? Mischief's never actually done a crypto project. Maybe people will know about Mischief. Maybe they won't. So what I'm going to do is I'm going to cover some bases for a couple of minutes, and then I'm going to do something that Mischief has never actually done, which is I'm going to submit a request
  for partnerships. So I'm not here to brag on our projects. I'm not here to do a keynote or to launch a product. I'm going to talk about speculative projects that we have not yet figured out how to do, and maybe someone in the audience knows something that I don't, and we have potential to work together. So a little bit of background. A couple of years ago at Art Basel Miami, which I guess is here. Yeah, I guess the last time I've been here was Art Basel Miami.

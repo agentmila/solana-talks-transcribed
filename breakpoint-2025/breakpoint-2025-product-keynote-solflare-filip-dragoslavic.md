@@ -14,16 +14,16 @@ series_index: 003
 
 # Breakpoint 2025: Product Keynote: Solflare (Filip Dragoslavic)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 6 min
-**Transcription:** 648 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 6 min
+**Transcricao:** 648 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 003/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Wow, they weren't lying when they call it absolute cinema this stage You've heard all all of you heard this a thousand times, right and In 2024 alone and for good reason in 2024 alone 9.9 billion dollars was stolen from users because they're simply because they're willingly or unwillingly shared their seed phrases every person
  Who lost funds or know someone who did is far less likely to return to all of this? And while it's much harder to fight Social engineering scams where it uses willingly but unconsciously share their seed phrases. We can drastically reduce the rest how with hardware with hardware wallets The primary job of a hardware wallet is to keep your keys in an offline chip and sign transactions

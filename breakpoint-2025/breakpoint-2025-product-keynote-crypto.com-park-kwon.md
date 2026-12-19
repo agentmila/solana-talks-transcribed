@@ -14,16 +14,16 @@ series_index: 035
 
 # Breakpoint 2025: Product Keynote: Crypto.com (Park Kwon)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 3 min
-**Transcription:** 391 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 3 min
+**Transcricao:** 391 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 035/199
 
 ---
 
-## Transcription
+## Transcricao
 
  - I'm Quan Park, I'm the Global Head of Digital Asset Partnerships at Crypto.com. So, Crypto.com publicly set forth a very ambitious roadmap this year, and thankfully and fortunately, we were able to deliver some of these products earlier than we expected. Some highlights include the growth of our stock and ETF trading, the launch of credit cards,
  sports and event contracts, and custody in the United States, the Level Up program, and a revamp of our main app to improve our user experience. And this year, we continue to expand our support across the Solana ecosystem. Specifically, we added many Solana-based projects to our main app and Exchange, allowing our users to have access and to raise awareness for the Solana ecosystem.

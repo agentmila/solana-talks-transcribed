@@ -14,16 +14,16 @@ series_index: 012
 
 # Accelerate USA 2026: SoFi's Ben Reynolds
 
-**Event:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
-**Date:** 2026-05-11  
-**Duration:** 14 min  
-**Transcription:** 2519 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
+**Data:** 2026-05-11  
+**Duracao:** 14 min  
+**Transcricao:** 2519 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 012/27
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello, everyone. I heard some music in the background, but I don't think we have any crazy showcasing things here. But I'm excited to sit down today with Ben Reynolds. He is the SVP and head of big business banking at SoFi. You have had a long background on the edge of banking and digital assets. You started at Silvergate back in 2016 and recently joined SoFi about six months ago. So maybe so the audience can kind of get to know you,
  at a high level. What was that journey kind of like? And then we'll get into everything now. Yeah, it's been an incredible journey, I guess, is the short answer. So in 2016, really, there was no banks that were really providing banking services to Bitcoin companies. And so the offering was really, really simple. It was really just a bank account for Bitcoin companies. And it was actually that simple. But along the way, we built this thing called the Send Network. And the Send Network allowed our clients to move US dollars 24 hours a day, seven days a week.

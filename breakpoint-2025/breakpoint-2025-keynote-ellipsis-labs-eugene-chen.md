@@ -14,16 +14,16 @@ series_index: 007
 
 # Breakpoint 2025: Keynote: Ellipsis Labs (Eugene Chen)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 9 min
-**Transcription:** 1268 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 9 min
+**Transcricao:** 1268 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 007/199
 
 ---
 
-## Transcription
+## Transcricao
 
  - Hi, everyone. I'm the CEO of Ellipsis Labs. I'm really excited to tell you about what we have coming next. At Ellipsis Labs, our mission has always been to build better markets, better than what we see on centralized venues today. You maybe haven't heard too much about us as a company, and that's really been by design. For the whole history of the company, we've really focused on being
  intentional about focusing on the work rather than focusing on the noise. And a lot of our products sit in the background. But we've been able to deliver some pretty remarkable things to the market so far. And if you've ever traded on Solana, odds are you've already interacted with some of our products without even knowing about it. When we started Ellipsis Labs, liquidity on Solana was dominated by passive AMMs.

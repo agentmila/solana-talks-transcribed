@@ -14,16 +14,16 @@ series_index: 050
 
 # Breakpoint 2025: The Case for Permanent Capital Vehicles: Anagram (Joe Eagan)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 16 min
-**Transcription:** 1410 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 16 min
+**Transcricao:** 1410 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 050/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Thank you. Hello, everyone. I was just informed that this is actually the longest talk at Breakpoint this year. And so I decided to make it the most boring 20 minutes of your day and talk to you about permanent capital. But hopefully we've put enough memes and hot takes in here to keep you entertained a little bit. And to start with, LPs make you dumb.
  I am Joe Egan, the co-founder of Anagram. We are a permanent capital crypto holding company. We build products in the crypto ecosystem. We incubate products and we also invest directly off our balance sheet into crypto projects, portfolio companies and tokens. When we started Anagram, we wanted to think natively and from first principles about how to allocate capital in the crypto space.

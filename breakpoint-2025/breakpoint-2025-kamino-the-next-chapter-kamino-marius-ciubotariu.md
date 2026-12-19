@@ -14,16 +14,16 @@ series_index: 072
 
 # Breakpoint 2025: Kamino: The Next Chapter: Kamino (Marius Ciubotariu)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 5 min
-**Transcription:** 711 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 5 min
+**Transcricao:** 711 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 072/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello, everyone. My name is Marius. I'm one of the co-founders of Camino. And today, I would like to talk to you about where on-chain lending and on-chain borrowing is going next. For context, Camino is the biggest borrowing platform on Solana. We have issued over $10 billion of loans, over $100 million in interest revenue, and we have over $4 billion of assets supplied.
  And lastly, but most importantly, and my most proud personal achievement, is that for the past cycle, there has been no single instance of bad debt accrued to users. This is the foundation on which we're building. By now, you have already heard the story. Everything is moving on-chain. New assets are coming to the chain every day, and new borrowers and new players are coming to the chain every day.

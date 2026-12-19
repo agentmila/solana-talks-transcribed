@@ -14,16 +14,16 @@ series_index: 025
 
 # Accelerate USA: Forward Industries' Kyle Samani and Special Guest
 
-**Event:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
-**Date:** 2026-05-11  
-**Duration:** 14 min  
-**Transcription:** 2377 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
+**Data:** 2026-05-11  
+**Duracao:** 14 min  
+**Transcricao:** 2377 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 025/27
 
 ---
 
-## Transcription
+## Transcricao
 
  Good afternoon, Accelerate crew. Thank you all for being here on our first day of Accelerate here in the afternoon, getting ready to close this out for the day. I have a special guest with us here today. His name is Michael Weiss. I've had a good chance to know Michael over the last few months. Michael has a deep background in fintech and private products, as we'll get to in a second. And we've been kind of ideating over the future of RWAs, how credit's going to grow on-chain,
  how we're going to bring alternative assets on-chain, and we thought it would be good to bring Michael in for a conversation today. Michael, you founded a company called Yieldstreet a little while ago. Why don't you start us off by telling us a little bit about your background and about Yieldstreet? For sure. So first of all, it's great to be here, and I appreciate you bringing me out, Kyle. So Yieldstreet was really founded with a very simple idea. The idea was, hey, all of the wealthiest people in the world and the biggest institutions are growing their wealth really through the private markets,

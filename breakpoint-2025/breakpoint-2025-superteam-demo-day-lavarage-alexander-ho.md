@@ -14,16 +14,16 @@ series_index: 139
 
 # Breakpoint 2025: Superteam Demo Day: Lavarage (Alexander Ho)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 2 min
-**Transcription:** 274 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 2 min
+**Transcricao:** 274 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 139/199
 
 ---
 
-## Transcription
+## Transcricao
 
  GM, I'm Alex, co-founder of Loverage. We're witnessing two revolutions converging on-chain, the tokenization of everything and the decentralized trading on anything. Memes and prediction market tokens, they are the tokenization of attention on news, trends, and events, the most valuable assets. These markets are highly engaging.
  And most importantly, they are spontaneous. So markets are created and start trading instantly. But then, the capital efficiency lags. By the time these tokens are listed on SECs and prep taxes for leverage trading, traders there become exit liquidity. And that's why we built Loverage. To give traders instant leverage on any token,

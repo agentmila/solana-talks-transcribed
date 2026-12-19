@@ -14,16 +14,16 @@ series_index: 127
 
 # Breakpoint 2025: Welcome to Community Day: Superteam (Aditya Shetty), Superteam (Anh Tran)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 3 min
-**Transcription:** 550 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 3 min
+**Transcricao:** 550 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 127/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello, hello. Good morning, everybody. Welcome to day three of Breakpoint at the lock-in stage. All right. Good morning, folks. Thank you so much for coming out. It's day three. It's the end of a long conference at the end of a long conference week. And we really appreciate that you're here first thing in the morning at 11 a.m. to sort of support the teams and speakers.
  And so for everyone who's watching this on the stream, can you please give yourselves a huge round of applause so that everyone back at home can hear the strength of the Solana community and the way we show up. There we go. There we go. All right. There we go. Okay. So look, we've got a really packed schedule today. So in the morning, we've got 25 teams who will be participating in the Solana Super Team Demo Day.

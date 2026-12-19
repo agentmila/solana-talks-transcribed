@@ -14,16 +14,16 @@ series_index: 166
 
 # Breakpoint 2025: Product Keynote: Huma Finance (Erbil Karaman)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 5 min
-**Transcription:** 809 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 5 min
+**Transcricao:** 809 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 166/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Good afternoon breakpoints. I'm anvil Karaman co-founder of human finance the first pay fine network Pay five connects real-world payments with stable coin liquidity to accelerate global money moment use cases are very obvious Credit cards. We have been one of the early backers of some of the most successful stable coin cards that has been growing taking over
  the world cross-border pre-funding remittances We dominate this industry will replace correspondent banking and overdraft facilities Merchant settlements we announced a solution for Amazon's payout partners in Asia Where most of the buyers in Amazon are in the US but most of the sellers are in Asia It used to take forever to get the payments to merchants now with our solutions They can get paid in the same day and trade finance, which we are launching into very soon

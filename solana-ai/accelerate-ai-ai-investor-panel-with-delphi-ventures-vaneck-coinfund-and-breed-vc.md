@@ -14,16 +14,16 @@ series_index: 011
 
 # Accelerate AI: AI Investor Panel with Delphi Ventures, VanEck, CoinFund, and Breed VC
 
-**Event:** [SolanaAI](https://www.youtube.com/playlist?list=PLilwLeBwGuK7DT9ofWtiSe9qbXieLgX-T)  
-**Date:** 2026-05-14  
-**Duration:** 22 min  
-**Transcription:** 3611 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [SolanaAI](https://www.youtube.com/playlist?list=PLilwLeBwGuK7DT9ofWtiSe9qbXieLgX-T)  
+**Data:** 2026-05-14  
+**Duracao:** 22 min  
+**Transcricao:** 3611 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 011/18
 
 ---
 
-## Transcription
+## Transcricao
 
  Hey, guys. Thank you all for joining us today. Maybe if we want to quickly start off with some super quick introductions, we can go down the line. Testing. Hey, everyone. Thank you for having me. I'm Tommy. I'm one of the founding partners of Delphi Ventures and Delphi Digital. Great to be here, and thanks again for putting this on, guys. Thank you. Hey, guys. I'm Juan. I'm a general partner of VanEck Ventures. It's a venture arm of VanEck, the asset management firm.
  I have a number of vehicles investing from pre-seed to late-stage growth, and yeah, excited to be here. Hey, thanks for having me. Jake Brookman, founder and CEO of CoinFund, which is a crypto-focused investment firm, and we've done a bunch of decentralized AI, so excited to chat about it. Hey, everyone. Nick Garcia here. Work with the Breed VC Fund. My last name is Garcia, not Brookman. I am not related to Jake over here, but nonetheless, excited to be here and chat with everyone.

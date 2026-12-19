@@ -14,16 +14,16 @@ series_index: 062
 
 # Breakpoint 2025: Tech Talk: SevenLabs (Kellian Vitré)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 8 min
-**Transcription:** 1436 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 8 min
+**Transcricao:** 1436 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 062/199
 
 ---
 
-## Transcription
+## Transcricao
 
  I'm Kélian, co-founder at 7Labs. Today I'm going to be talking about Carbon, the data pipeline for Solana. So, Carbon is a Rust framework to build indexes on Solana. Just for more context, we've been a dev shop for about two years on Solana, and about a year ago, we realized that a lot of teams were basically just rewriting the same pieces of code. So, for sourcing data, be it historical or real-time data,
  for decoding it from their IDL, and also for processing it, so like storing it or triggering workflows. So, that's when we started actually building Carbon, and the goal was to have a single pipeline that is modular and that you can just plug things into. So, just so you get a bit of an understanding of how you actually compose a Carbon pipeline, you can plug in any data source, and here we actually support most of the ways in the ecosystem

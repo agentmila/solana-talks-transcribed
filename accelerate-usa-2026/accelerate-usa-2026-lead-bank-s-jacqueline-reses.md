@@ -14,16 +14,16 @@ series_index: 013
 
 # Accelerate USA 2026: Lead Bank's Jacqueline Reses
 
-**Event:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
-**Date:** 2026-05-11  
-**Duration:** 14 min  
-**Transcription:** 2125 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
+**Data:** 2026-05-11  
+**Duracao:** 14 min  
+**Transcricao:** 2125 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 013/27
 
 ---
 
-## Transcription
+## Transcricao
 
  Hi, Jackie. So great to have you here this afternoon. I want to start with your background because you have a really diverse experience. So from Goldman Sachs to the board at Alibaba to the public sector, economic advisors, the San Francisco Fed, Square. What has been the through line through your career that has sort of brought all these things together?
  So lots of diverse experiences. I'd say the through line is breaking glass in financial services in a way. And like whether it be private equity, Square, Alibaba with Alipay, there was always this dynamic where there was some challenge around a regulatory issue or like a country issue. And you have to be able to read the law, create a product,

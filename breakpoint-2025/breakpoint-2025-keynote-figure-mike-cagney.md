@@ -14,16 +14,16 @@ series_index: 073
 
 # Breakpoint 2025: Keynote: Figure (Mike Cagney)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 8 min
-**Transcription:** 1382 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 8 min
+**Transcricao:** 1382 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 073/199
 
 ---
 
-## Transcription
+## Transcricao
 
  So They were very particular about me not tripping on those steps. So I kind of solved the first problem I got here standing up I'm one of the co-founders of figure and give you a little bit of background on figure and then I want to talk about how It's intersecting in the Solano ecosystem and why that matters we started figure back in 2018 with the idea that Capital markets are going to be massively transformed by blockchain the ability to create native digital assets
  Where we can displace trust with truth changes the way that we trade assets changes the way that assets are financed and has a significant ramification to a lot of the marketplaces that we work through and We were looking for a tangible use case to bring to the market and we said well Why don't we originate loans aggregate them securitize them on blockchain? We felt that we could save 85 basis points of cost in doing that And we went to a bunch of banks and pitched this idea and universally every bank said

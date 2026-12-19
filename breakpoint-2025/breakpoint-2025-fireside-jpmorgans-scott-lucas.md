@@ -14,16 +14,16 @@ series_index: 142
 
 # Breakpoint 2025: Fireside: JPMorgan's Scott Lucas
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 15 min
-**Transcription:** 3040 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 15 min
+**Transcricao:** 3040 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 142/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Good morning, everybody. Thank you so much for being here on day three, Saturday, Breakpoint. Hopefully everybody has had an amazing time so far. I'm really, really grateful to be joined today by my friend Scott Lucas, who has traveled from New York, then London, arrived just this morning. So let's wake him up. Let's do another round of applause for Scott.
  You might have missed, but in case you did, JP Morgan took part in a historic $50 million trade on the Solana Public Network. Galaxy was the issuer of a commercial paper, and Coinbase and Franklin Templeton took it down. I'm going to let Scott first start by talking a little bit about the mechanics of that. What was the trade? Thanks, Nick, and I appreciate the opportunity to be here.

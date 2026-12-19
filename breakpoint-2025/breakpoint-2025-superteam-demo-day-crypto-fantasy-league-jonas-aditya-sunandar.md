@@ -14,16 +14,16 @@ series_index: 136
 
 # Breakpoint 2025: Superteam Demo Day: Crypto Fantasy League (Jonas Aditya Sunandar)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 2 min
-**Transcription:** 311 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 2 min
+**Transcricao:** 311 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 136/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hey guys, so I'm Jonas from Crypto Fantasy League or CFL. We turn crypto trading into fun, social, and competitive game. So, current trading is not fun. It is slow, lonely, and boring. Basically, you're staring at the screen with zero dopamine and zero social interaction. And if we want to enable internet capital market, we need to lower the entry barriers
  and make trading more accessible and fun. So, we are redesigning trading into something in a way that more fun and accessible to everyone, but still offer a symmetric upside that everyone loves. That's why we built CFL. We transform trading into fun, social, and competitive game where you pick tokens and compete with other players and based on real market movement.

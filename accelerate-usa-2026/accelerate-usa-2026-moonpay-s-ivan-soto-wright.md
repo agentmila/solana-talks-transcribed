@@ -14,16 +14,16 @@ series_index: 002
 
 # Accelerate USA 2026: MoonPay's Ivan Soto-Wright
 
-**Event:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
-**Date:** 2026-05-11  
-**Duration:** 13 min  
-**Transcription:** 2461 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
+**Data:** 2026-05-11  
+**Duracao:** 13 min  
+**Transcricao:** 2461 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 002/27
 
 ---
 
-## Transcription
+## Transcricao
 
  How we doing? How we doing, Miami? All right. Great to be back in Miami. So, Ivan, you guys have certainly been up to a whole lot, had a number of announcements last week. Will you take us through those announcements and talk us through what's going on with Moonpay, how that positions you going forward? Yeah, so it's been a very exciting time for Moonpay, probably the biggest week in our history.
  We're going to hopefully top it this week with another major announcement. We're very excited. Last week, we really expanded our vision. We started with on-ramps. We became known as the buy button to the vast majority of crypto wallets and applications. But our vision is much broader. We want to essentially be the infrastructure platform, the operating system for value movement. And we think that comprises really four very important functions. We got to nail funding, so moving from any payment method directly into crypto, your

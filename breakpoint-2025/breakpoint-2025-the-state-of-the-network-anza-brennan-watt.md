@@ -14,16 +14,16 @@ series_index: 005
 
 # Breakpoint 2025: The State of the Network: Anza (Brennan Watt)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 9 min
-**Transcription:** 1676 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 9 min
+**Transcricao:** 1676 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 005/199
 
 ---
 
-## Transcription
+## Transcricao
 
  I'm Brennan with Onza. And at Onza, we are very influential in helping steer core protocol development for Solana. Most notably, we build the Agave client, which is the software that most of the validators on the network run. And so we can think of this as the base platform upon which all this other really cool stuff is built. And during the next, looks like nine minutes here, we're going to go on a journey to recap
  a few exciting wins, but more importantly, we're going to illuminate the path of where we're taking the core protocol and explain why Solana continues to command the premier trading experience powered by Agave under the hood. And we're going to structure things by looking at these emergent themes that have dominated core developer focus at different times. And so we'll march forward in time and check in on how we're doing from a resiliency and

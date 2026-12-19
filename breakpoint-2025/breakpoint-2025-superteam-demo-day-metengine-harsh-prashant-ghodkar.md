@@ -14,16 +14,16 @@ series_index: 143
 
 # Breakpoint 2025: Superteam Demo Day: MetEngine (Harsh Prashant Ghodkar)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 2 min
-**Transcription:** 349 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 2 min
+**Transcricao:** 349 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 143/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hi, folks. I'm Harsh. I'm the co-founder of MedEngine. And I'm here to talk about internet capital markets. Solana is the capital of internet capital markets. We have over $500 trillion worth of assets in this world. And on the screen, you can see the graph of how much it has distributed. And we have just been getting started. This is the amount of money which is made by market makers in retail industry.
  And this is the amount of money we make. And this is the amount of money we are helping. Normally, in the TradFi world, these fees are put behind ISDA licenses. And it is a very close club of a few million dollars, high net worthers. But on Solana, it is for the users. Users alone today have made $2.76 billion in fees this year. And well, because these fees are there to be made, these markets are there to be made, there aren't enough good

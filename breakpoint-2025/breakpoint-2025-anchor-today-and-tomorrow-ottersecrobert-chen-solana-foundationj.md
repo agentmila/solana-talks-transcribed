@@ -14,16 +14,16 @@ series_index: 122
 
 # Breakpoint 2025: Anchor: Today and Tomorrow: OtterSec(Robert Chen),  Solana Foundation(Jacob Creech)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 15 min
-**Transcription:** 2258 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 15 min
+**Transcricao:** 2258 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 122/199
 
 ---
 
-## Transcription
+## Transcricao
 
  All right, so we are here to talk about Anchor, where Anchor is today, and where we kind of see Anchor going in the future. So for those who do not know me, my name is Jay Vukrich. I do developer relations at Solana Foundation. My name is Robert, and I'm the CEO and auditor at OtterSec. Yes, so as developer relations, one of the things that I really care about with Anchor and with Solana in general is I want
  to make sure that we have the absolute best developer experience, tooling, and also the most optimal way of building Solana smart contracts or programs today. And so that's a lot of what I want to see on Anchor, and we have a lot of work to do, but we'll talk about that a little bit today. So I said this at MevCamp, actually, but one thing that we really hate as auditors is framework proliferation. And in the past one or two years,

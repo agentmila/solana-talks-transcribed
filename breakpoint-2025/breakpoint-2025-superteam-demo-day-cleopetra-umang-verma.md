@@ -14,16 +14,16 @@ series_index: 152
 
 # Breakpoint 2025: Superteam Demo Day: Cleopetra (Umang Verma)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 2 min
-**Transcription:** 475 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 2 min
+**Transcricao:** 475 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 152/199
 
 ---
 
-## Transcription
+## Transcricao
 
  All right. Hey, everyone. I'm Omang, founder of Cleopatra. We are building the infrastructure to make emerging assets productive. And what do I mean by productive? I mean your assets earning you money. Millions of tokens are minted on chain on Solana and other blockchains right now, and only top 50 of them are earning yield. You can borrow against them using DeFi and these kind of use cases on money markets. The rest, long-tail,
  assets, they are useless. They are dead capital. They're idle capital sitting in your wallet, earning nothing. We've wanted to solve that, so we built Clio, the liquidity terminal that allows you to earn yield, earn fees on long-tail assets from day one through DEX LPN. We built a very advanced terminal, just like Axiom for Spot. We built an advanced terminal for LPN on DEXs, so our users could earn fees on long-tail assets. That went really well. In just five months of private

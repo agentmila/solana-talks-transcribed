@@ -14,16 +14,16 @@ series_index: 005
 
 # Accelerate Fintech: Fireside Chat: Modern Treasury
 
-**Event:** [Accelerate Fintech NYC](https://www.youtube.com/playlist?list=PLilwLeBwGuK6-wBP_gzpYOc9gTRqu-2YT)  
-**Date:** 2026-05-13  
-**Duration:** 17 min  
-**Transcription:** 2997 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate Fintech NYC](https://www.youtube.com/playlist?list=PLilwLeBwGuK6-wBP_gzpYOc9gTRqu-2YT)  
+**Data:** 2026-05-13  
+**Duracao:** 17 min  
+**Transcricao:** 2997 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 005/8
 
 ---
 
-## Transcription
+## Transcricao
 
  We are going to have you here from Fireside with Walter Hesert and Dan Matas, the head of Modern Treasury. Walter, of course, head of strategy at Paxos. And they are going to talk through not just what infrastructure and systems look like, but actual treasury in practice. Please welcome them to the stage.
  All right. Good morning, everyone. Nice to see you all. I'm Walter Hesert from Paxos. Great to be here. I would like to first start by introducing Dan. Hey, everybody. And Dan, maybe you want to give your background. I'll talk a little bit how we first met and your journey in stablecoin land, which has had us cross paths many times to get to this point. Maybe you want to give your background. Yeah, absolutely.

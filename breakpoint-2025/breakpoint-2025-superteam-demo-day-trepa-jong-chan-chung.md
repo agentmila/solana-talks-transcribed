@@ -14,16 +14,16 @@ series_index: 133
 
 # Breakpoint 2025: Superteam Demo Day: Trepa (Jong-Chan Chung)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 2 min
-**Transcription:** 313 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 2 min
+**Transcricao:** 313 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 133/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hi, my name is Jung, co-founder of Trappa. Our app rewards you for precise numerical predictions. The idea is simple-- get closer, win bigger. OK, sorry. Prediction markets today think binary-- yes or no, up or down. But the real world runs on numbers, and binary bets kill precision. Imagine a prediction market with the highest temperature
  during break point be less than 25 degrees. If the actual outcome is exactly 25, Tolly, who gets 24, loses. But Lily, who gets 31, wins, even though she was much farther away from the truth. So essentially, Tolly is punished for being accurate, but directionally wrong. Trappa flips that. The closer you are to the real outcome, the higher your ROI exponentially. Instead of betting yes or no, you

@@ -14,16 +14,16 @@ series_index: 189
 
 # BP 2025: BAXUS 2.0: Real-World Applications, Not Just Real-World Assets: BAXUS (Carrie Kellar)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 4 min
-**Transcription:** 849 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 4 min
+**Transcricao:** 849 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 189/199
 
 ---
 
-## Transcription
+## Transcricao
 
  It is so great to be back at Breakpoint. I remember the last time that we were here, we actually went to Breakpoint number one, and we had no marketplace, we had no vault, we had an idea. And I had actually just forked the Metaplex repo to get a subsidized dev ticket, and my co-founder Svi forged a COVID vaccine card to use his friend's pass. So we've come a long way, and I'm really happy to share with you all of the amazing progress we've made over the years.
  And the idea has stayed the, honestly, exact same since the beginning. The wine and spirits market is broken, Solana is the rails, and Baxis is the solution. At that point in time, there was no term for what we know today as real-world assets. Instead, what we were looking to do was just provide real value to our users. And we were trying to build a platform to solve these issues. And we knew that if real-world assets were ever going to exist on-chain, we had to build the infrastructure off-chain.

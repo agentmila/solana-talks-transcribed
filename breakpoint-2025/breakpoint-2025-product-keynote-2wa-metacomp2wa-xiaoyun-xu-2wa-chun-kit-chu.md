@@ -14,16 +14,16 @@ series_index: 054
 
 # Breakpoint 2025: Product Keynote: 2WA: Metacomp/2WA, (Xiaoyun Xu), 2WA (Chun Kit Chu)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 5 min
-**Transcription:** 697 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 5 min
+**Transcricao:** 697 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 054/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello everyone, my name is Kit and this is Tracy We're here to present our idea to WA to you so X AI and propic and SpaceX these are very successful companies But this private company only issue new share to large institutions or the private equity funds Average investor they have no access to it at all. So
  We to WA we want to build a platform to provide this investment opportunity to everyone So we build our platform on Solana and we partner with power equity funds and we try to source the best private equity deals globally and make it accessible and We build our platform in a very compliant way. So our investor and our partner trust trust our platform so

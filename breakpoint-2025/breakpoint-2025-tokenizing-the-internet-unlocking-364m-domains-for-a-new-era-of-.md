@@ -14,16 +14,16 @@ series_index: 110
 
 # Breakpoint 2025: Tokenizing the Internet: Unlocking 364M Domains for a New Era of DeFi Growth
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 3 min
-**Transcription:** 591 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 3 min
+**Transcricao:** 591 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 110/199
 
 ---
 
-## Transcription
+## Transcricao
 
  How many of you guys own a domain name? That's pretty good. I want to teach you a little bit about what the domain name industry is. It's a $350 billion asset class. There's about 370 million domains. I'm talking about like .com, .ai. This is a multi-billion dollar industry about to come on chain. And we're excited to be here today. I'm from a company called D3. We're building the DOMA protocol.
  I'm also very, very excited to bring Elias, CEO of InternetX. Yeah, thank you. It's amazing to be here. And I know probably domains is not the most exciting, the hottest thing around here. But I have to say, I'm a strong believer that if you're bridging traditional business with innovative technology, that really has a history of success. And that's why we are actually here. So I present InternetX. We are part of the Yolnos Group, which is the largest hosting provider in Europe.

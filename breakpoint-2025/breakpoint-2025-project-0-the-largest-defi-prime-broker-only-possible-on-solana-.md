@@ -14,16 +14,16 @@ series_index: 106
 
 # Breakpoint 2025: Project 0: The Largest DeFi Prime Broker, Only Possible on Solana (MacBrennan Peet)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 5 min
-**Transcription:** 958 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 5 min
+**Transcricao:** 958 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 106/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hi, everyone. Thanks for coming out. My name is Mac Brennan-Pete. I'm the founder of Project Zero. In this little talk, I'm going to give you a snapshot of what Project Zero is, where we're headed, and make three major announcements. So we launched in September. We're relatively new. Despite that we have about $300 million in our systems, we've grown by $60 million over the last three months. And that is normalized for crypto prices today. As we all know, crypto prices
  recently took about a 50% dip. So that's normalized for that dip as well. So pretty decent growth. However, we've only started with two venues thus far. We have Camino Live and PZero Live, and we have three markets live on Camino. So as we start to add more venues, think like Drift, Jupyter, Loopscale, and more, I expect this growth to pick up quite dramatically. You might be thinking, okay, Prime Broker, I've heard it. I've heard it tried in crypto, but nothing's ever worked.

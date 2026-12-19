@@ -14,16 +14,16 @@ series_index: 113
 
 # Breakpoint 2025: The China Opportunity: Solana Company (Joseph Chee)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 6 min
-**Transcription:** 967 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 6 min
+**Transcricao:** 967 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 113/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Good afternoon. It's getting late in the day. Thanks for still being here to listen to me talk about China. I don't have a product to tell you about. I'm telling you about an idea. And thanks, Pierce, for doing introductions. Save me some time. Sorry about the disclaimer. The lawyers want to put it on because I'm talking about China. Anyways, a short intro. Before I join,
  crypto in 2017, I was a banker and I was this hardworking little bee. Did a lot of transactions. I know a lot of people. I'm an old timer. And so now that I'm a part of a big family, this is my first break point. So whenever you want to come to Asia, to APAC to do business, you need someone to call, I'm here to help. China is what I want to talk about. This Mandarin speaking community has always been a big part of

@@ -14,16 +14,16 @@ series_index: 181
 
 # Breakpoint 2025: Product Keynote: SendAI (Yash Agarwal)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 4 min
-**Transcription:** 698 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 4 min
+**Transcricao:** 698 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 181/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hi everyone, I'm Yash from Sendai and today I'll be talking about generative financial instruments and how and why you can generate financial instruments on the fly using AI on Solana. Last year in December, we built the Solana agent kit. Our main thesis was how can we take all existing Solana
  protocols and make it a few lines of codes for AI agents to transact on Solana. We became the number one toolkit not just in Solana but in all of crypto by numbers and it gave us a unique insight on how the culmination of crypto and AI can lead us to generate a new category on its own. Now taking a step back, if you look at investment banking, one of the oldest sectors of TradFi, here a client would come up and say I want to benefit from the price action

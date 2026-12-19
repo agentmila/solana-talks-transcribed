@@ -14,16 +14,16 @@ series_index: 038
 
 # Breakpoint 2025: Institutional-Grade Staking in ETFs with Helius and Bitwise
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 14 min
-**Transcription:** 1780 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 14 min
+**Transcricao:** 1780 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 038/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hi, everyone. Thank you for joining us today. My name is Ali Nadel, and I'm an associate director of business development on the on-chain solutions team at Bitwise Asset Management. And with me today, we have Hong Kim, CTO and co-founder of Bitwise Asset Management, along with Mert Mumtaz, who is the CEO and co-founder of Helios. Thanks for joining us, Hong and Mert. So this audience is likely quite interested
  in learning about how staking has entered into ETFs. So let's start by diving right in and learning about the partnership between Bitwise and Helios on staking for the product that we launched back in October called BSOL, which is the Bitwise Solana staking ETF listed on the New York Stock Exchange, trading under the ticker BSOL. So Hong, if we could start with you and learn a little bit about how you and Mert put your heads together to form the staking partnership, that would be wonderful.

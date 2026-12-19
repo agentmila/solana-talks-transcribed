@@ -14,16 +14,16 @@ series_index: 031
 
 # Breakpoint 2025: What Wall Street Wants: Metrics That Matter: Artemis (Jon Ma)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 7 min
-**Transcription:** 1325 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 7 min
+**Transcricao:** 1325 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 031/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hey everyone, we're going to talk about how do we model Solana? How should we value Solana? The talk is what Wall Street wants. What are the metrics that actually matter for Solana for valuing Solana? So a quick background on us. So Artemis, we are building Bloomberg, CapIQ for those from TradFi, CapIQ for digital finance. I sold my soul and worked in TradFi. I was a venture capitalist back in 2014, investing in software companies. And then most recently I was at a hedge fund investing in fintech crypto.
  And today I'm really proud to say Artemis, we back the largest asset managers in the world. Our customers are like Fidelity, T. Rowe, VanEck, Franklin Templeton. And I'm about to share with you a really big problem, which is Solana trades like oil and gas. It trades like a commodity. Solana trades like based off of supply and demand, based off of flows, unlike a high growth technology asset, which is why I got into crypto. I want to invest in the next big high growth technology business.

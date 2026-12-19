@@ -14,16 +14,16 @@ series_index: 144
 
 # Breakpoint 2025: Superteam Demo Day: Ranger Finance (FA2)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 2 min
-**Transcription:** 349 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 2 min
+**Transcricao:** 349 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 144/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello, hello everyone. I'm Fatu from Ranger Finance. Forgot my clicker. Alright, so we're building a DeFi command center and this is because trading is getting fragmented. I'm pretty sure there's more perp markets than all of you combined here. So, traders want the best execution without juggling between wallets, UIs and our edge is that we're building the first smart, order-powered, cross-margin trading terminal. In simple words,
  we're providing traders with the best execution, which means the lowest slippage, lowest fees and the least price impact. So, why have we been shipping and when? Near-term, it's all about turning execution into a platform. In Q4, we acquired Volta, introduced Ranger USD and have about 25 million TVL. Next year, we're going to introduce Bulk and Pacifica together with a cross-margin engine and in Q2, a full Ranger app as well as an API suite. So, current stats,

@@ -14,16 +14,16 @@ series_index: 008
 
 # Accelerate USA: Base's Jesse Pollak
 
-**Event:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
-**Date:** 2026-05-11  
-**Duration:** 14 min  
-**Transcription:** 2817 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
+**Data:** 2026-05-11  
+**Duracao:** 14 min  
+**Transcricao:** 2817 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 008/27
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello, everybody! Happy Friday! It's not Friday. It feels like a Friday. It is Tuesday. Yes. Well, Jesse, how are you? First of all, welcome. Thank you. How are you liking? Is this your first Salon event? This is my first Salon event. I'm excited. All right. I've seen the backstage. Backstage is very nice. I love the purple, purple and green. And anything you like so far that you'd like to talk about?
  You've seen walking around? Anything interesting? You know, a comment that a bunch of people have made is that there's a lot of suits, both at ConsenSys and in Miami in general right now. And I think my observation is it feels like in the last year, a lot of the place where crypto is finding the most product market fit is shifting up market. And a lot of businesses are now starting to have real use cases where it's like, take this crypto technology and it makes my part of the business faster, cheaper, easier to run. And so that's the theme. That's what I'm seeing on the ground. Cool.

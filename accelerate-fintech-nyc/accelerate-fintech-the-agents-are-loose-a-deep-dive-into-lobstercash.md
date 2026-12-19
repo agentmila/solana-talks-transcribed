@@ -14,16 +14,16 @@ series_index: 002
 
 # Accelerate Fintech: The Agents Are Loose: A Deep Dive into LobsterCash
 
-**Event:** [Accelerate Fintech NYC](https://www.youtube.com/playlist?list=PLilwLeBwGuK6-wBP_gzpYOc9gTRqu-2YT)  
-**Date:** 2026-05-13  
-**Duration:** 9 min  
-**Transcription:** 1393 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate Fintech NYC](https://www.youtube.com/playlist?list=PLilwLeBwGuK6-wBP_gzpYOc9gTRqu-2YT)  
+**Data:** 2026-05-13  
+**Duracao:** 9 min  
+**Transcricao:** 1393 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 002/8
 
 ---
 
-## Transcription
+## Transcricao
 
  Welcome, Alfonso, to the stage to talk about agents and agentic commerce and crypto. Thank you. Hi, everyone. Thank you for making it today. I want to apologize. One thing you'll see, the slides are not high production quality. I have asked my agent to make them. It ran out of tokens and I had to finish them in the car. So this is why the font and all that stuff. Cool. So here we're going to talk about
  agents. I'm Alfonso from Crossmint. You may have seen my co-founder, Rodri, earlier. And in particular, we're going to talk about Lobster Cash, which is a wallet for agents. I'm going to explain first why does a wallet for agents even need to exist and then a little bit of how it's built so you guys can get a high level and then you can go check it out on the website. Okay. First, we're at this moment where it seems like

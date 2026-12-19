@@ -1,0 +1,55 @@
+---
+title: "Breakpoint 2026: Fireside: Martin Gilbert, Chair, Revolut"
+source: "https://www.youtube.com/watch?v=aLwQqydThzg"
+playlist: "https://www.youtube.com/playlist?list=PLTElwmMbQRJg"
+date: "2026-11-19"
+transcribed: "2026-12-18"
+model: "whisper.cpp large-v3"
+language: "en"
+words: 1914
+duration_seconds: 790
+tags: [transcript, breakpoint-2026, solana, conference]
+series: "Breakpoint 2026"
+series_index: 18
+---
+
+# Breakpoint 2026: Fireside: Martin Gilbert, Chair, Revolut
+
+**Evento:** Breakpoint 2026
+**Data:** 2026-11-19
+**Duracao:** 13 min
+**Transcricao:** 1914 palavras
+**Modelo:** whisper.cpp large-v3
+**Playlist position:** 18/57
+
+---
+
+## Transcricao
+
+Good morning. How's everybody doing today? We're so lucky to be joined by Martin Gilbert, the chairman of Revolut, to talk about his background and the future of finance. So, Martin, we talked about this a little bit earlier. Tell me about Martin, the boy. You grew up in Asia and then came back to the UK and have built a global empire. What did the world look like then and what does it look like now?
+ Yeah, it was a very small world then. I mean, there was no data, interestingly. I mean, but look, one of the huge... I read a quote by Steve Jobs once that it's often an accident of birth is what makes you. And certainly from my point of view, it was that accident of birth of being born in Malaysia and spending the first 30 years of my life there on and off. But against that, I was sent to a very cold
+ boarding school in Scotland. So that was the downside. But what it taught me was that Asia is the growth engine of the world or was then. And we built a massive business on the back of investing money from America, Canada and Europe into Asia. And it was, look, it was a stroke of luck. So you built the firm Aberdeen into a global behemoth and now you're leading Revolut. How has the financial
+ industry changed over that period of time? I mean, it's like chalk and cheese. As I say, there was nothing then when we started Aberdeen. I mean, the only source of information was the Financial Times. And now we're overloaded with information. And asset management was a cottage industry in those days. Everyone wanted to be an investment banker and not an asset manager. Now everyone wants to be an asset manager and not an investment banker.
+ So it's changed. It's changed, look, beyond all recognition. It's now a massive global business managing money on behalf of institutions and retail investors. I was at a dinner last night and was talking to someone from a large global bank. And I mentioned that I was going to have the great opportunity to interview you this morning. And he admitted to me that he actually doesn't even have a bank account at the bank he works at and does his banking through Revolut.
+ Yeah, I mean, that's, look, a lot of people when they come to the UK, the Turkish finance minister congratulated me because every Turkish barber in the UK has a Revolut bank account, by the way. But you've got to be very careful what button you press on when he puts the tip because he gave that, one of the barbers gave me one and he said, how good was your haircut? And I put very satisfied, 40% tip. So you've got to be very careful. You've got to be,
+ but that just illustrates how easy it is to open a bank account with the Revoluts of this world rather than the incumbent banks. If you want to open a bank account with one of the traditional incumbent banks, it can take you weeks. And if you want to open a business account, it can take you months. So we talked a little bit about that, this idea that timing is everything, especially with investment products.
+ And when you talk about liquidity, how does the future look with respect to private markets? Look, I'm basically a public market guy. So you've got to take everything I say with a jaundiced view. But I'm worried about private markets. And obviously, we can discuss whether blockchain solves some of these problems or not. But in this world, there is liquidity until there is no liquidity.
+ And liquidity switches off overnight. And we're seeing that already, I think, probably in the private credit area in the US. It hasn't sort of come over into Europe yet. But liquidity is vital. And we're seeing it. One of the great advantages of what you guys do is you can offer liquidity in illiquid markets.
+ And credit is one aspect of what we term private markets or alternatives or illiquids or whatever it is. But there are other areas of the private market world where liquidity is scarce, especially private equity. And there are a lot of institutions wanting to get money out of private equity funds. And hence, this massive rise of the secondary PE business.
+ So Vibhu, right before we came on stage, made a joke about Boris Johnson and his kind of view or lack thereof of the blockchain. Do you think the blockchain will be an important part of the future of finance? Yeah, it already is. But it's going to get bigger and bigger, I think. I mean, what we're seeing in the institutional world is they're wanting to move down.
+ And we're seeing more and more retail distribution in that world. So at Aberdeen, you brought great investment products from Europe to Asia. Now that the world's connected globally through blockchains like Solana, how do you envision that changing the way that markets work? I mean, look, as you know, Nick Staronsky's strategy is to be able to do everything on one app.
+ So it's to be able to buy crypto. It's to be able to buy illiquid investments, to buy liquid investments, to buy funds. So all of that is really going to be blockchain enabled or use blockchain a lot of the time to divide these assets into what I would term marketable sizes. Look, as I say, I don't want to sound like a doomsday scenario here.
+ Liquidity is there until it isn't. And it isn't something that gradually happens, as we've seen from all these liquidity crunches. It absolutely happens overnight. And the world goes from surplus liquidity to no liquidity very, very quickly. And we're seeing that a bit in government bonds, by the way. I mean, these yields in government bonds, municipal bonds are the highest we've seen in a generation.
+ So we're seeing a liquidity crunch sort of gradually creeping up in those areas. So one of the themes of Breakpoint this year is techno-optimism. You can see the incredible verdant background we have here. There's greenery. There's flying cars. There's an incredible setup that Ellie and the production team did to transform this beautiful Olympia venue. Do you have an optimistic view of the future?
+ Do you want to build a better place? Look, I've always been, to be a fund manager, you need to be an optimist, by the way. I'm incredibly optimistic about fintech. I love the robotic tea maker outside, by the way. That was my favorite. Look, blockchain is one of the building blocks. So I'm incredibly optimistic. I'm incredibly optimistic about fintech.
+ I love fintech here in London. I think it's a great place to do business. So we have both founders here, builders, as well as larger institutions. What advice would you give to founders and builders and institutions at the intersection of finance and blockchain today? You know, I don't know.
+ I don't have a lot of advice because I'm an optimist and I always took the view that I could sort out whatever problem it sort of came. So I never looked at the downside. I always looked at the upside and whatever I was doing at the time. So I suppose my advice to founders is, you know, give it a go. You're better to try and fail than not to try to fail.
+ I know that sounds glib, but there's too many people in this world don't try. And I think that's what I love about founders. At least they're trying to do something. What I would also say then on the fundraising side is raise the money when you don't need it, because you're not going to get it when you do need it. And Nick's been very good at that. We raised money just before.
+ We raised money just before COVID, and that was what saved us to a large extent. So, yeah, look, as I say, just give it a try. And there's no better place in the world, by the way, to run a founder-led business than London. And it's great to see so many of our ex-people at Revolut going out and founding these businesses. I think we've got about 20, 25 founders.
+ And, of course, the regulator then says, why are you losing so many good people? And I say, well, look, they're either being stolen by rivals or they're going out and setting up businesses. So, yeah, no, it's great to see. So we have people here from over 100 countries at Breakpoint. We're in London, the founding capital of finance. Of course, Asia has risen to being a great global power for finance.
+ We'll be 10 years from now. Yeah, you know, we went to Singapore. We were the first asset manager to go to Singapore, because until then, everyone had gone to Hong Kong. So we took, look, Singapore is going to be the Asian hub, and it is. I suppose people often ask me where they should go, what I should do, or whatever. And to a certain extent, I now also think you've got an option of going to the GCC countries.
+ I don't think you should go to the GCC countries. I think you should go to the Reads of this world, the Abu Dhabis of this world, because they're at the very early stages of their financial transformation, and they need expertise, and they want to build domestic businesses. They're tired of people coming there and taking the money and going away with it. Now what they want are people to go there and build the infrastructure of a financial services system there. So, yeah, I think we've got a lot of people there.
+ I would think seriously about that area. I still think Asia, Singapore is great. And, of course, America. You can never bet against America. I mean, I've been an asset manager for a long, long time, and America wins in the asset management world all the time. Investing in America, you just see it. It's incredible. And also the Swiss franc. Never bet against the Swiss franc.
+ Don't bet against the Swiss franc. You'll only lose money. Don't bet against America, and don't bet against the Swiss franc. There you go. All right. You can trade that on Solana. But, Martin, in the last minute, what is your impression of Solana, and what do you think the future of the blockchain looks like? Look, as I've said already, it's a building block for everything a lot of the fintechs are going to do. And I'm repeating myself, I know.
+ If you, as Solana, can help people get liquidity in illiquid assets, you're going to solve a lot of problems for a lot of people. And you can do that. And the only way you can do that is to be blockchain-enabled. Because if you go and try and redeem a liquid investment at the moment, they'll say, come back in three months, by the way, and then you get 10% of your money. So it's going to be crucial. All right. There you have it.
+ The future of finances on Solana. Martin Gilbert, thank you so much for joining us today. Thank you.

@@ -14,16 +14,16 @@ series_index: 114
 
 # Breakpoint 2025: Fireside: Bybit's Ben Zhou
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 15 min
-**Transcription:** 2641 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 15 min
+**Transcricao:** 2641 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 114/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Awesome. Huge place. It's a stadium. It's not just a stage. Awesome. So actually, we did a fireside chat last year in Singapore as well. So happy to reprise that. So Ben, what's new in the Bybit world? Well, a lot of things. So I think this year for me is really focused on compliance and getting license. I think the exchange space since we launched in 2018, I think the first three years,
  we were, you know, like we discussed in the backstage, we were focused on building product, doing innovation. It's really good fun time. And I think for the last two years, it was really about licensing because the whole space where the first one had got the UAE ESCA license. So we're also here in Abu Dhabi. And then we have the Nika license from Europe. Overall, Southeast Asia, Thailand, Vietnam, Indonesia, everywhere is getting ready for onboarding onto crypto.

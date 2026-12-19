@@ -14,16 +14,16 @@ series_index: 009
 
 # Accelerate AI: Supercharging Solana AI Agents with Poof
 
-**Event:** [SolanaAI](https://www.youtube.com/playlist?list=PLilwLeBwGuK7DT9ofWtiSe9qbXieLgX-T)  
-**Date:** 2026-05-14  
-**Duration:** 6 min  
-**Transcription:** 1158 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [SolanaAI](https://www.youtube.com/playlist?list=PLilwLeBwGuK7DT9ofWtiSe9qbXieLgX-T)  
+**Data:** 2026-05-14  
+**Duracao:** 6 min  
+**Transcricao:** 1158 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 009/18
 
 ---
 
-## Transcription
+## Transcricao
 
  All right. Hey, everybody. My name is Bilal. I'm the founder of Poof. And Poof is a platform where you can come in and vibe code Solana applications. But today I'm going to be talking about a new way to build Solana apps with AI. Vibe coding is dead. And that's not because AI is not good at generating software. That's because AI is too good for that to be its limit. We went from writing code manually to having the AI do it for us. But there's a whole nother layer
  of task prompting that is approaching us. So on Poof, we saw over 10,000 apps get created. And of these 10,000, roughly 1,500 actually made it to Solana mainnet. We have a very rigorous security review process that you have to go through to ultimately publish your app onto Solana mainnet. And then of these 1,500 Solana apps, we saw they processed over 250,000 real Solana mainnet

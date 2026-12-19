@@ -14,16 +14,16 @@ series_index: 079
 
 # Breakpoint 2025: Tech Talk: Malbec Labs (Ben Marx)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 9 min
-**Transcription:** 1703 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 9 min
+**Transcricao:** 1703 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 079/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello, everyone. Good afternoon. We have a lot to cover today, so let's get right into it. So first of all, let's level set. What is 00? 00 is the protocol. We're building a protocol at Malbec Labs. And the protocol is a thing that we've been working on since the white paper was created last December. And the realization of the protocol is what we've all come to know and love, which is the high-performance, decentralized,
  mobile network. And I want to stop here and focus on decentralization for a second. So this is something that has been really dear to my heart since I was a teenager working with Linux and being anti-Microsoft and all these kind of things. And this also flies in the face of basically everything that's happened over the last 20 to 30 years in terms of consolidation, in terms of monopolization and conglomeration. And so this also provides different incentives and means that we can build things together that we couldn't build alone.

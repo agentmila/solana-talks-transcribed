@@ -14,16 +14,16 @@ series_index: 165
 
 # Breakpoint 2025: Product Keynote: Forma (Farhaj Mayan)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 5 min
-**Transcription:** 892 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 5 min
+**Transcricao:** 892 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 165/199
 
 ---
 
-## Transcription
+## Transcricao
 
  How's it going, everybody? They say that every great country is built on the back of its businesses. And so we should be really proud of the work that the founders in our ecosystem have done. So let's give another big round of applause to the winners, the competitors, to every single participant in Coliseum. Awesome. Thank you so much. My name is Farhaj. I'm the co-founder of Forma, and we develop
  Solana Economic Zones and Frontier Markets by partnering with governments. So a lot of people have the same question. What is a Solana Economic Zone? And our definition of that is there are physical hubs that drive economic activity between cloud, Solana, and land, nation states. Over the last two years, we've done four pop-up villages around the world, hosted it in three continents, and had over 1,000 members join our network state. Thank you. Thank you.

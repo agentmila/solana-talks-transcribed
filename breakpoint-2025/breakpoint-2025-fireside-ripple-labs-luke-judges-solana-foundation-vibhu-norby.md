@@ -14,16 +14,16 @@ series_index: 141
 
 # Breakpoint 2025: Fireside: Ripple Labs' Luke Judges, Solana Foundation (Vibhu Norby)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 5 min
-**Transcription:** 875 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 5 min
+**Transcricao:** 875 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 141/199
 
 ---
 
-## Transcription
+## Transcricao
 
  - Hey everyone, good to see you. Glad to share the stage with the favorite mid-tier manager. - So I'm Vibhu, I'm the representative of the Riddler, alt of bearableguy123589, you know, all the memes. I also work at the Solana Foundation, product marketing. Please introduce yourself. - Sure, yeah, so hi everyone, I'm Luke Judges. I lead the partner success team for RippleX. RippleX is a specific business unit inside Ripple Labs,
  an organization that's supportive of the XRP ledger, the open source public blockchain, and XRP, the native digital asset of that chain. So, pleasure to share the stage with you, man. - Yeah, man, it's really amazing to have you here. So, we kind of, honestly kind of broke the internet in the last week. I think some of the announcements were number one on all of Twitter, basically, for engagement. What did we announce? Talk about it.

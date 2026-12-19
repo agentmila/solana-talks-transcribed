@@ -14,16 +14,16 @@ series_index: 019
 
 # Accelerate USA 2026: Now's the Time - Kevin Bowers
 
-**Event:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
-**Date:** 2026-05-11  
-**Duration:** 5 min  
-**Transcription:** 756 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
+**Data:** 2026-05-11  
+**Duracao:** 5 min  
+**Transcricao:** 756 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 019/27
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello, I'm Kevin Bowers, Chief Scientist at the Jump Trading Group, and this is our second time presenting at Accelerate. We only have five minutes today, so let's get into it. Jump started in the CME trading pits, and we've been pushing the limits of trading technology since. Exchange matching rules and big tech malincentives required us to create our own technology stack from the fiber optic up just to survive in hyper-competitive financial
  markets. Unsurprisingly, we were one of the first traditional finance firms to take crypto seriously. We wondered if our trading tech could benefit crypto and if traditional applications could benefit from decentralization. One of our first experiments applying trading tech to crypto was FireDancer. FireDancer's primary goal was to make a completely independent second Solana validator. The stretch goal was to make crypto competitive with big tech and traditional

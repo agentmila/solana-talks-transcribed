@@ -14,16 +14,16 @@ series_index: 007
 
 # Accelerate Fintech: Opening Remarks
 
-**Event:** [Accelerate Fintech NYC](https://www.youtube.com/playlist?list=PLilwLeBwGuK6-wBP_gzpYOc9gTRqu-2YT)  
-**Date:** 2026-05-13  
-**Duration:** 10 min  
-**Transcription:** 1873 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate Fintech NYC](https://www.youtube.com/playlist?list=PLilwLeBwGuK6-wBP_gzpYOc9gTRqu-2YT)  
+**Data:** 2026-05-13  
+**Duracao:** 10 min  
+**Transcricao:** 1873 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 007/8
 
 ---
 
-## Transcription
+## Transcricao
 
  Good morning. Good morning. Yes, I like the side hands. People are fired up to talk about stablecoins. Fired up. We are so thrilled to have you today. Thank you for being here. My name is Amira Valiani. I work on the payments team at the Solana Foundation. I'm joined by my colleague Shiraz and a bunch of our colleagues at the Solana Foundation. Raise your hands, guys. Come find us later today. And we're excited to do something a little bit different when we constructed today's agenda.
  You know, we've been to a lot of different types of stablecoin and crypto events, and we really wanted to build this in a way that was constructed around you, the people in the audience, and folks who are thinking about how to integrate staples into their business. So let's start with you. Why are you here? Well, maybe it's your boss told you to be here. Go figure out this whole stablecoin thing and come back and understand an implementation plan. Or maybe you actually have a long-term vision of what you want to build, and now you're in the part of the

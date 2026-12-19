@@ -14,16 +14,16 @@ series_index: 006
 
 # Breakpoint 2025: Product Keynote: Coinbase (Sabs Sachdeva, Andrew Allen)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 4 min
-**Transcription:** 584 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 4 min
+**Transcricao:** 584 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 006/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hi, I'm Andrew, Solana product lead at Coinbase. It's great to be here today, building alongside everyone on Solana. Our mission at Coinbase is pretty simple. Increase economic freedom in the world and bring the next billion people on-chain. So, millions of assets are launching on-chain every day. And we think that these should be accessible
  to all of our users. To enable this, we rolled out DEX trading on Coinbase. The same easy-to-use interface and app you may already be familiar with now allows you to trade any token on Solana. For our users, this means they get early access to millions of tokens and they can trade these assets the moment they become available on-chain. For issuers and builders, if your token has sufficient liquidity,

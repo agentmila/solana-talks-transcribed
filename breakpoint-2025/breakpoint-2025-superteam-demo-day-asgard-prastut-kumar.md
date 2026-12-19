@@ -14,16 +14,16 @@ series_index: 159
 
 # Breakpoint 2025: Superteam Demo Day: Asgard (Prastut Kumar)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 2 min
-**Transcription:** 376 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 2 min
+**Transcricao:** 376 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 159/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hi, everyone. I'm Prasuth, founder of Asgard. Today, taking a real position on chain requires you to strap together multiple DeFi protocols and manage them through bots and spreadsheets. And over the last year, we spoke to professional retail traders, prop firms, liquid funds, and we felt that I wasn't alone in this pain. My work with Asgard aims to fix this.
  The first building block that we're building is a credit-backed position, or CBPs. You deposit capital to Asgard. It figures out the most optimal credit line and then builds the position through the deep spot liquidity that Solana has, all in one click. Let me walk you through some use cases. So every investor knows this feeling in Solana that your Solana suddenly hit a price target that makes you salivate with greed, and all of your liquidity is tied up somewhere else.

@@ -14,16 +14,16 @@ series_index: 043
 
 # Breakpoint 2025: Product Keynote: Singapore Gulf Bank (Justin Peyton)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 5 min
-**Transcription:** 880 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 5 min
+**Transcricao:** 880 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 043/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello, everyone. I'm Justin Paton, Chief Growth Officer, Singapore Golf Bank. And I'm here to give you a sneak peek into some of what we've been building and some of the things that have us really excited as we think about the intersection of stablecoins and regulated banking and what we can do by building on Solana. So first, just a bit of background on Singapore Golf Bank. We are a
  regulated wholesale bank. We launched earlier this year in March 2025. We have a mission of uniting digital assets, traditional finance, making interaction, interoperability seamless, moving us to a future of more fluid finance, right? And we're lucky. We can already count 70% of the VASPs in the region as clients. And what that unlocks for us

@@ -14,16 +14,16 @@ series_index: 066
 
 # Breakpoint 2025: Ranger: Building a Unified Market: Ranger Finance (FA2)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 5 min
-**Transcription:** 765 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 5 min
+**Transcricao:** 765 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 066/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Welcome to Ranger, DeFi's command center. Rangers, thanks for reporting in to Solana Breakpoint, here in beautiful Abu Dhabi. In the next few minutes, Fatou will walk you through new integrations. Like our yield token RGUSD, the vault commanders joining the ranks, and how you now own a piece of Ranger. Even the camels have gathered for this one. They're very bullish creatures. Strap in.
  Stay sharp. And remember, always ask where the yield comes from. GM, GM, everyone. All right, GM, everyone. I'm Fatou from Ranger. And for the past year, Ranger has been building DeFi's command center. What that means in practice is simple. One place to trade across all your favorite platforms

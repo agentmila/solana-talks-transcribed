@@ -14,16 +14,16 @@ series_index: 112
 
 # Breakpoint 2025: Product Keynote: Abra (Bill Barhydt)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 8 min
-**Transcription:** 1315 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 8 min
+**Transcricao:** 1315 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 112/199
 
 ---
 
-## Transcription
+## Transcricao
 
  All right. Good afternoon and thank you for sticking it out. It's been a long day, especially those of you from the States like me who are on a different, I don't even know what time it is, to be honest with you. I have actually no idea what time zone I'm in or what time it is, but we'll get through it together. Actually, I'm super excited. I've got something I've been working on with my team for over a year now that we want to show you. Before I do that, so about 11 years ago,
  today, I gave a presentation at the Launch Festival in San Francisco where I launched the Neobank, unbeknownst to the crowd, based on Bitcoin. And the product was basically a synthetic dollar using Bitcoin that you could use to buy things, send money around, do remittances, whatever. And we won the Launch Festival competition. And to this day, I think most of the people who watch the presentation, probably 10,000 people plus the judges, I think maybe half of them

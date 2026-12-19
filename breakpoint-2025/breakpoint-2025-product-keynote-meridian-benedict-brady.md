@@ -14,16 +14,16 @@ series_index: 162
 
 # Breakpoint 2025: Product Keynote: Meridian (Benedict Brady)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 5 min
-**Transcription:** 765 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 5 min
+**Transcricao:** 765 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 162/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello, everybody. Thanks for having me here. Yeah, my name is Benedict. I spent the past five years working in quantitative trading, and today I'm here to announce Meridian. I've spent the past week at this conference talking to the core devs, talking to everybody about how Solana is really bringing
  liquidity to markets in a much deeper way than we've seen before. So I think Solana is slowly becoming the home for, like, $5 trillion of assets to be invested. Meridian is a new type of investing interface for Solana that is much smarter than anything we've seen before.

@@ -14,16 +14,16 @@ series_index: 010
 
 # Accelerate AI: MoonPay x Pay Skills
 
-**Event:** [SolanaAI](https://www.youtube.com/playlist?list=PLilwLeBwGuK7DT9ofWtiSe9qbXieLgX-T)  
-**Date:** 2026-05-15  
-**Duration:** 10 min  
-**Transcription:** 2070 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [SolanaAI](https://www.youtube.com/playlist?list=PLilwLeBwGuK7DT9ofWtiSe9qbXieLgX-T)  
+**Data:** 2026-05-15  
+**Duracao:** 10 min  
+**Transcricao:** 2070 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 010/18
 
 ---
 
-## Transcription
+## Transcricao
 
  Okay, Halsey, let's do it. Fantastic. How are you doing today? I'm good, man. I'm good. Last time I was on this stage, we were here Monday, and Nicky and I had to run back, be an MC for five and a half hours straight. Sounds like, hey, we'll keep the energy up then. Yeah, should be a lot easier for you to do. I guess just to start out really high level, you know, like Moonpay is a company, obviously one of the biggest companies in crypto has been around for a long time, arguably working on one of
  crypto's most important problems in how do people simply buy crypto from dollars. How do you guys think of that mission evolving in the context of your next set of users, AI, all these trends that are kind of around us? Yeah. So honestly, I feel like I'm repeating some stuff from Consumer Day. But the users that we've been serving, right, they are regular humans that they needed to go from fiat to crypto to go use all the apps and services that they wanted to.

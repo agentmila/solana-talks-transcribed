@@ -14,16 +14,16 @@ series_index: 060
 
 # Breakpoint 2025: Keynote: DFlow (Nitesh Nath)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 9 min
-**Transcription:** 1326 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 9 min
+**Transcricao:** 1326 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 060/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hey, everyone. How's it going? So here today to talk to you guys about our latest work, tokenizing predictions. Earlier this month, we released the Dflow Prediction Markets API, which is powered by Kalshi. And I want to tell everyone here a little bit more about how it's built, what to expect from it, and what's coming up in 2026. Before we get into that, though,
  let me talk a little bit about the background, what Dflow actually does, what we're building, and what we spent 2025 doing. So Dflow builds low latency trading infrastructure. What this means concretely today is we operate a Solana DEX aggregator. We aggregate 100% of liquidity on the network, construct a very large graph of prices, and then solve a very difficult optimization problem in order to determine the best routes from a token a user wants

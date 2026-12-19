@@ -14,16 +14,16 @@ series_index: 151
 
 # Breakpoint 2025: Superteam Demo Day: Atomiq Labs (Sylvia Durach)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 2 min
-**Transcription:** 393 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 2 min
+**Transcricao:** 393 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 151/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hi everyone, I'm Sylvie I'm the co-founder and CEO of atomic labs and we're building a cross-chain settlement layer. That is Bitcoin secure Imagine this you're traveling in this dark alley over here. You don't have cash You need local cash you walk into a one of these like Little bit shady looking money exchange places you hand over a thousand US dollars to them and they tell you they take it They tell you well be right back
  We just need to step outside for a second. We get your change. You would tell them like hell. No, give me my cash back Well, this is pretty much what's happening in the cross-chain world today We hand over our tokens to opaque validator and multisig based Cross-chain solutions and when we pray basically that they don't run us So yes, that's the state of cross-chain today And this is what we want to change with atomic because we want to stop

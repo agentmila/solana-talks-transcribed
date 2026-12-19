@@ -14,16 +14,16 @@ series_index: 002
 
 # The Pod: IBRLing Solana w/Quasar
 
-**Event:** [ThePod at Accelerate Miami](https://www.youtube.com/playlist?list=PLilwLeBwGuK5N62XjqHAnWE3S72SZYc4o)  
-**Date:** 2026-05-15  
-**Duration:** 16 min  
-**Transcription:** 2762 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [ThePod at Accelerate Miami](https://www.youtube.com/playlist?list=PLilwLeBwGuK5N62XjqHAnWE3S72SZYc4o)  
+**Data:** 2026-05-15  
+**Duracao:** 16 min  
+**Transcricao:** 2762 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 002/9
 
 ---
 
-## Transcription
+## Transcricao
 
  Cool. Thank you guys too for opening up here for learning about Quasar. So does anybody know what Quasar is before? Cool. Nice. We didn't publicize much more, but it's good that people already know a little bit about Quasar. So before we start, I'm Leo, one of the co-founders of BlueShift. We focus about the... Thank you, guys. Too kind. But yeah, we focus about developer education, tooling, open source, DevShop work,
  and we pretty much like... I don't want to say that we wrote the biggest number of contracts on the chain, but I think we were pretty close to that between me and Deep. So yeah, before I start talking about Quasar, what I wanted to say is that we're very, very lucky here on Solana because we stand on the shoulder of giants. Because if you think about it, it's like Solana is so good because the tooling on the chain, it's very, very good. A lot of people went through the process of open sourcing their stuff,

@@ -14,16 +14,16 @@ series_index: 023
 
 # Accelerate USA 2026: From T+2 to 24/7: Inside the SWEEP Fund
 
-**Event:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
-**Date:** 2026-05-11  
-**Duration:** 18 min  
-**Transcription:** 2382 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
+**Data:** 2026-05-11  
+**Duracao:** 18 min  
+**Transcricao:** 2382 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 023/27
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello, everyone. My name is Shao Shao. I'm the president of Jupyter, the on-chain super app on Solana. But we're here not to talk about Jupyter today. I'm very excited. Our two guests will have some very exciting announcements to make. And so I think it's a great example also, like, firsthand for me. Like, I've seen, you know, the possibilities you can unlock by, you know, bringing the best of institutions
  and DeFi and on-chain ultimately together. I used to work at KKR leading digital asset strategy there and now sort of fully diving into Solana DeFi. So, yeah, why don't you guys introduce yourselves a little bit, Steve? Sure. Hi, Steve Kurtz. I lead the digital asset business at Galaxy. I think many of you, if you're in crypto, know Galaxy. We're an AI and crypto ecosystem company, very involved in the Solana ecosystem as a validator, and for almost 10 years have been attempting to drive the institutional adoption

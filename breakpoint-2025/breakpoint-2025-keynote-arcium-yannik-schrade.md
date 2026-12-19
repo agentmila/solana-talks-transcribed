@@ -14,16 +14,16 @@ series_index: 126
 
 # Breakpoint 2025: Keynote: Arcium (Yannik Schrade)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 8 min
-**Transcription:** 1198 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 8 min
+**Transcricao:** 1198 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 126/199
 
 ---
 
-## Transcription
+## Transcricao
 
  What is Arcium?
  With Breakpoint 2024 in Singapore, I introduced and sort of unveiled Arcium. And within the last 12 months, we've been busy building new cryptography, inventing new stuff, implementing all of those things, onboarding builders. And the past couple of months have really been humbling for me and inspiring to see the, yeah, almost exponential growth, explosive exponential growth of the number of

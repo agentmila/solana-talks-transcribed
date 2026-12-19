@@ -14,16 +14,16 @@ series_index: 026
 
 # Breakpoint 2025: Generating Alpha: The Digital Asset Hedge Fund Landscape
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 23 min
-**Transcription:** 3884 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 23 min
+**Transcricao:** 3884 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 026/199
 
 ---
 
-## Transcription
+## Transcricao
 
  So, hello everyone. Thank you very much for being here. My name is Paulo Bahia. I'm the head of research at Exponential Age Asset Management. And we're here today to talk about like how to, you know, create outside of returns in the digital space, in the liquid digital space. With me here today, I have two old friends. I've known these guys for a long time. And we're going to try to
  you know, give you an idea of what we do. In my case, as capital allocators. In my case, I just find the best funds to give money to. And in their case, they find the best tokens, the best investments. They do the research and provide you and everybody else who's invested with the outsized returns. So briefly, we don't have a lot of time. So to my right, I have Justin Bonds. Justin is the founder and CIO of Cyber Capital.

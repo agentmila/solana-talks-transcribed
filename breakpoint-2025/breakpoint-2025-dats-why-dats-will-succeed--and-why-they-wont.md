@@ -14,16 +14,16 @@ series_index: 048
 
 # Breakpoint 2025: DATs: Why DATs Will Succeed — and Why They Won’t
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 14 min
-**Transcription:** 2710 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 14 min
+**Transcricao:** 2710 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 048/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Good afternoon, everyone. My name is Shanti Leon. I am VP of Institutional Partnerships at Bitwise Asset Management. This session will focus on the proliferation of digital asset treasuries across capital markets this year. And joining us is an expert on the space, or maybe the expert, Cosmo Jiang, General Partner and Portfolio Manager at Pantera Capital. Welcome, Cosmo. Thrilled to have you here. Hi, thank you.
  Nice to see everyone. Nice to talk to you, Shanti. Great. So, Cosmo, a lot happened this year with digital asset treasuries. If you could give us a quick overview of the DAT landscape today and then the role that Pantera is playing. Yeah, maybe it's helpful if I rewind a little bit. This space has grown very quickly and, you know, some might say has deflated very quickly, too. If I rewind back to, well, even a little bit earlier this year, you know, we've done a

@@ -14,16 +14,16 @@ series_index: 188
 
 # Breakpoint 2025: Keynote: Solflare (Vidor Gencel)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 11 min
-**Transcription:** 1440 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 11 min
+**Transcricao:** 1440 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 188/199
 
 ---
 
-## Transcription
+## Transcricao
 
  My name is Vidor. I'm the co-founder of SoulFlare. And I'm incredibly excited to make SoulFlare's biggest announcement to date at the biggest breakpoint to date. I hope you're ready. I want to talk about something that sounds, feels, and in many ways is magic.
  A kind of magic that hides complexity or more kind of a magic that removes it. When you think about crypto and open financial systems, they evolve much faster than traditional financial systems. And unlike them, we don't have the luxury of all that time to sort of wait things to settle or integrate these things. Wallets and dApps are forced to hard code flows

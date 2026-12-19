@@ -14,16 +14,16 @@ series_index: 001
 
 # Payments on Solana - with Sheraz Shere & Ilan Gitter
 
-**Event:** [Payments on Solana](https://www.youtube.com/playlist?list=PLilwLeBwGuK5AM9SRikmz4r4_Ve_X4kee)  
-**Date:** 2026-02-20  
-**Duration:** 53 min  
-**Transcription:** 9324 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Payments on Solana](https://www.youtube.com/playlist?list=PLilwLeBwGuK5AM9SRikmz4r4_Ve_X4kee)  
+**Data:** 2026-02-20  
+**Duracao:** 53 min  
+**Transcricao:** 9324 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 001/2
 
 ---
 
-## Transcription
+## Transcricao
 
  Oh, there we go. Recording in progress. So my name is Shiraz Sher. I lead the payments vertical at the Solana Foundation, and I'm joined here by Ilan Gitter. Ilan, you want to introduce yourself? Yeah, happy to be here. I lead ecosystem engineering and I'm excited to be here.
  And over the next hour, myself and Ilan will be walking you through the payments ecosystem and how to build payments use cases on Solana. So we hope it'll be informative today. We know there's a mixed audience here. So bear with us while we thread the needle of talking to people that are new to stable coins, as well as those that have been crypto native for years. So we'll start a little high level, but we'll go a little deeper into the weeds as well.

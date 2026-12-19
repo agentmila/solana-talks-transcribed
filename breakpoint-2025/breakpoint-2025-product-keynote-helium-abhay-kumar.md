@@ -14,16 +14,16 @@ series_index: 169
 
 # Breakpoint 2025: Product Keynote: Helium (Abhay Kumar)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 6 min
-**Transcription:** 1159 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 6 min
+**Transcricao:** 1159 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 169/199
 
 ---
 
-## Transcription
+## Transcricao
 
  - How are y'all doing? Caffeinated? All right. So, this will be explained. So, I really love the opportunity to talk to all of you a little bit about what we've been working on at Helium this year and things that you should be seeing over the coming months. Just for the folks in the room who don't know what Helium is, we are a network that allows you
  to deploy coverage and provide connectivity to devices and to people. We really, really are here because we believe that we can all revolutionize the way we all connect. We started the network back in 2019 as an IoT network. We have since expanded to a mobile network. And our goals and the things that I'll talk about mostly here is how we can connect everyone. So, there are a couple of things that we worked on this year that I think are worth talking about.

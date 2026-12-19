@@ -14,16 +14,16 @@ series_index: 053
 
 # Breakpoint 2025: Product Keynote: DK Bank (Yudong Zheng)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 5 min
-**Transcription:** 625 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 5 min
+**Transcricao:** 625 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 053/199
 
 ---
 
-## Transcription
+## Transcricao
 
  So when we talk about the country of Bhutan, what are the first few words that come to your mind? Clean. It is the world's only carbon-negative country. 70% covered by the forest, and majority of the electricity consumption is by the renewable electric hydroelectricity. The next word, someone says,
  happy. It was perceived as the world's happiest country because the country is pursuing, instead of GDP, but GNH. Gross national happiness. That a country believes the economic development should prioritize the well-being of the people. And finally, safe. It is a Himalayan Buddhist country that advocates peace, harmony, and empathy.

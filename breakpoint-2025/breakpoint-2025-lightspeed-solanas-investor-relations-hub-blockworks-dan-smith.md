@@ -14,16 +14,16 @@ series_index: 037
 
 # Breakpoint 2025: Lightspeed: Solana's Investor Relations Hub: Blockworks (Dan Smith)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 5 min
-**Transcription:** 1055 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 5 min
+**Transcricao:** 1055 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 037/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello, everyone. Hope everyone's doing well. Incredible day one of Breakpoint, and it's truly an honor to be here speaking and unveiling the rollout of Lightspeed. So Lightspeed is the industry's first investor relations platform built and designed for Solana investors. As the industry grows and matures, so do the participants within it, and therefore the way we need to communicate with those investors. The new wave of participants is really coming with a background and expectations
  around how they expect companies to be communicating with them, whether that's in the consistency at which that happens or the cadence and the access to information around the financial health of the business or the core KPIs and how they're tracking their growth towards those goals. And the Solana Foundation wanted to deliver on exactly that in a differentiated and unique way, in a very powerful way with the rollout of Lightspeed, which will help enable that communication. I think to answer the question of why now, I think it's very important to set

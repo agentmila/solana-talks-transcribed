@@ -14,16 +14,16 @@ series_index: 001
 
 # Accelerate AI: Why open standards matter for agentic commerce with Erik Reppel, Founder of x402
 
-**Event:** [SolanaAI](https://www.youtube.com/playlist?list=PLilwLeBwGuK7DT9ofWtiSe9qbXieLgX-T)  
-**Date:** 2026-05-15  
-**Duration:** 13 min  
-**Transcription:** 2592 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [SolanaAI](https://www.youtube.com/playlist?list=PLilwLeBwGuK7DT9ofWtiSe9qbXieLgX-T)  
+**Data:** 2026-05-15  
+**Duracao:** 13 min  
+**Transcricao:** 2592 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 001/18
 
 ---
 
-## Transcription
+## Transcricao
 
  GM. GM, GM. Okay. And thank you everyone so much for all your attention today. Some fantastic demos. Thanks to all the presenters. Incredibly excited to close this out today. We have Eric Reppel from the Coinbase developer platform team and one of the original inventors, co-authors of X402. And Eric, I believe today is, it's white paper day, right? It's white paper day. I'll notice you guys have the,
  the X402 brand guidelines. You're in violation. Lowercase X. Always lowercase X. Lowercase X. Take notes there. Yeah. Exactly one year ago today, we released the X402 white paper. It's kind of more of a marketing white paper than, you know, a technical white paper, but I think it really served well as kind of a foundational document for agentic commerce as a whole and kind of like set the, a lot of the pieces on the playing field for everything that happened last year.

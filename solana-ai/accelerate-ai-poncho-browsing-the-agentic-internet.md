@@ -14,16 +14,16 @@ series_index: 007
 
 # Accelerate AI: Poncho: Browsing the Agentic Internet
 
-**Event:** [SolanaAI](https://www.youtube.com/playlist?list=PLilwLeBwGuK7DT9ofWtiSe9qbXieLgX-T)  
-**Date:** 2026-05-15  
-**Duration:** 7 min  
-**Transcription:** 1076 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [SolanaAI](https://www.youtube.com/playlist?list=PLilwLeBwGuK7DT9ofWtiSe9qbXieLgX-T)  
+**Data:** 2026-05-15  
+**Duracao:** 7 min  
+**Transcricao:** 1076 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 007/18
 
 ---
 
-## Transcription
+## Transcricao
 
  All right, thank you everybody for coming. I am Sam, CEO of Merit Systems. We do open agentic commerce. I'm going to kick off a demo and then I'll explain a little bit about what that does. So on two panels ago, somebody said that there's no API for weather in agentic commerce. You'd have to pay with a credit or debit card.
  You'd have to pay with Locus API for weather and tell me the five-day weather forecast in Miami. All right, cool. So that's going to take a while because it's an agent and Claude's very slow. We do open agentic commerce. Agentic commerce is agents that pay for stuff. Two-sided marketplace. There's agents on one side that want agent-native goods and services. And then there's merchants on the other side that want to sell things directly to agents. The first two things we launched in the ecosystem were X402 scan and MPP scan.

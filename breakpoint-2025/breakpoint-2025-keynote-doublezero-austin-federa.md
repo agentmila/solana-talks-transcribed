@@ -14,16 +14,16 @@ series_index: 041
 
 # Breakpoint 2025: Keynote: DoubleZero (Austin Federa)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 9 min
-**Transcription:** 1671 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 9 min
+**Transcricao:** 1671 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 041/199
 
 ---
 
-## Transcription
+## Transcricao
 
  So last year at Breakpoint 2024, we saw the Firedancer team demo a million transactions per second on the Firedancer client. This spring at Accelerate, we saw very similar numbers from Agave and the Onza client. And what we also saw there is this mission of IBRL really adopted throughout the Solana ecosystem. And so today we're going to talk about the natural progression of that and how we think about these things moving forward.
  And to start out with, there's kind of a sad truth about internet capital markets, which is the ambition of crypto is still too small today. And that's why we created the DoubleZero network, to allow the vision of internet capital markets and NASDAQ on-chain to really be a reality, because we've been playing this entire game with our hands tied behind our back. So to sort of lay it out, DoubleZero is the internet in internet capital markets. This is a new high-performance blockchain infrastructure layer

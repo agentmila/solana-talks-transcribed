@@ -14,16 +14,16 @@ series_index: 179
 
 # Breakpoint 2025: Product Keynote: Wingbits (Robin Wingardh)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 4 min
-**Transcription:** 861 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 4 min
+**Transcricao:** 861 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 179/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Super happy to be here I have to say after building now Solana for about a couple of years Solana doesn't just offer great tech hands down. They put down the best events in the space This event has been amazing and I'm so happy to be here, but I digress. So my name is Robin CEO co-founder wing bits and Wing bits is the first and largest Flight tracking network in the world that is utilizing the blockchain
  We started wing bits because we realized that aviation but the flight tracking aspect of aviation specifically was in dire need of a better model Which is why we adopted the deepen model if you look at the legacy players in aviation like flight radar flight aware all the data you see on those applications are actually already it's actually being collected in a decentralized manner because it's all volunteers all Enthusiasts putting these antennas up on the roofs and balconies collecting these airplane signals

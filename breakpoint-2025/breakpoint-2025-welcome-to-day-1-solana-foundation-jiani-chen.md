@@ -14,16 +14,16 @@ series_index: 004
 
 # Breakpoint 2025: Welcome to Day 1: Solana Foundation (Jiani Chen)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 2 min
-**Transcription:** 386 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 2 min
+**Transcricao:** 386 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 004/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Good morning, everyone, and welcome to Breakpoint 2025. We're so excited to have you here today with us. This year on day one, we wanted to create something a little different, a curated closed-door experience for the top asset allocators in the world, a place where you can ask honest questions, learn from your peers, connect with them, and hopefully walk away with long-term relationships that turn into long-term allocations into the Solana ecosystem. And we packed day one with
  exactly just that. You're going to hear product keynotes, debates, manager spotlights, case studies, fireside chats, and workshops all day, all designed to help you understand how digital assets fit into an allocator's portfolio today. So here's a quick look at what's happening this morning. So we will have XBAM kick us off with an opening keynote and macro teaching from the one and only Raoul Pal, followed by a practical

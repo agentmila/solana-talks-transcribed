@@ -14,16 +14,16 @@ series_index: 032
 
 # Breakpoint 2025: Keynote: Erebor (Suzanne Dannheim)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 8 min
-**Transcription:** 1268 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 8 min
+**Transcricao:** 1268 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 032/199
 
 ---
 
-## Transcription
+## Transcricao
 
  All right. Hello, everyone. We're going to talk about banks. So, my name is Suzanne Danheim. I run partnerships at Erebor. Founded by Palmer Luckey, founder of Anderle, formerly of Oculus. Erebor is a preconditionally approved, federally chartered U.S. bank. And uniquely, a bank for stable coin and fiat deposits with the capacity to facilitate payments on-chain and off-chain.
  Supporting all major chains, all major stables. We bank global customers. We are facilitating payments and stable to fiat conversions instantaneously and free. Importantly, with a banking core built from scratch, Erebor will support institutional customers as well as our institutional customers downstream customers via partner programs, FBO, omnibus accounts. So, that's Erebor.

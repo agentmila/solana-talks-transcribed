@@ -14,16 +14,16 @@ series_index: 183
 
 # Breakpoint 2025: Private Verifiable AI in an Age of Confusion: Ambient (Travis Good)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 6 min
-**Transcription:** 906 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 6 min
+**Transcricao:** 906 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 183/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello, Breakpoint Abu Dhabi. Great to see everyone here. I hope you're doing well. Some really great presentations, some hard to follow up. I wanted to ask all of you a simple question, which is, can you trust your AI infrastructure? You know, we're entering an agentic economy where agents are going to be in the middle
  of every transaction, and the thing powering those agents is, of course, a model. But I want to ask you, do you know that that model is running correctly? Do you know that it's hitting the benchmarks of intelligence that you would expect? Can you guarantee that every word of text or every pixel in an image that that model is producing is being rendered

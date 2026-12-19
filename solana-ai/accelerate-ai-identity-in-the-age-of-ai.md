@@ -14,16 +14,16 @@ series_index: 006
 
 # Accelerate AI: Identity in the Age of AI
 
-**Event:** [SolanaAI](https://www.youtube.com/playlist?list=PLilwLeBwGuK7DT9ofWtiSe9qbXieLgX-T)  
-**Date:** 2026-05-14  
-**Duration:** 8 min  
-**Transcription:** 1249 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [SolanaAI](https://www.youtube.com/playlist?list=PLilwLeBwGuK7DT9ofWtiSe9qbXieLgX-T)  
+**Data:** 2026-05-14  
+**Duracao:** 8 min  
+**Transcricao:** 1249 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 006/18
 
 ---
 
-## Transcription
+## Transcricao
 
  We're going to get started with Zach Meltzer, who's the founder and CEO of Vari.ai, who's going to be talking to us about identity in the age of AI. All right. Hey, everyone. I'm Zach, the founder of Vari.ai. Really excited to be here. This is actually the first Solano-specific conference that I'm speaking at.
  And even more excited to be able to do that in my hometown, Miami. For those of you that don't know, Vari.ai is a human verification platform where we focus on proving uniqueness of both humans and agents. Unlike other companies, we specialize in palm print biometrics, operated fully from your smartphone camera with no extra hardware required. A little bit over a year ago, we set out to build a biometric proof that is not only highly accurate,

@@ -14,16 +14,16 @@ series_index: 055
 
 # Breakpoint 2025: Mapping the Real World With Solana: Hivemapper (Ariel Seidman)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 16 min
-**Transcription:** 3304 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 16 min
+**Transcricao:** 3304 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 055/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Welcome to the stage. So I want to get things off right away with an interesting comparison. So I was just with my cousin. He is a community manager for Waze. What he does is he brings people together in different parts of the world and encourages them through little gifts and little trips, hotel stays, to help Waze map the world, see where stoplights are. And Waze is one of the biggest mapping companies in the world.
  They have a community. They're bootstrapping a community to get this information. Now, my question for you to start off, how does a token make this better? Yeah. Well, token works in terms of incentivizing people to buy our camera. And so just really quickly, well, thank you for having me. Appreciate it. You buy this camera from us, and it looks and smells like a dash cam, right? So like any dash cam, you get an Uber, Lyft car. I'm sure you guys have all seen them. But what that dash cam is,

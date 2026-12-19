@@ -14,16 +14,16 @@ series_index: 077
 
 # Breakpoint 2025: This House believes that token buybacks are a net-negative value accrual mechanism.
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 22 min
-**Transcription:** 3114 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 22 min
+**Transcricao:** 3114 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 077/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Thank you all for being here. This motion asks a simple question: When a protocol earns revenue, how should that value accrue to the token holders? Token buybacks are one answer. The protocol takes its earnings, goes to the open market, and buys its own token. Supporters call this value accrual. But in practice, it's an opaque, often mistimed, and structurally broken
  mechanism that enriches insiders, perverts the incentives of protocol developers and founders, and inhibits institutional adoption and trust in digital assets. Let me define terms precisely. We're talking about buybacks as they exist today, as practiced by protocols like Hyperliquid, Pump.fun, and Jupyter. Programmatic or discretionary purchases of native tokens using protocol revenue.

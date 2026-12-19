@@ -14,16 +14,16 @@ series_index: 174
 
 # Breakpoint 2025: Product Keynote: Helius (Nicolas Pennie)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 5 min
-**Transcription:** 933 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 5 min
+**Transcricao:** 933 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 174/199
 
 ---
 
-## Transcription
+## Transcricao
 
  - Hi everyone, my name's Nick. I'm one of the co-founders at Helios. And today I'm gonna be talking about Get Transactions for Address. This is a new RPC for historical queries. So first, I'll talk a little bit about Helios. We are the API for Internet
  Capital Markets. What that means is we provide RPCs, low latency data streams, and transaction landing services. Now if we talk about history and historical queries on Solana, there's three main methods that exist today. There's Get Block, Get Transaction, and Get Signatures for Address. The problem is quite hard to deal with history on Solana. And the reason is because of the numbers. Solana has over 384 million blocks, 469 billion transactions, and is producing over 3,000 TPS.

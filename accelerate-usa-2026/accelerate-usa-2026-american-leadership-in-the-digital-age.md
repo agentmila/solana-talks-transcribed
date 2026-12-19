@@ -14,16 +14,16 @@ series_index: 024
 
 # Accelerate USA 2026: American Leadership in the Digital Age
 
-**Event:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
-**Date:** 2026-05-11  
-**Duration:** 18 min  
-**Transcription:** 3613 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
+**Data:** 2026-05-11  
+**Duracao:** 18 min  
+**Transcricao:** 3613 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 024/27
 
 ---
 
-## Transcription
+## Transcricao
 
  - All right, well, good afternoon. Get excited, because we have two of the smartest people in Congress sitting up on this stage. They probably don't need much introduction here, but I'm going to do it anyway. My name's Kara Calver, I'm with Coinbase, and I have the pleasure of introducing one of the real OGs when it comes to crypto policy, and that is Majority Whip Tom Emmer from Minnesota, and he has been doing this for a bit.
  Very long time, for as long as I've been working on these, for over a decade, and trying to write good crypto policy. So really, really glad to be up here with you. And then Senator Rick Scott, who has also been really at the forefront now on crypto policy, and really thinking about the intersection of national security and kind of the global policy implications. So really thrilled to have both of them here. So we're going to start with a little bit of this global issue and CBDCs, because I know it's something that both of you really care deeply about.

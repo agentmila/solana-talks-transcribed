@@ -14,16 +14,16 @@ series_index: 121
 
 # Breakpoint 2025: The Solana Constitution: Multicoin Capital (Tushar Jain), Jito (Nick Almond)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 16 min
-**Transcription:** 2158 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 16 min
+**Transcricao:** 2158 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 121/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello, everyone. All right. Welcome, everyone. We're going to talk today about governance. And as we get into it, I want to talk a little bit about how Solana governance works today and that it's pretty ambiguous. It's unclear what things need to be voted on versus not.
  There are a lot of new votes in the history of the network, but not everything has been voted on. It's unclear exactly how the vote should be conducted. It's unclear how long do we need to discuss things. There's a lot of opportunities to make things more clear. And this all came to a head earlier this year when we had SIMD 228. SIMD 228 was the biggest governance event in the history of crypto in terms of the amount of voting and engagement.

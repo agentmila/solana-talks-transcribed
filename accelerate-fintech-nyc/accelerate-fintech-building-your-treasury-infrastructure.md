@@ -14,16 +14,16 @@ series_index: 008
 
 # Accelerate Fintech: Building Your Treasury Infrastructure
 
-**Event:** [Accelerate Fintech NYC](https://www.youtube.com/playlist?list=PLilwLeBwGuK6-wBP_gzpYOc9gTRqu-2YT)  
-**Date:** 2026-04-17  
-**Duration:** 22 min  
-**Transcription:** 3899 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate Fintech NYC](https://www.youtube.com/playlist?list=PLilwLeBwGuK6-wBP_gzpYOc9gTRqu-2YT)  
+**Data:** 2026-04-17  
+**Duracao:** 22 min  
+**Transcricao:** 3899 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 008/8
 
 ---
 
-## Transcription
+## Transcricao
 
  Good morning, everybody. Hey, good morning. All right, Cameron, we should have a really interesting conversation today. So we are pretty lucky to have Cameron flew in from Toronto, flew into LaGuardia, yes, on Air Canada, thank God. Everything was, you were able to get in last night. I got in on time, yeah. Yeah.
  Cameron is the head of engineering for embedded finance and digital assets at Fiserv. And I feel very, very fortunate that we're able to have somebody from Fiserv here because Fiserv is doing amazing things. When you think about the reach and size of a company like Fiserv, which services over 10,000 banks and credit unions around the world, it's an incredible number.

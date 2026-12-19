@@ -14,16 +14,16 @@ series_index: 154
 
 # Breakpoint 2025: Superteam Demo Day: Watt Protocol (Vladimir Picha)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 2 min
-**Transcription:** 343 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 2 min
+**Transcricao:** 343 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 154/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hey, hey fellow Breakpointers, how are you? Doing great? My name is Vlad and I'm co-founder of VAT protocol and today I'm gonna show you what's wrong with current staking and tell you how you can liquid stake your Solana tokens in a better way. But first let's state some obvious facts. So majority of current
  staking programs are based on token emissions, which is basically a money printer because holders get diluted and those who don't stake carry the heaviest burden of the dilution. Next, I believe that majority of you put your stablecoins and Sol into some DeFi protocol to make it work. But you should treat your tokens in a very same way. I believe that's not the case, at least

@@ -14,16 +14,16 @@ series_index: 140
 
 # Breakpoint 2025: Superteam Demo Day: CHOMP (Kiko Zang)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 3 min
-**Transcription:** 589 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 3 min
+**Transcricao:** 589 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 140/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Do you trust what you see on the internet today? All right. I'm glad that's your answer. Otherwise, I'll be like, what internet have you been using? Not the same one I have. So it's over, isn't it? The internet is a bit fucked. We can't really trust what we see. For example, are birds even real? Because Elon is telling me it hasn't been real since 1986.
  There's 19,000 likes, so it must be true, right? Maybe yes, maybe no. We may not even have the time or the process to compute what is real on the internet because today's vanity metrics are telling us what to think. And it's easy to blame that on misinformation. You know, a lot of people say there's so much misinformation, disinformation on the internet. But we believe that is not the true problem. The true problem is the missing information. There is a huge gap between reality as we know it

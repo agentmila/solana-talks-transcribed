@@ -14,16 +14,16 @@ series_index: 089
 
 # Breakpoint 2025: Legion and Solana: Positioned for Onchain IPOs: Legion (Matt O'Connor)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 5 min
-**Transcription:** 912 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 5 min
+**Transcricao:** 912 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 089/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Afternoon everybody When you think about Legion you probably think today about ICOs like yield basis a sale that had 200 million dollars deposited in 24 hours more than 67,000 unique applicants day one listings on binance by bit Kraken and coinbase and most importantly a token that represented a autonomous protocol with actual revenue and a feast
  which from day one and the result of this sale was for ICO participants fully unlocked a sustained at least 2.5 X return you know throughout months post TGE of this volatile market that we've seen this is exactly the kind of reputation we set out two years ago to establish with the world's first ICO underwriter helping to source and curate the best buyers for each project helping them get the best centralized exchange distribution so the sales

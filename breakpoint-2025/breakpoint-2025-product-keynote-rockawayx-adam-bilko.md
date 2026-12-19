@@ -14,16 +14,16 @@ series_index: 131
 
 # Breakpoint 2025: Product Keynote: RockawayX (Adam Bilko)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 4 min
-**Transcription:** 987 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 4 min
+**Transcricao:** 987 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 131/199
 
 ---
 
-## Transcription
+## Transcricao
 
  For those of you who are not familiar with Rockaway X, we actually seeded Solana in 2018. And since then, we became huge fans. Our VC fund actually invested in more than 16 Solana-related projects. From the liquidity division, we provided more than $300 million to Solana applications in liquidity. We also run a bare metal validator with more than $1 billion on it. And we were already a contributor
  to Double Zero. So when we were thinking, what's there next for Solana? What is the next big thing where we can support, given our skill set? We believe that the next big thing for Solana, and in general for crypto, is risk curation business. If you look at the numbers, risk curation business grew 20x in TVL over the last two years. It peaked at $10 billion. And currently, it is around $6 billion. But Solana has only 12% market share in it. So this is something we would like to change.

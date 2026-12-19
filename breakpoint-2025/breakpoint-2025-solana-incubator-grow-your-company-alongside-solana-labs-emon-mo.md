@@ -14,16 +14,16 @@ series_index: 155
 
 # Breakpoint 2025: Solana Incubator: Grow Your Company Alongside Solana Labs (Emon Motamedi)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 6 min
-**Transcription:** 1255 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 6 min
+**Transcricao:** 1255 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 155/199
 
 ---
 
-## Transcription
+## Transcricao
 
  - Thank you very much to Becca for that great introduction. Hello, Breakpoint, good afternoon. I am Iman Motamadi. I'm the head of the Solana Incubator within Solana Labs. You might be wondering, what is the Solana Incubator? What is Solana Labs, potentially? As many of you know, Solana Labs built a lot of the early products and protocols of the Solana network, the original validator client. But as the network has grown, as all of you amazing
  developers have come into the ecosystem, we asked ourselves, how can we scale the knowledge, the expertise, the resources we've built up to really help build the next blue chip companies on Solana? And the way that we decided to do that is through the Solana Incubator, where we work very closely with four to six teams max to actually build alongside them to have this goal of really propelling them forward and being the next great company in the ecosystem. We bring them to New York City for three months and have them work hands on with our team there.

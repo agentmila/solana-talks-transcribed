@@ -14,16 +14,16 @@ series_index: 118
 
 # Breakpoint 2025: Security Block: Certora (Pamina Georgiev)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 8 min
-**Transcription:** 1286 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 8 min
+**Transcricao:** 1286 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 118/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hi, everybody. My name is Pamina Georgiou. It's now Georgiou. It used to be Georgiou, so don't be confused. I'm the formal verification team lead at Satora. And Satora is a Web3 security company. And we, among other things, do formal verification. And I will use the next eight minutes and 40 seconds to try to tell you what that means. Okay, so when it comes to code security,
  most of the times DeFi protocols use all kinds of things in their security stack. They start with reviews internally and externally, of course, right? They do auditing. They do a lot of testing for sure. Ideally, they also do fast testing. So at least they cover, you know, a bunch of inputs and don't only rely on just a few unit tests. However, still to find bugs with fast testing, it's a little bit,

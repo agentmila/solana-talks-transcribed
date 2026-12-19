@@ -14,16 +14,16 @@ series_index: 003
 
 # The Pod: Post-Quantum Readiness
 
-**Event:** [ThePod at Accelerate Miami](https://www.youtube.com/playlist?list=PLilwLeBwGuK5N62XjqHAnWE3S72SZYc4o)  
-**Date:** 2026-05-15  
-**Duration:** 17 min  
-**Transcription:** 3468 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [ThePod at Accelerate Miami](https://www.youtube.com/playlist?list=PLilwLeBwGuK5N62XjqHAnWE3S72SZYc4o)  
+**Data:** 2026-05-15  
+**Duracao:** 17 min  
+**Transcricao:** 3468 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 003/9
 
 ---
 
-## Transcription
+## Transcricao
 
  How's everybody doing? I think this will be a little bit more boring than the RPC talk, so hopefully everybody's ready to go. Yeah, basically, like, we put out this blog post recently along with FireDancer, who put out their own plan, and they look pretty similar, probably because we talk to each other. But I'll just go over some of the points. I think the first thing that everybody probably knows about quantum computers,
  is that they enable this algorithm called Shor's algorithm, which can break this ECDLP elliptic curve discrete logarithm problem. And that's the fundamental security assumption behind elliptic curve cryptography, like the one that we use all throughout the protocol today. And the way it works is you can just basically run this algorithm, you can find the private key, and then you can sign on behalf of people that don't necessarily want you to be signing

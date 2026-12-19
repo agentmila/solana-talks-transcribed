@@ -14,16 +14,16 @@ series_index: 176
 
 # BP 2025: How Interest-Rate Swaps Unlock the Next Phase of Solana DeFi: Exponent (Thomas Lefort)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 7 min
-**Transcription:** 1478 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 7 min
+**Transcricao:** 1478 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 176/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello, everyone. My name is Thomas. I'm one of the co-founders of Exponent. And if you're here today at Solana Breakpoint, there's a high chance you're as bullish on Solana as we are. You've seen the network going from near death to being one of the most successful blockchain networks in the world. But if you look at Solana DeFi over the past year,
  we struggle to attract significant net new capital into the chain. And Solana DeFi activity has been overall pretty flat. So today, I want to take the few minutes I have to walk you through what we think is missing for Solana DeFi to go to the next stage and onboard new participants, like institutions and sophisticated participants,

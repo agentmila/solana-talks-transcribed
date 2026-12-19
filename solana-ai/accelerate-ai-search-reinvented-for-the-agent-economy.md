@@ -14,16 +14,16 @@ series_index: 003
 
 # Accelerate AI: Search, Reinvented for the Agent Economy
 
-**Event:** [SolanaAI](https://www.youtube.com/playlist?list=PLilwLeBwGuK7DT9ofWtiSe9qbXieLgX-T)  
-**Date:** 2026-05-14  
-**Duration:** 10 min  
-**Transcription:** 1225 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [SolanaAI](https://www.youtube.com/playlist?list=PLilwLeBwGuK7DT9ofWtiSe9qbXieLgX-T)  
+**Data:** 2026-05-14  
+**Duracao:** 10 min  
+**Transcricao:** 1225 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 003/18
 
 ---
 
-## Transcription
+## Transcricao
 
  GM, I'm Branch, a.k.a. Nick. I now go by my Solana name, so it's Branch. And I'm the founder of Dexter AI, which is a X4.2-related agent settlement-based project, as I'm sure we're all very excited about X4.2. We started out at the settlement layer of X4.2 as a facilitator, and that was great. That's where we got our roots. And for those who aren't familiar with what a facilitator means,
  it means to settle the transactions between two agents. So agents have a hard time communicating and transacting with each other today, and they don't hold gas. They don't hold native gas tokens like Solana or Ethereum. They're really looking to hold USDC, only USDC. It's the standard of agent payments. So the need for a facilitator came up that settles the transactions, pays the fees. Not much money there. Not much money to be made there, except,

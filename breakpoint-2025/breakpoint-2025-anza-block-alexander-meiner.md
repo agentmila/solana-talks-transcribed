@@ -14,16 +14,16 @@ series_index: 098
 
 # Breakpoint 2025: Anza Block: Alexander Meißner
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 7 min
-**Transcription:** 997 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 7 min
+**Transcricao:** 997 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 098/199
 
 ---
 
-## Transcription
+## Transcricao
 
  So today I'm going to talk about all the things you need to know for the next roughly half a year that we're going to change. Because we at the SVM team, we develop as the name implies, the SVM. So what we try to do is improve mostly bandwidth and performance in terms of throughput. There's not so much we can do in terms of latency, unfortunately. We try to reduce protocol complexity.
  Which helps mostly other valid data implementations like Firedancer catching up. And also it reduces attack surfaces and therefore improves stability and robustness. And finally, a point which we have been ignoring a bit too much in the past, which we're trying to do better now, is improving usability for you guys. All right. But unfortunately, all medicine has side effects. And there are things we need to do, and specifically also you need to do,

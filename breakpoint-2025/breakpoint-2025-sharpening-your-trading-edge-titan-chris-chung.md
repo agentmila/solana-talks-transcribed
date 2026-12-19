@@ -14,16 +14,16 @@ series_index: 064
 
 # Breakpoint 2025: Sharpening Your Trading Edge: Titan (Chris Chung)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 4 min
-**Transcription:** 885 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 4 min
+**Transcricao:** 885 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 064/199
 
 ---
 
-## Transcription
+## Transcricao
 
  It's a pleasure to be here today to discuss some very exciting new features that Tynan will be launching to really sharpen our users' trading edge. You know, Tynan has only been, you know, Tynan has been known to provide one of the most advanced algorithms out there, providing our users the best prices the majority of the time on Solana. But it's important to remember that Tynan's only been around for only a really short period of time. We only launched our public launch two months ago on that
  side. Taking a look at our year in review, right, we've provided users on our front-end app alone more than $6.5 million in trading edge. This comes from a combination of providing better prices as well as fee savings on our platform. We've done over $8 billion in volume with over 100,000 unique traders, and we've done 100-plus integrations and API partner integrations in 2025 alone.

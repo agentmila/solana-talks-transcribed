@@ -14,16 +14,16 @@ series_index: 172
 
 # Breakpoint 2025: Product Keynote: ShardLab (Jaewook Lee)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 4 min
-**Transcription:** 773 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 4 min
+**Transcricao:** 773 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 172/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello, everyone. My name is Jay, and I'm a product manager working at Hashed and ShardLab, and I'm here to talk about the X402 and the future of agent economy. Now, Hashed has a stablecoin initiative, and that starts with Hashed investing in stablecoin projects like Bastion and Athena. At the bottom of the slide, we have Hashed Open Research doing deep down level in-depth research into stablecoins, and us in the middle, ShardLab,
  as a product arm of Hashed, developing real-world stablecoin use cases and applications. And the stablecoin agenda actually expands to X402, because maybe in five years or 10 years, we're expecting us to interact with AI agents rather than just web UI. We can think of a desert trip in Abu Dhabi, a package tour that I want to get, and to search for that information, I'll be interacting with AI agents, sending over policies of maybe $100 budget,

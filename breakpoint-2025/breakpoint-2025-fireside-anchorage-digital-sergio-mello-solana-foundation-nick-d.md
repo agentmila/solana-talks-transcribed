@@ -14,16 +14,16 @@ series_index: 015
 
 # Breakpoint 2025: Fireside: Anchorage Digital (Sergio Mello), Solana Foundation (Nick Ducoff)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 14 min
-**Transcription:** 2006 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 14 min
+**Transcricao:** 2006 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 015/199
 
 ---
 
-## Transcription
+## Transcricao
 
  So, thank you all for being here. I'm really excited to talk to Sergio about all things stablecoins. So, Anchorage, of course, is known for custody, but there are much more than that. Sergio, why don't you start by sharing a little bit about what Anchorage is up to? Anchorage sits exactly in the middle between traditional finance and decentralized finance. Our founders, eight years ago, decided that the only way to bring institutions on chain was to provide a safe environment for their custody of digital assets.
  So, Anchorage Digital started with custody in mind, developed with more line of businesses with trading and staking and settlements, obtained a federal banking license in the U.S., which is a big deal for a crypto company, and it's also a big deal for a federally licensed bank to be doing crypto natively in the U.S. And more recently, we also expanded into stablecoin as a business. So, we launched stablecoin as a service.

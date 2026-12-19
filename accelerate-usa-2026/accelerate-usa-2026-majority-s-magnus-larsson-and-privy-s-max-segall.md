@@ -14,16 +14,16 @@ series_index: 014
 
 # Accelerate USA 2026: Majority's Magnus Larsson and Privy's Max Segall
 
-**Event:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
-**Date:** 2026-05-11  
-**Duration:** 8 min  
-**Transcription:** 1415 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
+**Data:** 2026-05-11  
+**Duracao:** 8 min  
+**Transcricao:** 1415 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 014/27
 
 ---
 
-## Transcription
+## Transcricao
 
  Good afternoon, Accelerate. I'm Max, joining from Privy. We are crypto wallet infrastructure powering many of the most popular products built on crypto rails, from Pump Fund to Hyperliquid to Jupiter to Ramp, Deal, and Majority. And something fascinating right now is happening at Privy. In the fall of last year,
  20% of the assets in Privy wallets were stablecoins, and the other 80% were priced assets like Solana and Hype. And that number today is nearly 70%. And that's not happening because the products built on priced assets aren't growing. They're growing as fast as they ever have. But it's happening because many of the largest fintechs are rebuilding their financial infrastructure on crypto rails. And we're joined by Magnus Larsson today,

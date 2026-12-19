@@ -14,16 +14,16 @@ series_index: 049
 
 # Breakpoint 2025: Product Keynote: B2C2 (Alizee Carli)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 4 min
-**Transcription:** 492 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 4 min
+**Transcricao:** 492 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 049/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hi, everyone. I'm Alizé Carly, Senior Advisor at B2C2, and it's really a great honor to be here today with the Solana community. So B2C2 and Solana have been partners for a long time. Indeed, we share a similar view about the future of stablecoins and the role that we want to play together in that future. So today,
  stablecoins make up about $300 billion in market cap, with tens of billions of dollars moving globally. But they started really as an on and off ramp for crypto trading, and now they're transferring into a global financial asset. Why? Well, I don't have to tell you. By design, they move instantly, they're global, they settle instantly,

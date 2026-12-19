@@ -14,16 +14,16 @@ series_index: 087
 
 # Breakpoint 2025: Tech Talk: Blueshift (Claire Fan)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 9 min
-**Transcription:** 1299 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 9 min
+**Transcricao:** 1299 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 087/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello, everyone. I'm Claire from BlueShift. And today, I'm talking about SBPF linker and compilers. And so I think this tweet pretty much sums up the developer experience of Solana, that it is pretty terrible. And so part of the reasons behind that from the toolchain perspective is that Solana uses BPF. But instead of adapting from upstream
  eBPF, we created this custom SBPF backend and also maintained a fork of the ROS compiler. And so whenever there is an upstream upgrade or improvement, it takes time to pull down those changes. And sometimes it's so diverged that it's impossible to do so. But then in my opinion, there's no real reason to do that. Because yes, eBPF is very constrained. It's something used inside of kernels. So it's very limited in many ways.

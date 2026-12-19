@@ -14,16 +14,16 @@ series_index: 088
 
 # Breakpoint 2025: Inside the Architecture of the Universal Exchange: Bitget (Gracy Chen)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 5 min
-**Transcription:** 627 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 5 min
+**Transcricao:** 627 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 088/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Good afternoon. To be honest, I'm always happy to come to Solana Breakpoint and see you all. But my favorite thing about coming to UAE is the major dates. I always bring boxes of these dates when I go back to Hong Kong because you can't buy it at home. And how many of you are launching a token online?
  Can I have a show of hands? Building a project on Solana? And your token when it's launched on Solana, it's pretty much most likely traded on DAX. And that's the kind of experience my dates field. What I mean by that is most of the DAX don't have as much volume or liquidity as a CEX. Just like I can't buy this specific

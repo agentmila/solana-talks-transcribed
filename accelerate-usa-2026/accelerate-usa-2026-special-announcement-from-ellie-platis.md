@@ -14,16 +14,16 @@ series_index: 009
 
 # Accelerate USA 2026: Special Announcement from Ellie Platis
 
-**Event:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
-**Date:** 2026-05-11  
-**Duration:** 2 min  
-**Transcription:** 269 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
+**Data:** 2026-05-11  
+**Duracao:** 2 min  
+**Transcricao:** 269 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 009/27
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello, Miami. I cannot believe we were in Abu Dhabi for Breakpoint 2025 less than six months ago. Can I get a quick show of hands if you were in Abu Dhabi with us? Amazing. Well, I'm super excited to be on stage here in Miami to announce that the Breakpoint 2026 website is relaunching today and tickets go live. I'm going to roll a little video if you don't know what Breakpoint is.
  Breakpoint 2026

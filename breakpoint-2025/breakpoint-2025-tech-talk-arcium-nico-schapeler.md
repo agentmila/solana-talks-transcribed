@@ -14,16 +14,16 @@ series_index: 083
 
 # Breakpoint 2025: Tech Talk: Arcium (Nico Schapeler)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 9 min
-**Transcription:** 2037 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 9 min
+**Transcricao:** 2037 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 083/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Now, my talk is titled, as you can see here, Fully Encrypted Solana Execution with Archium. And for those of you who perhaps have not heard of Archium before, or maybe if you have heard of it before, just based on that title, that probably already spins up, you know, first, what is that? Second, why should I care about this? Or why is this important? And lastly, most importantly, how does this work? And hopefully after that, how can I use this within my own products to add privacy?
  First, for the first part, fully encrypted. What do we mean by this? So generally speaking, you know, if you go to Solana today and you go to the Block Explorer and pull up any account or transaction or what have you that you like, you can see any information that you want about that there, basically, who the sender is, who the recipient is, what data was input, and so on. There's some stuff you can do to, you know, hide that a little bit. For example, not uploading your IDL, writing your code in such a way that's difficult to reverse engineer. But these obfuscation techniques obviously are just, you know, a band-aid that doesn't really solve that problem.

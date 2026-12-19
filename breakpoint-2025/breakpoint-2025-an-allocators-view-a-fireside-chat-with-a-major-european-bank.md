@@ -14,16 +14,16 @@ series_index: 056
 
 # Breakpoint 2025: An Allocator's View: A Fireside Chat With a Major European Bank
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 14 min
-**Transcription:** 2197 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 14 min
+**Transcricao:** 2197 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 056/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hey, guys. Good afternoon. Very nice to meet you. Let me just drop this water here. So very nice to be here. Big honor. Let me just start before I start questioning Roman here. By raising your hand, how many of you have either a private banker or a financial advisor? One? No takers? Two? How many else? Oh, yeah. I thought so. I thought so. And that's why?
  And why? Because you guys are the tip of the spear. Many times during this day, this morning and this afternoon, we spoke about institutional adoptions, right? And what I wanted to bring you today with Roman, if you guys will, is a perspective from the front lines. What does it mean to have institutional adoptions across cryptos and specifically on the Solana proper? And today we have with us Roman, who is actually one of the pioneers in this respect.

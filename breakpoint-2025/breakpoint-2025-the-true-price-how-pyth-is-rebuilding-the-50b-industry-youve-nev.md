@@ -14,16 +14,16 @@ series_index: 074
 
 # Breakpoint 2025: The True Price: How Pyth Is Rebuilding the $50B Industry You've Never Heard Of
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 7 min
-**Transcription:** 1065 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 7 min
+**Transcricao:** 1065 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 074/199
 
 ---
 
-## Transcription
+## Transcricao
 
  - All right, everyone, I'm Mike Cahill. I'm the CEO of Doral Labs, and we're building the Pith Network, which is revolutionizing a $50 billion industry. So let's start off. I'm gonna ask you just a quick question. Who recognizes these companies? You got Bloomberg, LSEG, and FactSet. Now, most of you probably do, but most people outside of finance don't.
  What if I told you that collectively they're worth over $180 billion, and they're not AI companies? So what do they sell? Financial market data. Now, here's another question. How much do you think companies have spent on financial market data in 2024? Think about it. Now, I'll give you a hint. If you had invested in financial market data 25 years ago,

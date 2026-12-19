@@ -14,16 +14,16 @@ series_index: 120
 
 # Breakpoint 2025: Tech Talk: Kinetic (Grant Stenger)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 9 min
-**Transcription:** 1615 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 9 min
+**Transcricao:** 1615 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 120/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Final presentation of the day. Last but not least, hopefully. I'm Grant. I'm the founder and CEO of Kinetic. And I'm here to present a new protocol that we've been working on. You guys have been kind of back to back, highly technical talks. So we'll keep this one a little bit more high level. And for the more technically inclined, you can go to kinetic.xyz slash whitepaper to access all of the
  gory details. So who am I? I'm Grant Stinger. I run Kinetic. I was initially crypto-pilled by Richard Crave in 2017, who runs a company called Numeri. And I've been building in the intersection of crypto and quant trading ever since at places like Polychain and Jane Street. Now I work on Kinetic. So lightning tour of the history of Kinetic. We'll blitz through it.

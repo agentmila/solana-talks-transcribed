@@ -14,16 +14,16 @@ series_index: 067
 
 # BP 2025: Kompass: Ensuring SPL-Token Stays Safe on Pinocchio Runtime Verification (Daniel Cumming)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 10 min
-**Transcription:** 1508 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 10 min
+**Transcricao:** 1508 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 067/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello everyone, my name is Daniel Cumming and I'm here from Runtime Verification to talk to you about Compass, which we're using to prove the equivalence of the Solana token program with Pinocchio as the backend. I've got a lot to get through, so I'm going to probably talk fast, so buckle up everyone. The Solana token program is the topic of our talk. You might know that at the moment this is using SPL token as its backend, but shortly it will be upgraded to
  using P token. The difference between the two is that the SPL token is using the Solana SDK, whereas the P token is using the Pinocchio library. The benefits of which is that Pinocchio is more efficient and so P token is going to be more efficient. But while we want the change to be an increase in efficiency, we do not want there to be a change in behavior. We still want to have the Solana token program that we have come to know and love. So we are in a reality where there's

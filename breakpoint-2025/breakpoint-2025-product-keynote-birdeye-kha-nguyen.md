@@ -14,16 +14,16 @@ series_index: 063
 
 # Breakpoint 2025: Product Keynote: Birdeye (Kha Nguyen)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 5 min
-**Transcription:** 860 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 5 min
+**Transcricao:** 860 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 063/199
 
 ---
 
-## Transcription
+## Transcricao
 
  GM everybody. My name is Kha. I'm the CEO and co-founder at BirdEye. Okay, some very brief introductions about BirdEye. So we currently are one of the leading crypto data provider on Solana. We are actually the number one crypto trading data provider on Solana and we are among the top across the whole industry. We are serving about over 4,000 enterprise data clients. Many of them are actually among the audience today. So thank you very much.
  Okay, so in the last year, we actually started our market intelligence service with the first flagship market reports. It's called Stablecoin Reports. We did that with Perena and Moonpay. It was very well received across the ecosystem. And today, we're introducing our next flagship market reports on real-world assets. We call it RWA Spectrum 2025 reports and we did it with R3 Centrifuge.

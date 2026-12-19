@@ -14,16 +14,16 @@ series_index: 167
 
 # Breakpoint 2025: Celebrating the Next Generation of Builders and Creators on Solana
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 10 min
-**Transcription:** 1263 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 10 min
+**Transcricao:** 1263 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 167/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello everyone, how is everyone feeling? Let's go! My name is Marko, I am founder of Superteam Balkan, but today I'm here to present youngest builders on Solana. Something about them. First is Kamel Ben and he is only 14 years old, 14 years old developer. So Kamel is from Tunisia and his builder journey began when
  he self-funded his trip to Paris blockchain week. Shout out to that guy. There he contributed to the manufacturing AI MVP platform and built the complex Solana and BSC bridge, wrapper bridge, only at 14 years old. A grant from Superteam later helped him replace his broken laptop and join the Codigo workshop at blockchain 42 and that was a turning point in his growth. Since then he has participated in the Solana Coliseum hackathon with two teams.

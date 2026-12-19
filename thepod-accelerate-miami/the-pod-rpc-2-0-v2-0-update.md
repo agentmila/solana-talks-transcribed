@@ -14,16 +14,16 @@ series_index: 005
 
 # The Pod: RPC 2.0 v2.0 Update
 
-**Event:** [ThePod at Accelerate Miami](https://www.youtube.com/playlist?list=PLilwLeBwGuK5N62XjqHAnWE3S72SZYc4o)  
-**Date:** 2026-05-15  
-**Duration:** 20 min  
-**Transcription:** 2844 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [ThePod at Accelerate Miami](https://www.youtube.com/playlist?list=PLilwLeBwGuK5N62XjqHAnWE3S72SZYc4o)  
+**Data:** 2026-05-15  
+**Duracao:** 20 min  
+**Transcricao:** 2844 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 005/9
 
 ---
 
-## Transcription
+## Transcricao
 
  All right. Hopefully we got this working correctly with the extended display. Some things are easy, some are not. Hey, everybody. I'm Brian. I know many of you. I see many familiar faces. How are y'all doing? We thank you. It was Triton 1, and here we're going to talk about RPC version 2.0 and kind of what's coming up for the RPC stack on Solana.
  The door just opened. Amazing work on the presentation here. But we're going to begin from the beginning. So this chart is showing us developers on Solana, the most busy 75 people you've ever seen in your life. The part I want to talk about is actually that, back when we started, because I think it's just kind of a fun origin story to hear where we've been and to catch up to where we're at today.

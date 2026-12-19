@@ -14,16 +14,16 @@ series_index: 177
 
 # Breakpoint 2025: Scaling the Read Layer to 1M TPS: FluxBeam / FluxRPC / RugCheck (Scott Hague)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 5 min
-**Transcription:** 1008 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 5 min
+**Transcricao:** 1008 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 177/199
 
 ---
 
-## Transcription
+## Transcricao
 
  So, I'm Scott. I'm the technical co-founder over at Flux or Flux Beam Ecosystem. And over the past year, we've been working with RPC issues. So, after seeing the demos from FireDancer last year, we realized there's going to be a big issue coming up around we can do the 1 million TPS from the ingestion side, but how do we then read all of that data coming through? So, when we look at the legacy approaches and what we've done for the past three or four years, this has typically been a load of kind of nonsense
  on voting validators with a RPC bolt-on stacked on top of each other, and then clients are just routed and directed to each one of these individual RPC layers. Now, while that's kind of worked, we've started to see cracks in that implementation. I think a lot of you have probably called get program accounts on pump fun and be met with pretty much silence because of the data load. And this gets even worse when you look at multiple clients fighting for this resource on this validator. This ends up resulting in lagging slots and stale data.

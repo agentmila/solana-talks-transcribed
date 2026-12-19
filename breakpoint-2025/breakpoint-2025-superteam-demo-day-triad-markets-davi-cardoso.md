@@ -14,16 +14,16 @@ series_index: 150
 
 # Breakpoint 2025: Superteam Demo Day: Triad Markets (Davi Cardoso)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 2 min
-**Transcription:** 272 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 2 min
+**Transcricao:** 272 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 150/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Good afternoon, everyone. I'm David. I'm the CEO and co-founder of Triad. So prediction markets are exploding right now. Cauchy and Pory market are raising billions of dollars and getting all the attention in the U.S. But who cares about the U.S.? So we are in Latin, so we have big calls.
  We have big calls. We have the better memes, the real betting culture. And while everyone is staring at Washington, we are building the first prediction market in Brazil. And I started this with my cousin and my brother. Because prediction markets shouldn't be like boring finance dashboards.

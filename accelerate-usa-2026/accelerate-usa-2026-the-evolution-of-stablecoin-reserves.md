@@ -14,16 +14,16 @@ series_index: 020
 
 # Accelerate USA 2026: The Evolution of Stablecoin Reserves
 
-**Event:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
-**Date:** 2026-05-11  
-**Duration:** 3 min  
-**Transcription:** 471 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
+**Data:** 2026-05-11  
+**Duracao:** 3 min  
+**Transcricao:** 471 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 020/27
 
 ---
 
-## Transcription
+## Transcricao
 
  Hi all, welcome and I wanted to introduce what we think is the evolution of stablecoin reserves. We've been working with JP Morgan and Solana since end of last year actually on a product that we think is going to change the product for new clients launching stablecoins. But before we get there, let's understand how stablecoins work today. If you're launching a new stablecoin and you're starting with 100 million, 200 million dollars, you're probably going to keep 20%
  10 or 20% of that in cash for redemptions. And if you think about the buyer of the stablecoin, if you're buying 10 to 20 million dollars of a particular stablecoin and you need to redeem, you're not sure the money is going to be there on the other side. So it's very hard to take stablecoins off the ground with existing cash-based redemption model. Also, cash-based redemption models come with cash drag. Banks usually don't pay you yield the same way that securities do.

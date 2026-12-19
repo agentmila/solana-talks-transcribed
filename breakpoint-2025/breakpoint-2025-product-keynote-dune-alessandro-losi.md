@@ -14,16 +14,16 @@ series_index: 130
 
 # Breakpoint 2025: Product Keynote: Dune (Alessandro Losi)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 4 min
-**Transcription:** 589 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 4 min
+**Transcricao:** 589 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 130/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Good morning, everyone. I'm here today to give you an important product announcement toward Dune Vision to be the on-chain data platform. But first, Dune is a data and data infrastructure provider founded in 2018 with 60-plus employees around the world now. What our analytics arm does, in a nutshell,
  is we ingest, index, and store blockchain data for more than 130 chains. We decode the data to make it actionable, and we create valuable data sets on top of it for insights to be just a few clicks away. Just to give a few examples, what does it mean using Solana as a test case? We have real-time data ingestion.

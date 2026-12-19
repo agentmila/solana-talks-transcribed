@@ -14,16 +14,16 @@ series_index: 044
 
 # Breakpoint 2025: Product Keynote: Sphere (Arnold Lee)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 5 min
-**Transcription:** 859 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 5 min
+**Transcricao:** 859 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 044/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello, my name is Arnold. I'm CEO and co-founder of Sphere. And today I'd like to tell you a little story. It unfortunately is a tragedy, but it's a beautiful one. And it's about everyone's favorite topic, stablecoins. And so, you know, first a little bit about Sphere. We are a B2B cross-border payments company. We help you move money from country A to country B faster and cheaper.
  And where we specialize is that it's really fast. We get pretty low level with the banking plumbing. And you can see on the right, by the time I finish this slide, inshallah, you will have been able to completely finish KYC and get started moving money. But today we process billions of dollars and we got our start on Solana back in 2022, which I'll loop to back in a second here. We mostly service emerging markets on various types of businesses.

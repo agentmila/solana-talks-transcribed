@@ -14,16 +14,16 @@ series_index: 137
 
 # Breakpoint 2025: Superteam Demo Day: Solana ID (Simon Molitor)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 3 min
-**Transcription:** 514 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 3 min
+**Transcricao:** 514 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 137/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Okay, that was in time let's go in less than 12 months from now I guarantee you that every targeted ad you will see on Solana will go through Solana ID and Here's why because marketing and crypto really sucks right now. It's blind spray and pray you throw money against the wall You see what sticks that's KOL event sponsorships and so on But how the fuck do you actually track campaigns and measure results with us you can and let me tell you
  The market is huge. I think in the next 12 months as well. There's gonna be 2 billion dollars of Value in the targeted ad market on Solana and that can be captured 85% of that right now is untapped in web - it works already So let me paint you the picture of the promised land which is in my opinion on chain data that you can use to discover your target audience and off chain data that we plug into the system to even further customize the targeting options for you and

@@ -14,16 +14,16 @@ series_index: 011
 
 # Accelerate USA 2026: Inter Miami's Luis Suárez
 
-**Event:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
-**Date:** 2026-05-11  
-**Duration:** 14 min  
-**Transcription:** 1773 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
+**Data:** 2026-05-11  
+**Duracao:** 14 min  
+**Transcricao:** 1773 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 011/27
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello, everyone. Really excited to be here alongside Andrea and Luis Suarez. For the next 15 minutes, we will be talking about football, fans, TrendX, and how Solana is actually helping athletes create indirect and actually meaningful connections with their fans. We have here Luis Suarez. Whoever doesn't know him, shame on you. One of the best track
  players of his generation with more than 600 goals across some of the best clubs in the world. Thank you for joining us. And we have Andrea, CEO of TrendX, this Y Combinator company that is actually helping athletes creating direct and accessible experience to their fans. Again, thank you both for joining us. Luis, I'll start with you. You have fans all around the world, right? You played in Barcelona, you played in Liverpool,

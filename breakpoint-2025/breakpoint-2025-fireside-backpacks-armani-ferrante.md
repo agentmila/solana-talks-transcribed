@@ -14,16 +14,16 @@ series_index: 076
 
 # Breakpoint 2025: Fireside: Backpack's Armani Ferrante
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 14 min
-**Transcription:** 2599 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 14 min
+**Transcricao:** 2599 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 076/199
 
 ---
 
-## Transcription
+## Transcricao
 
  What's up, Solana? How's everyone doing? Woo! All right, all right, all right. It's great to see everybody. It's awesome to be here at Breakpoint. Once again, this is my fifth one. What about you? Five for five. Five for five. Well, you know, I want to make sure that we get this. We don't have a ton of time, and I want to really dig into some cool stuff here with Armani. As you've already surmised,
  a lot of us have seen a lot in the Solana ecosystem and want to make sure we really dig in. But we'll start with a quick lightning round. Just get us on our toes, warm us up a little bit. So, okay, very quick. You've got to just answer first thing off the top of your mind. Coffee or tea? Coffee. Rust or TypeScript? Rust compiled the walls in with TypeScript bindings. That was a long answer. Raj or Tully? Raj crushed Tully in the robot battle, so I'm going with Raj. Going with Raj, going with Raj.

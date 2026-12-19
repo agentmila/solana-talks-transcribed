@@ -14,16 +14,16 @@ series_index: 082
 
 # Breakpoint 2025: Wen Firedancer
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 57 min
-**Transcription:** 9220 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 57 min
+**Transcricao:** 9220 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 082/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hi, I'm Kevin Bowers and Chief Scientist of the Jump Trading Group. This is our fourth consecutive time presenting at Breakpoint. Thanks for having us back. The title of today's series of talks is When Frank Fire Dancer. Richie Patel, Philip Taffet, and Michael McGee will be delivering additional talks on stage today. Anwei Di will be helping to run the live demos here at the end.
  Today, I will give some introductory remarks to cover what we've been up to since Breakpoint 24. Then Richie will talk about fast snapshot loading. Philip will talk about fast replay. And last, Michael and Anwei will do some live demonstrations. On a validated podcast in 2024, Austin Federa asked how far along we were getting to mainnet.

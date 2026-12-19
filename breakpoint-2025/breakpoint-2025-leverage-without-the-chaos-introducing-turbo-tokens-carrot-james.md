@@ -14,16 +14,16 @@ series_index: 096
 
 # Breakpoint 2025: Leverage Without the Chaos: Introducing Turbo Tokens: Carrot (James Blair)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 4 min
-**Transcription:** 805 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 4 min
+**Transcricao:** 805 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 096/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hey everybody, my name is James. I am the co-founder and CEO of carrot also go by JSB in the chats and When I started in in defy, you know, the promise of defy was you a better, you know financial system financial future But in some ways it always felt like we had you know homework, you know You're rebalancing and checking out new protocols and figure out where should my money go and at carrot? You know, we believe that defy should feel like holding really great assets not
  Managing a second job. It's really why we built CRT It's a single token that does all the yield chasing work for you. You hold it it earns The price grows, you know, no claiming no compounding no confusion If you are a holder, you know that it truly just goes up into the right You know CRT really helped prove something for us that complexity of the defy Your process or the methodologies there can be abstracted for simplicity

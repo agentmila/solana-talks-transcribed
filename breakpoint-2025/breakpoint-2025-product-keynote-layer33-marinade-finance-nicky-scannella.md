@@ -14,16 +14,16 @@ series_index: 187
 
 # Breakpoint 2025: Product Keynote: Layer33: Marinade Finance (Nicky Scannella)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 6 min
-**Transcription:** 1121 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 6 min
+**Transcricao:** 1121 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 187/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Oh, wow. Hello, Breakpoint. This is real. Well, hello. I'm Nicky Scans. I am the founder of Layer 33, the first coalition of independent validators, and I'm hoping to do them proud today. I see a lot of them out in the audience and out here to represent you guys. So, who are we? We are a collective of 25 independent validators, value contributing, committed to keeping Solana decentralized, performance,
  transparent, and secure. Now, I'm going to be using the term indie validator, independent validator. We like indie a little bit better, a little bit more rock and roll, which is how independent should feel. So, there's been some back and forth on what makes a validator independent, right? Some arguments back and forth. So, what we believe is free from outside funding, free from VC, the opposite of institutional. Now, these were the original validators that were at the core of Solana at our inception,

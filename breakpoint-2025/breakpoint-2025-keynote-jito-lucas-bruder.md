@@ -14,16 +14,16 @@ series_index: 028
 
 # Breakpoint 2025: Keynote: Jito (Lucas Bruder)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 6 min
-**Transcription:** 857 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 6 min
+**Transcricao:** 857 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 028/199
 
 ---
 
-## Transcription
+## Transcricao
 
  My name is Lucas Bruder. I'm the co-founder and CEO at JITO Labs. I'm here to talk about BAM today. BAM is Programmable Infrastructure for Internet Capital Markets. Solana is winning the speed war. This is pretty clear. We've seen a 6x increase in transactions per second over the last few years.
  Thanks to the hard work of all the Solana core engineers from Onza, Fire Dancer, and all the great apps on Solana. On the right here, you can see the block space increase over the past few years on Solana. At the beginning of this year, we were around 48 million compute units, went to 50 million compute units, 60 million compute units.

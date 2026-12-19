@@ -6,15 +6,18 @@ This repository packages public Solana ecosystem transcripts into event-organize
 
 ## Contents
 
-- **Total transcripts:** 242
-- **Generated/packaged:** 2026-05-31
+- **Total transcripts:** 291
+- **Generated/packaged:** 2026-12-19
 
 ## Event folders
 
 - `accelerate-fintech-nyc/` — Accelerate Fintech NYC: 8 transcripts
 - `accelerate-usa-2026/` — Accelerate USA 2026: 27 transcripts
 - `breakpoint-2025/` — Breakpoint 2025: 181 transcripts
+- `breakpoint-2026/` — Breakpoint 2026: 41 transcripts
+- `breakpoint-2026-royal-exchange/` — Breakpoint 2026: Royal Exchange: 6 transcripts
 - `payments-on-solana/` — Payments on Solana: 2 transcripts
+- `scale-or-die-london-2026/` — Scale or Die - London 2026: 2 transcripts
 - `solana-ai/` — Solana AI / Accelerate AI: 15 transcripts
 - `thepod-accelerate-miami/` — ThePod Accelerate Miami: 9 transcripts
 

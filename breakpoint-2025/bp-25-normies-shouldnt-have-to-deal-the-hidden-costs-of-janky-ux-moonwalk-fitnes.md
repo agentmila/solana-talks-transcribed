@@ -14,16 +14,16 @@ series_index: 182
 
 # BP 25: Normies Shouldn't Have To Deal: The Hidden Costs of Janky UX: Moonwalk Fitness (Caitlin Cook)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 5 min
-**Transcription:** 827 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 5 min
+**Transcricao:** 827 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 182/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello, everyone. My name is Caitlin Cook. I'm the Director of Growth at Moonwalk Fitness. Moonwalk is using the power of financial incentives to solve for one of the biggest problems we've seen historically when it comes to health and wellness, which is accountability. And we're building this at a really exciting time. Not only has there been a massive build-out in recent years of infrastructure from Solana and other ecosystems to support consumer apps,
  that are more mainstream friendly, we've also seen a societal shift in several ways towards what we're building at Moonwalk, with an emphasis on a growth of focus on living healthier, and a desire for third spaces, in-person connection, and getting off of our phones, which we could all use. We've seen attempts at products to solve for this problem broadly in the past, both on the traditional side and in the crypto world.

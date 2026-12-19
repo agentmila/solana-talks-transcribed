@@ -14,16 +14,16 @@ series_index: 117
 
 # Breakpoint 2025: Tech Talk: Switchboard (Mitchell Gildenberg)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 10 min
-**Transcription:** 1960 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 10 min
+**Transcricao:** 1960 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 117/199
 
 ---
 
-## Transcription
+## Transcricao
 
  How's it going everybody? Thanks for coming. I loved presenting at my fifth Breakpoint here. It's been a long time coming, and we're really changing the space now. My name is Dr. Blocks. We'll go with Dr. Blocks. And I'm CTO of Switchboard. And we've been an Oracle provider for Solana for about five years now. And in 2020 and 2021, 2022, there's a very different model for how to connect information to blockchains.
  And that's how this has changed over the years now. So really, when we started Switchboard, there was only a single method that people really used to push information from off-chain to on-chain. And when you think about why you need oracles, it's really because you have a large source of information that's actually off-chain, that is actually from the internet. And when you think about information from the internet versus information from on-chain, there's actually not a clear way to come to consensus on what that information is.

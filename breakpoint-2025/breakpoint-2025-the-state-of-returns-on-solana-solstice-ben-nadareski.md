@@ -14,16 +14,16 @@ series_index: 011
 
 # Breakpoint 2025: The State of Returns on Solana: Solstice (Ben Nadareski)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 8 min
-**Transcription:** 1371 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 8 min
+**Transcricao:** 1371 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 011/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Once in a generation, the center of gravity in financial markets move. Quietly, almost without anyone noticing, it moved to Solana. In financial markets, returns are the truth. And the truth is that Solana is now producing more real, verifiable economic returns than any other chain in crypto. My name is Ben Nadiresky. I'm the co-founder and CEO of Solstice, the largest Solana-born and Solana-native stablecoin in the world.
  Offering one-click access to institutional-grade yields. Solstice, along with all the incredible companies here today, are evolving at light speed in delivering the next generation of internet capital markets. And today, I'm here to showcase the state of returns across the Solana ecosystem. We can look at the state of returns in Solana in a three-stage evolution. From 2020 to 2022, returns on Solana were driven by subsidies, not systems. Users were chasing token emissions, not market structure.

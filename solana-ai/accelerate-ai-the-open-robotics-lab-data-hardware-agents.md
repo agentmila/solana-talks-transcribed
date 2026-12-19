@@ -14,16 +14,16 @@ series_index: 013
 
 # Accelerate AI: The Open Robotics Lab: Data, Hardware, Agents
 
-**Event:** [SolanaAI](https://www.youtube.com/playlist?list=PLilwLeBwGuK7DT9ofWtiSe9qbXieLgX-T)  
-**Date:** 2026-05-14  
-**Duration:** 7 min  
-**Transcription:** 1088 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [SolanaAI](https://www.youtube.com/playlist?list=PLilwLeBwGuK7DT9ofWtiSe9qbXieLgX-T)  
+**Data:** 2026-05-14  
+**Duracao:** 7 min  
+**Transcricao:** 1088 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 013/18
 
 ---
 
-## Transcription
+## Transcricao
 
  Hi, everyone. I'm Amanda. I'm the CEO of the Bitrobot Foundation. What we're building is what we call the world's open robotics lab. So we're aggregating contributors and resources to further embodied AI. So you probably have heard that over the past year, the robotics world is moving very quickly. So we have up here like the first image at the top that is from
  NVIDIA. So they were able to train a model with just human data, no robot data. Next to that at the top, we have figure. They were able to autonomously unload and load a dishwasher. And then underneath that, we have Dyna. They were able to fold laundry for 24 hours with 99% accuracy. And then next to that, we have Google Gemini. And they were able to build a model that was generalized for manipulation. So it could apply to unseen objects, instructions,

@@ -14,16 +14,16 @@ series_index: 094
 
 # Breakpoint 2025: Anza Block (Brennan Watt)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 9 min
-**Transcription:** 1846 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 9 min
+**Transcricao:** 1846 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 094/199
 
 ---
 
-## Transcription
+## Transcricao
 
  I'm Brennan from Onza. We're going to have a few Onza folks here. I'm just going to kick stuff off and cover things at a high level. So as you all know, at Onza, we're heavily involved in steering core protocol development. Most notably, we build the Agave client. And during the next nine and a half minutes, we're going to go on a journey and recap a few exciting wins, but more importantly, illuminate the path of where we're taking the protocol. And we'll structure things by talking about these categories on the screen one at a time.
  And we'll start with resiliency. So that's almost two years of solid green liveness, around 200 billion transactions. And the message is Solana stays up, right? And it keeps servicing transactions. And that's been the case for a long time now. And I think October 10th really served as a proof point of just the level of maturity of the Agave client, but also the Solana ecosystem and its ability to handle immense transaction load and keep packing thousands of user transactions per second.

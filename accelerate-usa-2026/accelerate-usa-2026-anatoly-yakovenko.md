@@ -14,16 +14,16 @@ series_index: 001
 
 # Accelerate USA 2026: Anatoly Yakovenko
 
-**Event:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
-**Date:** 2026-05-11  
-**Duration:** 21 min  
-**Transcription:** 3593 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
+**Data:** 2026-05-11  
+**Duracao:** 21 min  
+**Transcricao:** 3593 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 001/27
 
 ---
 
-## Transcription
+## Transcricao
 
  Hi, everyone. I'm Alejandra from Foundation Capital. We've been investors in Solana since 2018 and have been proud supporters of many of the other ecosystem projects and maintenance. So very happy to be here, to be joined by Toli to walk through a lot that we're going to cover, some of the founding origin story of Solana, potentially AI. We have time and one of our favorite topics, mobile and Seeker. So excited to be here.
  So let's start at the beginning from a little bit of a different angle, given we're here at Accelerate. You're from the USSR and you spent some time there as a child. So that must have shaped your view on what the American opportunity really is. And so what does it mean for you to build in the US coming from there? Yeah, I think when I was a kid living in the Soviet Union, my image of America was that it was Manhattan.

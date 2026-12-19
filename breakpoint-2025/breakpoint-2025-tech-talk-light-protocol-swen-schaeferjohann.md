@@ -14,16 +14,16 @@ series_index: 092
 
 # Breakpoint 2025: Tech Talk: Light Protocol (Swen Schaeferjohann)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 11 min
-**Transcription:** 2033 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 11 min
+**Transcricao:** 2033 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 092/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello, everybody. My name is Sven. I'm co-founder at Light Protocol. You might have heard about us last year. We're not super in the spotlight usually, but last year at Breakpoint, we launched a protocol. It's called ZK Compression. We launched it together with Helios Labs. What it does is, just to give you a brief context,
  it reduces the data storage costs on Solana by orders of magnitude. It's a very powerful primitive, but I'm going to talk about some very specific products that we've built on top of this this year. That's what I'm going to focus this talk on. A little hint, it's about fixing rent, specifically for Solana DeFi and payments.

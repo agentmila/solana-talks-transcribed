@@ -14,16 +14,16 @@ series_index: 006
 
 # Accelerate USA 2026: Building the Future of Agentic Payments with Google Cloud
 
-**Event:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
-**Date:** 2026-05-11  
-**Duration:** 10 min  
-**Transcription:** 1895 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
+**Data:** 2026-05-11  
+**Duracao:** 10 min  
+**Transcricao:** 1895 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 006/27
 
 ---
 
-## Transcription
+## Transcricao
 
  My name is Rish and I head up AI growth over at the Solana Foundation. And to get things started today, I want to kick off by introducing you all to some of the AI team members we have over at Solana. Some familiar faces, no doubt. It's obvious to say that in this new era of LLMs and AI frameworks, the way that we do work is fundamentally shifting and changing every single day. But our new
  teammates have some limitations. Here's an example of our founder, Tully, trying to build an app. And the AI is handling all the coding, it's doing all the design, but the minute that it needs a Helios RPC to actually use a service, he's reverting to texting the founder of the project that he personally knows. Now, first problem is not everyone can do that. And second is, although these tools can feel like magic, the minute you actually have to pay for a service, pay for specific data, pay for content that you might

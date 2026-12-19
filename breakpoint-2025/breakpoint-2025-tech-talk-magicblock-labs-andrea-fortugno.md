@@ -14,16 +14,16 @@ series_index: 123
 
 # Breakpoint 2025: Tech Talk: MagicBlock Labs (Andrea Fortugno)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 10 min
-**Transcription:** 1446 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 10 min
+**Transcricao:** 1446 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 123/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello, everyone. My name is Andrea. I'm the CEO and co-founder of Magiblock. We're a team of 16 people. Our background spans from AI research to low-level system engineering. And we're on this mission to bring real-time Elastic Compute to Solana for what we think is going to be the next generation of fully on-chain applications. We want to enable every application to run entirely on Solana. A few weeks ago,
  we announced MagicNet, which was our canary network. It was supposed to be an experimentation network, but actually we realized that developers are already building production-grade use cases that are producing real revenue on Solana mainnet today. We process more than a billion transactions with 250,000 ephemeral obsessions across 11,000 unique active addresses.

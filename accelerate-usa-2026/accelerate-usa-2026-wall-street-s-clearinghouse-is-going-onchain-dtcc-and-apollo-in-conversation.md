@@ -14,16 +14,16 @@ series_index: 022
 
 # Accelerate USA 2026: Wall Street's Clearinghouse Is Going Onchain: DTCC and Apollo in Conversation
 
-**Event:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
-**Date:** 2026-05-11  
-**Duration:** 15 min  
-**Transcription:** 2480 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
+**Data:** 2026-05-11  
+**Duracao:** 15 min  
+**Transcricao:** 2480 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 022/27
 
 ---
 
-## Transcription
+## Transcricao
 
  All right, all right. Are you all ready for the biggest conversation of tokenization in the U.S. financial markets? Is everybody ready? All right. Now, most of you in the crowd never really have to think about the DTCC. Do you all think about the DTCC all the time or no? Yes or no? I do. I know you do. All day long.
  I think you all not thinking about the DTCC is probably the best compliment we can give for market infrastructure. For those of you who are not familiar, the DTCC is the central clearing and settlement layer for the entire U.S. financial markets, the public U.S. financial markets. So every stock, bond, and ETF in America flows through the DTCC.

@@ -14,16 +14,16 @@ series_index: 095
 
 # Breakpoint 2025: Anza Block: Alessandro Decina
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 7 min
-**Transcription:** 1171 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 7 min
+**Transcricao:** 1171 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 095/199
 
 ---
 
-## Transcription
+## Transcricao
 
  All right. Just in case anyone is wondering what it's like working with Trent, I recently discovered I have anxiety to ship. We were having a conversation on Slack where I was profiling Agave 3.0. And I saw a slowdown, which we fixed. And so I was making sure that we backported the fix to 3.1. And yeah, this is what I get from Trent, to which I'm like, you're welcome, Trent.
  So today, I do want to talk to you about some of the things that I am very anxious to ship and that we're shipping soon, starting from XDP, which is actually in 3.0. We've been telling you, we've been asking you to test, because this is the one thing that will allow us to increase block space. I don't know if you remember, but at Accelerate, I showed you some performance profiles of XDP while we were doing some load testing. In the meantime, we've been doing some actual testing on both testnet and mainnet.

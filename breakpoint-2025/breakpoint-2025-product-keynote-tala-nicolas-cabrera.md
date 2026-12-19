@@ -14,16 +14,16 @@ series_index: 164
 
 # Breakpoint 2025: Product Keynote: Tala (Nicolas Cabrera)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 6 min
-**Transcription:** 890 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 6 min
+**Transcricao:** 890 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 164/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Good afternoon everyone very excited to be here and to tell you a bit more about The Tala story in the next five minutes and these exciting real-world use case that we're actually bringing on chain as we speak this week My name is Nicholas Cabrera I'm the chief product officer of this company called Tala and I've been a builder like many many of us here in the space
  Either developing smart wallet solutions or money movement solutions really trying to change and evolve the financial infrastructure and all of those solutions are designed to help democratizing finance Yeah, many of us have been on this journey All smart solutions leveraging new technology blockchain stable coins AI But often what's missing in this mission of democratizing finance is the true connections

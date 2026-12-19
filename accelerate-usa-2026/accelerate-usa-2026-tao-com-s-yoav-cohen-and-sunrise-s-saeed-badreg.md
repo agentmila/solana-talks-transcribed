@@ -14,16 +14,16 @@ series_index: 018
 
 # Accelerate USA 2026: TAO.com's Yoav Cohen and Sunrise's Saeed Badreg
 
-**Event:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
-**Date:** 2026-05-11  
-**Duration:** 12 min  
-**Transcription:** 2058 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
+**Data:** 2026-05-11  
+**Duracao:** 12 min  
+**Transcricao:** 2058 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 018/27
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello, everyone. Welcome, Yoav. Not only welcome to Accelerate, but welcome to the Solana ecosystem. Today, TAO listed on Solana via Sunrise. Big moment. Yeah, it's live. It's live. It's decentralized. It's distributed across the entire Solana ecosystem right now. So it's been a major
  moment. So welcome, not only to Accelerate, but also to the Solana ecosystem. Why was it so important? Or, you know, what was the motivation for you to kind of go down this path with TAO? Yeah, I think that there is something like BitTensor is one of the best kept secrets in crypto in some regards, right? It's like, there is a lot of interesting stuff happening there, like real businesses coming

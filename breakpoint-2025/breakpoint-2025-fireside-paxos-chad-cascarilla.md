@@ -14,16 +14,16 @@ series_index: 039
 
 # Breakpoint 2025: Fireside: Paxos' Chad Cascarilla
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 15 min
-**Transcription:** 3848 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 15 min
+**Transcricao:** 3848 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 039/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Chad, welcome to Breakpoint 2025. Great to be here. Awesome to have you. Let's get right into it. What is the latest and greatest with Paxos that we should know about? For an audience here that is largely sort of skeptical of the institutional adoption in the medium to long term, and a lot of developers who feel like the focus should be back to grassroots developers.
  What do you think about the stable coin regulations and why this is a truly a watershed moment that's going to last longer than two years? Yeah, well, I'm very sympathetic with that. I was just telling somebody, you know, Paxos has been around before Ethereum. So we're certainly in some ways OGs and very much believe in the concept and the spirit and the ethos of decentralization. And actually, we just bought a wallet company called Fortify last week, which is purely for institutions who want to be able to access DeFi,

@@ -14,16 +14,16 @@ series_index: 124
 
 # Breakpoint 2025: Product Keynote: Raise (George Bousis)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 6 min
-**Transcription:** 1092 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 6 min
+**Transcricao:** 1092 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 124/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Good afternoon, everyone. My name is George Boussis and I'm the founder and CEO of Raise. I think it's really important to start with a little backstory. We first started, this is a culmination of a decade of work, and we first started ultimately trying to solve how blockchains could solve a lot of the issues that we were running into in the gift card space, in and around fraud. That quickly evolved into us launching the first tokenized gift card in 2017.
  We thought we had it all figured out and that the retailers would love the product. But when we tried to commercialize it, we realized that Ethereum was just too slow and too expensive for this to work. So where a lot of other startups quit, we put our heads down and tried to figure this out. We spent the next decade trying to solve this issue. And what I'm most excited about today is I think we finally cracked it. And that's why we're going big today with Solana to launch SmartCard.

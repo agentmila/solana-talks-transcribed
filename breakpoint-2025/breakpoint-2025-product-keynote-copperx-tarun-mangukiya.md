@@ -14,16 +14,16 @@ series_index: 099
 
 # Breakpoint 2025: Product Keynote: CopperX (Tarun Mangukiya)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 4 min
-**Transcription:** 514 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 4 min
+**Transcricao:** 514 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 099/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello, everyone. I'm Tarun, founder of CopperX. I started my journey as a freelancer from a small city in India. Oh, sorry. And later we built IconScout, a community of over 30,000 designers and millions of users worldwide. Our community was spread across emerging markets like India,
  Indonesia, Vietnam, Nigeria, and many more. The most important thing we learned is that talent is global, but financial inclusivity is not. When we spoke to community and freelancers across the globe, we realized that access to banking is a fundamental issue. Payments are often delayed for weeks, fees are insanely high,

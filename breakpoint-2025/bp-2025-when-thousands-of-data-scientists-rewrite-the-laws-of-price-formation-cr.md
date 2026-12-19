@@ -14,16 +14,16 @@ series_index: 107
 
 # BP 2025: When Thousands of Data Scientists Rewrite the Laws of Price Formation: Crunch(Jean Herelle)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 5 min
-**Transcription:** 976 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 5 min
+**Transcricao:** 976 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 107/199
 
 ---
 
-## Transcription
+## Transcricao
 
  So today I want to start, just before we dig into the product, I want to tell a quick story. And this is the story of CrunchDAO. So four years ago, when I launched CrunchDAO, we started it with a single idea. If I can put together enough brilliant minds, and if I can focus them into solving some of the most complex problems in the world, I will be able to create a level of intelligence that nobody will ever be able to do.
  That's really what we've been doing over the past four years. All right, so today we reached 10,000 machine learning engineers. We have been growing 50% year over year. We've been redistributing over $1 million to our community. I'm not talking about token grants or emissions, right? I'm talking about hard cash. This is money that is coming from our customers that are buying models on our platform, models from the community, and that we are redistributing to our members.

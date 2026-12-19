@@ -14,16 +14,16 @@ series_index: 148
 
 # Breakpoint 2025: Winners of the Colosseum Cypherpunk Hackathon
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 6 min
-**Transcription:** 630 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 6 min
+**Transcricao:** 630 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 148/199
 
 ---
 
-## Transcription
+## Transcricao
 
  - Hey everyone, I'm Clay, alongside Maddy and Nate. We have the awesome privilege of introducing you to your new favorite products and protocols coming out of Solana's startup arena, which we like to call the Coliseum. And that arena has gotten massive. Since starting Coliseum, we've had the daunting task of evaluating thousands and thousands of projects
  alongside our judging panel from all corners of the world. And the thing that sits with us is truly how creative, innovative, and practical the products and protocols that you guys are bringing on chain. And so to get to the winners, we'll get into that in just a second. But before we do, I wanted to just say this is an important and exciting moment for many of those

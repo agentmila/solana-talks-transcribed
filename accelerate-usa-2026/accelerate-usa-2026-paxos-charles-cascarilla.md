@@ -14,16 +14,16 @@ series_index: 015
 
 # Accelerate USA 2026: Paxos' Charles Cascarilla
 
-**Event:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
-**Date:** 2026-05-11  
-**Duration:** 13 min  
-**Transcription:** 2549 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
+**Data:** 2026-05-11  
+**Duracao:** 13 min  
+**Transcricao:** 2549 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 015/27
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello, hello. So I think I heard something about favorite people. I'm here with one of my favorite people in crypto and in general, Chad from Paxos. A little known fact, but I actually worked at Paxos for a year after I sold the block. One of my favorite jobs of my entire career. Learned an incredible amount. And I look up to Chad quite a bit, and I'm fortunate to be on stage here with him.
  It's a real love fest. I love Mike as well. He was one of the favorite people that ever worked at Paxos. And I'm really excited to have this conversation with you. Excellent. All right. So now that we've said wonderful things about each other, let's get to the nitty gritty. So you guys recently announced an incredible partnership with Charles Schwab, the largest broker in the world. Tell me a little bit about what you're doing, what you're enabling for them, and why it's great for crypto, Paxos, and their business and customers.

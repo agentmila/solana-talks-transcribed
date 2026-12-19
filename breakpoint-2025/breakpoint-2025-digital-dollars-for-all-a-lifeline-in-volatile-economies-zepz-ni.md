@@ -14,16 +14,16 @@ series_index: 102
 
 # Breakpoint 2025: Digital Dollars for All: A Lifeline in Volatile Economies: Zepz (Nika Naghavi)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 5 min
-**Transcription:** 765 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 5 min
+**Transcricao:** 765 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 102/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hi, everyone. My name is Nika, and I lead crypto strategy at ZEPS, the global payment group behind SendWave and WorldRimit. At ZEPS, we help millions of people across the world send money back home to their loved ones and families. And today I'm here to talk about some of the learnings from our customers and their communities and how that's shaping the future that we're building.
  In many parts of the world, money just doesn't move slowly. It loses value whilst you're holding it. Inflation, currency fluctuations, access to global financial ecosystem means that millions of people work really hard, yet they really struggle to protect their earnings. At ZEPS, we believe that access to stable currency should not be a privilege.

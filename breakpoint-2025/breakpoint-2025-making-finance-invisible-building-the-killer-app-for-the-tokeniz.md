@@ -14,16 +14,16 @@ series_index: 090
 
 # Breakpoint 2025: Making Finance Invisible: Building the Killer App for the Tokenized Economy
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 15 min
-**Transcription:** 2778 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 15 min
+**Transcricao:** 2778 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 090/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hi, everyone. I am Jacqueline Malenik, as they've mentioned. I am the founder and CEO of Token Relations, and I am joined today with Mark Greenberg, the global head of consumer at Kraken. Mark, how are you? I am awesome. This is such a fun event here in Abu Dhabi, and looking forward to this chat. Yes, 100%. So the title of this panel is extremely timely because we've seen so many breakout apps going mainstream, I would say this year mostly, by making the tech invisible.
  What do you think is kind of the secret sauce there? Because I know you probably thought of a few apps that have really hit that mainstream adoption. So what do you think is making that so successful? Yeah, it's a great question. I would say you actually said some of it. Making the tech invisible and behind the scenes is a big part of that. It's weird. I've spent my whole career in banking, trying to make banks suck less. And a big part of why banks suck is everything is hard, and you have to really understand the specifics.

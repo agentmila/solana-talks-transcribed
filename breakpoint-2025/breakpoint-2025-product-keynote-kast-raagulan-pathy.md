@@ -14,16 +14,16 @@ series_index: 084
 
 # Breakpoint 2025: Product Keynote: KAST (Raagulan Pathy)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 5 min
-**Transcription:** 926 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 5 min
+**Transcricao:** 926 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 084/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hey guys, how are you? It's good to be here. Last year, we had just launched Cast. We were about two months in. So our real official launch was here at Breakpoint in Singapore. And now we're sort of nearly 18 months in. But I just wanted to show you in real life. I don't know if people have seen the solid gold card. We announced it last year. I've got one. Please don't rob me for it.
  And a number of people have one. So this year, I'm going to give a bit of an update as to where we are and what we're doing next. So I guess a quick one, like why I put up the year 2040 is that's what our vision is heading towards, becoming one of the largest global banks in the world, built on top of stable coins and crypto infrastructure. This is not a very thing that can be built overnight. I think it's going to take till then. We're obviously rushing our development as quickly as possible.

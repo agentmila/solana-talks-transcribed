@@ -14,16 +14,16 @@ series_index: 001
 
 # Accelerate Fintech: Building Global Payout Infrastructure: Architecture, Options & Real Decisions
 
-**Event:** [Accelerate Fintech NYC](https://www.youtube.com/playlist?list=PLilwLeBwGuK6-wBP_gzpYOc9gTRqu-2YT)  
-**Date:** 2026-05-13  
-**Duration:** 7 min  
-**Transcription:** 1225 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate Fintech NYC](https://www.youtube.com/playlist?list=PLilwLeBwGuK6-wBP_gzpYOc9gTRqu-2YT)  
+**Data:** 2026-05-13  
+**Duracao:** 7 min  
+**Transcricao:** 1225 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 001/8
 
 ---
 
-## Transcription
+## Transcricao
 
  Hi, everyone. I'm Kim Julian. I head up our global partnerships team at BVNK. For those of you that don't know, BVNK builds stablecoin infrastructure for payments. But you might have heard about us lately, especially last week in the news. We've agreed to be acquired by MasterCard. We're super excited about this. We see this as a way to join together MasterCard's global payment network with our enterprise-grade stablecoin platform.
  So today, I'm going to deep dive into payouts. Before I get there, I'm just going to reground on what we do here at BVNK and what's possible with stablecoins. And so first, we'll start with the primitives that we offer within our stack. The first one is send or payouts, receive, store, convert, spend, and earn. What's great about BVNK is we have a modular approach.

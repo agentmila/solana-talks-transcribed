@@ -14,16 +14,16 @@ series_index: 170
 
 # Breakpoint 2025: Product Keynote: Render Network Foundation (Sunny Osahn)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 5 min
-**Transcription:** 659 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 5 min
+**Transcricao:** 659 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 170/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hi, everyone. My name is Sonny, and I'm really excited to be here to share our Render Network updates with you all. Seven years ago, we set out to prove that consumer-grade GPUs could power cinematic-grade creativity at scale. Today, the Render Network is one of the most successful decentralized infrastructure networks in the world. We power so many groundbreaking works. Here's an example of some of this year's creations.
  ♪

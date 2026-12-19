@@ -14,16 +14,16 @@ series_index: 070
 
 # Breakpoint 2025: The Future Is Borderless — and It Starts on Solana: deBridge (Alex Smirnov)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 4 min
-**Transcription:** 359 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 4 min
+**Transcricao:** 359 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 070/199
 
 ---
 
-## Transcription
+## Transcricao
 
  I'm Alex, co-founder at dBridge. What we do is to help traders get first mover advantage on every on-chain opportunity. Today, I would like to start with simple but ambitious question. What's stopping Solana from becoming a home for the next billion users?
  Since our launch on Mainnet mid-2023, dBridge has had to deal with some of the craziest days in the history of on-chain markets. And every time there is a big launch, we are reminded that Solana is where on-chain markets begin. And here is where it gets interesting.

@@ -14,16 +14,16 @@ series_index: 129
 
 # Breakpoint 2025: Product Keynote: Uranium Digital (Alex Dolesky)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 5 min
-**Transcription:** 878 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 5 min
+**Transcricao:** 878 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 129/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello everybody So my name is Alex Dolesky. What we do is create the spot market and by extension the data sets for uranium trading So the only way to accomplish something like this in terms of integrating a currently full OTC bilateral trade Ecosystem is getting buy-in from the storage settlement facilities with uranium. It's obviously highly regulated So we have our accounts with the only storage and enrichment facility in the continental US
  That is for the actual execution of physical settlements of physical uranium Furthermore, we're integrated with chain link on the proof reserves front to open up margin markets for the first time for this commodity and as well regulated custody with Anchorage digital and Pieces of cubes technologies trading stack to actually inform proper liquid order books The problem with uranium is when you think about the evolution of most commodities the first namex contract for oil traded in 1983

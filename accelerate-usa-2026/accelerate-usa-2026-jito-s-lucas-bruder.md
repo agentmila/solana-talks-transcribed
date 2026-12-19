@@ -14,16 +14,16 @@ series_index: 005
 
 # Accelerate USA 2026: Jito's Lucas Bruder
 
-**Event:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
-**Date:** 2026-05-11  
-**Duration:** 7 min  
-**Transcription:** 761 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate USA 2026](https://www.youtube.com/playlist?list=PLilwLeBwGuK79-7R_6dGN3qZs9lVzDi_m)  
+**Data:** 2026-05-11  
+**Duracao:** 7 min  
+**Transcricao:** 761 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 005/27
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello, everyone. My name is Lucas Bruder, and I'm the CEO of JITO Labs. I'm here to tell you today about what we've been working on. Solana has everything it needs to host the world's markets, except the product. We can change this. We've done it before.
  In 2022, we released our validator client, JITO Solana. We built it because we believed spam would be the largest problem Solana would face. We released it two weeks before the largest existential threat for Solana at the time. Nobody wanted to touch Solana, but we stayed. Even though it was rough around the edges, we saw a well-designed system.

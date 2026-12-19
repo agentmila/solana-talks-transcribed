@@ -14,16 +14,16 @@ series_index: 036
 
 # Breakpoint 2025: Solana's Superapp Moment: Jupiter (Kash Dhanda), Bitwise (Danny Nelson)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 9 min
-**Transcription:** 1577 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 9 min
+**Transcricao:** 1577 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 036/199
 
 ---
 
-## Transcription
+## Transcricao
 
  All right, so Kash, welcome up, and we're going to get things started today. I want to talk about where Jupyter is in its story and how this is appealing to the institutional investor. Take that word however you will, but tell me about it. Yeah, I think we're working with institutions in a few different factors, right? So we think about those who are first capital allocators and looking to deploy on-chain in a various number of kind of products.
  A lot of them are looking at the tokenized money market funds or how they can use stable coins and so forth. The second way is those who are looking for yield, and so Jupyter Lend, our BorrowLend protocol, is a bit popular in that regard, along with JupSol, which is our industry-leading LST. But the one that's, I think, the most exciting is actually those who are doing product integrations, right? So not just the capital, but those who have their own clientele, their own audience that they want to start to offer trading and other opportunities to. And there we're seeing the Jupyter APIs just get adopted left, right, and center. Now, you say that it's a super app.

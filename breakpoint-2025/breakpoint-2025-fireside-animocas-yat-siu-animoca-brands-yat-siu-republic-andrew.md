@@ -14,16 +14,16 @@ series_index: 045
 
 # Breakpoint 2025: Fireside: Animoca's Yat Siu: Animoca Brands (Yat Siu),  Republic (Andrew Durgee)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 20 min
-**Transcription:** 4194 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 20 min
+**Transcricao:** 4194 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 045/199
 
 ---
 
-## Transcription
+## Transcricao
 
  - All right, we got a flower arrangement and everything. - It's beautiful, it's great. - Well, thanks everyone for being here. We know it's the end of the day and so happy that we can close out the show with you guys. And I don't know if either of us have ever missed a Breakpoint. I think we've been to just about all of them. And so we super appreciate the Solana team and the community
  that continues to propagate this and just gets more and more impressive every year. - And shout out to all the last people standing here. - Yeah, they're holding the port down. Anyway, my name's Andrew Durgey, I'm co-CEO of Republic. But today's really not about me, it's about my good friend here, Yat Suu. Yat probably doesn't need really an introduction. Why don't you give a little bit of background on just Animoca Brands and just the absolute stalwart that it is within the industry.

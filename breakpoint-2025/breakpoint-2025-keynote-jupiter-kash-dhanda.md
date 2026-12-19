@@ -14,16 +14,16 @@ series_index: 010
 
 # Breakpoint 2025: Keynote: Jupiter (Kash Dhanda)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 12 min
-**Transcription:** 2462 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 12 min
+**Transcricao:** 2462 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 010/199
 
 ---
 
-## Transcription
+## Transcricao
 
  My name is Kash. I am the podcast host over here at Jupyter. And today I'm going to be talking about growing on-chain finance. Hopefully my 54 slides will work. There we go. All right, here's the truth. Nobody ships like Jupyter, which is great news for our users. It is great news for the ecosystem. It is terrible news for me personally right now. Because in the next 10 minutes, I have to go through five different launches, along with two announcements, a million-dollar campaign,
  and a special surprise at the end. So I'm going to talk pretty fast. Please try to bear with me. Let's start with something we can all agree on. The shift to on-chain finance has already begun. You're going to hear more about this over the next three days. It is going mainstream right now. And another fun fact, no one is better positioned for this change than Solana itself. Solana uniquely has the appetite, the users, the builders, the capital allocators. It has the infrastructure that's actually needed for scale at the consumer level and composability across.

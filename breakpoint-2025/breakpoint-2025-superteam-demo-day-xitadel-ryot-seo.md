@@ -14,16 +14,16 @@ series_index: 138
 
 # Breakpoint 2025: Superteam Demo Day: Xitadel (Ryot Seo)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 2 min
-**Transcription:** 438 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 2 min
+**Transcricao:** 438 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 138/199
 
 ---
 
-## Transcription
+## Transcricao
 
  How's everybody doing? I don't have time for that, right? Okay. Hi, my name is Ryan. I'm from Citadel. Today, I'm going to talk about how on-chain debt financing is going to change everything in a DeFi. So, Web3 projects can't access the debt financing. This is not a joke. So, in terms of the TradeFi world, if you need money as a founder, you go to the bank and then ask for money with equity or whatever things that you need.
  You try to do the debt financing. That is the most capital-efficient way to raise funds, besides asking your mama to give you money. But selling equity is the only option that you have in the Web3 market, and that is creating a lot of different problems. Selling equity comes with a discount. You discount 50%, and then you have a selling pressure write-off, and then some of those buyers are going to short your token because they want to create a delta-neutral position. Obviously, good for them, not good for you.

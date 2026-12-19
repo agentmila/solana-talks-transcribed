@@ -14,16 +14,16 @@ series_index: 097
 
 # Breakpoint 2025: Anza Block: Max Resnick
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 10 min
-**Transcription:** 1713 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 10 min
+**Transcricao:** 1713 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 097/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hi, everyone. This is the MCP final, final, final, final, final V2. Final this time, for real. We've been talking all year about MCP. I want to talk about the first steps to getting it into production. But first, let me tell you why we've been talking about it all year. Solana is fundamentally for trading and about trading, and it has been from day one.
  That's why we started off with Serum. But now we're here. We have these new prop AMMs. And the question is, how do we accelerate that and make it better at the protocol layer? So let me talk you through some examples. Usually, in finance, we have these kind of common value things that look like auctions. So here, the yellow, we don't know where those candles are going, because that hasn't happened yet. But the green and red, those are candles that have already happened. So that's our setting here. And usually, we'll have something like a prop AMM Oracle

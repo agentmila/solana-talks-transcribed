@@ -14,16 +14,16 @@ series_index: 100
 
 # Breakpoint 2025: How Hardware Wallets and Multi-Chain Swaps Power Internet Capital Markets
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 7 min
-**Transcription:** 1126 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 7 min
+**Transcricao:** 1126 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 100/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Oh, wow, such a big stage, isn't it? I'm very excited to be here, guys. Let's go. Wait, where's my teammates? Okay, let's begin. Well, my name is Louis. I'm the CEO and co-founder at Rider. Yes, there. Before we begin, I want to tell you a little bit of backstory. So exactly two years ago at Breakpoint, we actually unveiled Rider One,
  our first prototype. And we actually launched our first crowdfunding campaign as well. It was an idea back then. And big shout out to Austin Federa, whom we met at Japan. He was actually the guy who brought us to Solana. Solana opened a lot of opportunities for us and it opened a whole new door. And this is us now. And I'm very proud to say that on behalf of our team, we're a global company that ships thousands of units generating revenue.

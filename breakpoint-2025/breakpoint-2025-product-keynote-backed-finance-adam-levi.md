@@ -14,16 +14,16 @@ series_index: 014
 
 # Breakpoint 2025: Product Keynote: Backed Finance (Adam Levi)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-11
-**Duration:** 5 min
-**Transcription:** 844 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-11
+**Duracao:** 5 min
+**Transcricao:** 844 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 014/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Hello everyone, thank you Thank you for Solana for organizing this great conference And I'm Adam. I'm a co-founder at back finance. We are the issuer of x-docs And I want to tell you about the revolution of x-docs and how we're changing financial markets So we actually announced x-docs just
  In May on another so great Solana conference at Solana accelerate as a partnership between backed and cracking but it was important for us that x-docs will not be just a Let's say one exchange or one wallet product, but an ecosystem play so we have an amazing ecosystem of many many Partners that really make x-docs alive and you see you players like by bit like gate like coming

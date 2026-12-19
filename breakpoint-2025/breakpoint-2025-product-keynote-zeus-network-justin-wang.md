@@ -14,16 +14,16 @@ series_index: 149
 
 # Breakpoint 2025: Product Keynote: Zeus Network (Justin Wang)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-13
-**Duration:** 8 min
-**Transcription:** 1373 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-13
+**Duracao:** 8 min
+**Transcricao:** 1373 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 149/199
 
 ---
 
-## Transcription
+## Transcricao
 
  It's been one hell of a remarkable journey. It's actually my third break point, actually. I mean, the first break point I've ever been to was in Lisbon. I was sitting, like you guys, watching the stage, being like, God damn it, I want to be like this in the next two or three years. And I made it, you know, thanks. Thanks to my team, my co-founder, Dean and James. You know, without them, my team's the smartest cryptographers I've ever met in my life and one of the best cryptographers in the world.
  I've never worked with. We will have to do some work to this point. So, who here knows about ZBDC? Raise your hands. I guess a lot of you hold ZBDC in the first place. You know, we are the first ever protocol to enable SPV proof into Solana. Every Bitcoin transaction you see through ZBDC is actually validated by Solana as a blockchain itself. There is a lot of critical reasons why we are building this, and there is a billion reason why you should listen to this carefully. So, talk about history.

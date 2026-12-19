@@ -14,16 +14,16 @@ series_index: 004
 
 # Accelerate Fintech: Layers of Privacy
 
-**Event:** [Accelerate Fintech NYC](https://www.youtube.com/playlist?list=PLilwLeBwGuK6-wBP_gzpYOc9gTRqu-2YT)  
-**Date:** 2026-05-13  
-**Duration:** 10 min  
-**Transcription:** 1791 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [Accelerate Fintech NYC](https://www.youtube.com/playlist?list=PLilwLeBwGuK6-wBP_gzpYOc9gTRqu-2YT)  
+**Data:** 2026-05-13  
+**Duracao:** 10 min  
+**Transcricao:** 1791 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 004/8
 
 ---
 
-## Transcription
+## Transcricao
 
  Next up, we actually have the last talk to close out this block, and we're going to bring on our very own Catherine Gu. Catherine had the uniquely challenging job of working off of the, she didn't just have to solve that, you know, Solana needed to be fast and cheap. She got the harder question, which is how do you actually convince, from a product perspective, institutions to then adopt Solana? And so one of the things that she did was,
  that she's been working on in a very pointed way that we believe is going to bring on the next wave of institutions, is actually thinking about privacy and the tooling related to privacy to allow institutions to fully integrate the systems and infrastructure that we've been talking about today. After Catherine's talk, we'll have a brief break, so please stay focused and dialed in, and welcome Catherine to the stage.

@@ -14,16 +14,16 @@ series_index: 009
 
 # The Pod: Solana DX in 2026: Everything You Ever Wanted
 
-**Event:** [ThePod at Accelerate Miami](https://www.youtube.com/playlist?list=PLilwLeBwGuK5N62XjqHAnWE3S72SZYc4o)  
-**Date:** 2026-05-15  
-**Duration:** 8 min  
-**Transcription:** 1240 words  
-**Model:** whisper.cpp large-v3  
+**Evento:** [ThePod at Accelerate Miami](https://www.youtube.com/playlist?list=PLilwLeBwGuK5N62XjqHAnWE3S72SZYc4o)  
+**Data:** 2026-05-15  
+**Duracao:** 8 min  
+**Transcricao:** 1240 palavras  
+**Modelo:** whisper.cpp large-v3  
 **Playlist position:** 009/9
 
 ---
 
-## Transcription
+## Transcricao
 
  This talk is about how to get everything you ever wanted in Solana as a Solana developer. It is not a vendor talk, it is relevant to everyone who is building, regardless of what company you use for blockchain infrastructure. I'm Mike, I work as a Solana developer relations at Quicknode. If you've seen videos on LightSVM or using Anchor and SolanaKit together on YouTube, it was probably me. We're going to talk about three things in the next 15 minutes. The first is why developing on Solana is still painful.
  Partner organizations have done about it. And the third thing is how you can join us in making your own Solana developer experience everything you ever wanted. So let's have a quick overview of where things are at right now. In the last year or so, a bunch of things have changed for the better. Anchor is finally on a stable Rust. Testing has swapped from JavaScript to Rust and LightSVM is now 100 times faster than Mocha was. JavaScript and TypeScript is now confined to the client and has moved to SolanaKit. But there's a few things that could be better.

@@ -14,16 +14,16 @@ series_index: 061
 
 # Breakpoint 2025: Tech Talk: Chorus One (Brian Crain)
 
-**Event:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
-**Date:** 2025-12-12
-**Duration:** 12 min
-**Transcription:** 1610 words
-**Model:** whisper.cpp large-v3
+**Evento:** [Breakpoint 2025](https://www.youtube.com/playlist?list=PLilwLeBwGuK4dz_gqiiDA3GfS094Yr46b)
+**Data:** 2025-12-12
+**Duracao:** 12 min
+**Transcricao:** 1610 palavras
+**Modelo:** whisper.cpp large-v3
 **Playlist position:** 061/199
 
 ---
 
-## Transcription
+## Transcricao
 
  Cool. Well, thanks so much for coming. I appreciate you being here. I think there's some competition somewhere else for this talk. So thank you so much. So yeah, so the Solana vision, right, is basically to create this internet capital markets where you can have people from all over the world create applications, transact with each other, potentially accommodate all kinds of economic activity. But for that to happen, right, the network underneath also
  needs to perform at a certain level. So today I want to look at a bit where is Solana right now in terms of its performance and capacities and what are the main changes that are coming up that really will get this network to the place where it's sort of fit for the Solana vision. So yeah, briefly about ourselves. So we've been deeply involved in Solana since the very beginning. Met Tolian Raj in like 2018, invested in Solana. We were there at the very first test nets.
